@@ -128,6 +128,21 @@ EN 2026-11-24 (tarde): nada que pase la vara; se barrió printable planner, inst
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «Notfallordner zum Ausfüllen» (carpeta de emergencia familiar) — Plainleaf Publishing DE · `dossier-familia-fr` · 2026-11-28 tarde · sesión EU
+- **Qué es:** carpeta/dossier «para rellenar» que dice a la familia dónde está todo si falta alguien (documentos, contactos, poderes, seguros); ángulo «Wer weiss, wo alles liegt?». Formato y precio sin confirmar: la página también vende libros personalizados (probable físico) y el ad sale en CHF.
+- **Por qué es ganador:** cohorte 7+ 22 / 22 activos de un solo page_id en DE (ads creados el 17 y 18-nov, ≈11-12 d) · el producto se relanza en 5 fechas desde el 22-oct (10-22, 10-27, 11-04, 11-17, 11-18) = operador vivo · sin cara en los títulos · mismo molde que Atelio Guides FR (tarjeta 11-27): ya son 2 operadores del molde en 2 idiomas.
+- **Qué hacer:** modelar «dossier de emergencia familiar» en PDF imprimible/rellenable (si el original es objeto físico, el dolor se resuelve con conocimiento: checklist + plantillas) · destino DE (probar FR con Atelio como prueba; IT: Legavia Italia lo corrió 10-08→11-08 y hoy figura apagada) · ángulo «Wer weiss, wo alles liegt?» / «Unnötigen Stress der Familie ersparen».
+- **Ads Library por país:** DE https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=DE&view_all_page_id=1391989857327505
+- **Landing:** no verificada desde la nube (sin URL en la API): verificar en la PC (¿PDF o carpeta/libro impreso?, precio, checkout). Snapshots: https://www.facebook.com/ads/library/?id=1850331582762754 · https://www.facebook.com/ads/library/?id=1142995955125361
+- Score 3/4 (escalera n/e) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API (ads creados hace ≈11-12 d; producto desde el 22-oct), snapshot no verificado.
+
+**Señales del día EU (tarde, 2026-11-28):**
+- Legavia Italia IT (1347550331777702): ≥37 ads IT del 10-08 al 11-08 («La cartella di cui la tua famiglia avrà bisogno», «kit di successione», «26 documenti»), ahora ACTIVE 0 (posible apagada; ojo trampa page_ids+ACTIVE); mismo molde en IT, cementerio hasta re-medir.
+- Klarbedacht DE (1441807579016268): «Konto gesperrt» / «Ehepartner im Notfall» del 11-24/25, cohorte 0 (<7 d); re-medir ~2026-12-03.
+- Flankenlos DE (1454603844394498): «72 Stunden ohne dich. Kostenloses PDF.», lead magnet gratis de consultoría: no modelable. R+V Versicherung DE: «Notfallordner-Vorlage – kostenlos» = aseguradora.
+- FR (Myloot, Le Kit Succession) y PT (sin operador): cohorte 0.
+
 ### 🎯 «Kit Comptable Pratique 2027 · 7 cahiers + 6 bonus» (23,90 €) — Amélie Boissieu FR · `kit-contable-pdf-fr` · 2026-11-28 · sesión EU
 - **Qué es:** kit de contabilidad práctica para autónomos/pequeñas empresas: 7 cuadernos + 6 bonus, 23,90 €, con gancho «2027» (estacional por cambio de año). Formato exacto (PDF/hojas imprimibles) sin confirmar. Un solo título repetido en todos los ads.
 - **Por qué es ganador:** cohorte 7+ 44 / 50 activos de un solo page_id en FR (piso: 75 estimados) · ~15 fechas de creación distintas del 27-oct al 27-nov = operador vivo, ads de hasta 32 días · título de producto, sin cara en los ads (página con nombre de persona). Solo FR medido.
