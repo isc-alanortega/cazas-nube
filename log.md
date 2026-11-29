@@ -49,3 +49,4 @@
 ## [2026-11-28] caza-auto | BR B mapas-ingles-br (tarde) → 0 candidatos a bandeja
 ## [2026-11-28] caza-auto | EN B planes-anuales-docentes-en (tarde) → 1 candidatos a bandeja
 ## [2026-11-28] caza-auto | ES B resumenes-psicologia-es (tarde) → 2 candidatos a bandeja
+## [2026-11-29] caza-auto | EN lint cola → 0 candidatos a bandeja
