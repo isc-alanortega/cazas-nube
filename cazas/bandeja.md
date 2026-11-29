@@ -25,6 +25,19 @@ histórico.
 ## Pendientes de revisión
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
+### 🎯 Bundles imprimibles para maestros de primaria (Math Mats, Writing Mats, Daily Reading Comprehension, SEL Curriculum K-2) con lead magnet gratis — Proud to be Teaching Primary US · `planes-anuales-docentes-en` (hijo de `material-docentes-pdf`; hallado perforando el nodo) · 2026-11-28 tarde · sesión EN
+- **Qué es:** packs de recursos imprimibles para aulas K-2 («Math Mat Bundles», «Writing Mats», «Daily Reading Comprehension», «Mind + Heart SEL Curriculum for K–2», «Mindful Math Curriculum») y lead magnet «12 FREE Printable Math Mats». Formato PDF inferido; precio no visible.
+- **Por qué es ganador:** cohorte 7+ US 15/22 activos de un solo page_id · 6 fechas de creación (más viejo ~69 d) · tanda nueva hace ~1 d (7 ads) = operador vivo · página de marca temática, no persona · GB 0 (hueco).
+- **Qué hacer:** modelar un bundle de «mats»/hojas diarias por materia con regalo gratuito para captar email · destino US y GB, luego DE/FR/IT/PT (material-docentes ya rinde: Emito, EDT Labs) · ángulo «12 FREE printable» → bundle.
+- **Ads Library:** US https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=485501181563188
+- **Landing:** no visible desde la nube: verificar en la PC (precio, si es Teachers Pay Teachers/tienda propia, **y si hay cara de maestra = marca personal**).
+- Score 3/4 (escalera n/e) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API (más viejo ~69 d), snapshot no verificado.
+
+**Señales del día EN (2026-11-28 tarde):**
+- The Teaching Desk (1363375323534451): 10/27 activos (11-26 era 12/32), solo US, tanda nueva hace 1.9 d (Theatre 1); ya tiene tarjeta, sigue vivo pero la cohorte baja al borde de la vara.
+- My Nerdy Teacher by Alina V (668857513282595): ≈17/50 de cohorte 7+, pero membresía anual K-3 + voz de maestra en primera persona → marca personal/suscripción; no pasa.
+- Ola de clones «año entero ya planeado» de <7 d: Charles Whitmore (danza, 3 ads de 5.7 d), Ballet Teacher Hub, Teacher pro (inglés), To the Square Inch (mate 7º); Jennifer Mitchell PhD es persona. Re-medir ~2026-12-03.
 ### 🎯 Paquetes de plantillas Excel/Sheets de gestión de proyectos y RR. HH. («Ultimate Workflow Suite 12in1», «Project Mastery 5-Tier», «HR Essentials 4in1») — MAX SHEETS US + GB · `plantillas-negocio-word-excel` (re-medido en modo C; señal del 11-26) · 2026-11-28 · sesión EN
 - **Qué es:** bundles de hojas de cálculo listas para usar (Project Command Center, Meeting Action Tracker, Resource Allocation Planner, Sprint Planning Tracker, HR Essentials 4in1, Team Management Suite 5in1), con oferta «Up to 60% off every template», «No monthly fee. No new app.» y garantía de devolución. Formato digital (Excel/Sheets) inferido por el copy; precio no visible.
 - **Por qué es ganador:** cohorte 7+ US 12/13 activos y GB ≈18/25 activos de un solo page_id (piso de la API no alcanzado) · ≥6 fechas de creación distintas (más viejos ~46 d en US, tandas de 11-02, 11-09, 11-14, 11-23 y 11-27) · operador vivo (2 ads creados hace <1 d) · página de marca (nombre sin persona), sin cara · ángulos de beneficio escalados («Get 52 hours back this year», «Your Monday update, already built», «Save 1 hour a week, or it's free»).
