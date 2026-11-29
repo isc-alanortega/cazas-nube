@@ -165,6 +165,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-11-29 mañana | ES | lint de la cola (dom) | — | sin API | 0 tarjetas; ningún nodo ES >30 d, sin 🟡 vencidos ni re-mediciones cumplidas (próximas ~12-01 a 12-05) | sin cambios |
 | 2026-11-29 mañana | BR | lint de la cola (dom) | — | sin API | 0 tarjetas; ningún nodo BR >30 d, sin 🟡 vencidos ni re-mediciones cumplidas (próximas ~12-02 a 12-05) | sin cambios |
 | 2026-11-29 mañana | EU | lint de la cola (dom) | — | sin API | 0 tarjetas; ningún nodo EU >30 d, sin 🟡 vencidos; re-medición cumplida: Céline Moreau FR (~11-29), pendiente para la próxima corrida EU; siguientes ~12-01 a 12-03 | sin cambios |
 | 2026-11-29 mañana | EN | lint de la cola (dom) | — | sin API | 0 tarjetas; ningún nodo EN >30 d, sin 🟡 vencidos ni re-mediciones cumplidas (próximas ~12-02/12-03) | sin cambios |
