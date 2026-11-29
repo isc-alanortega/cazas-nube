@@ -416,6 +416,31 @@ BR 2026-11-25: nada que pase la vara; se barrió guia prático pdf, planilha pro
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «Mapas mentales por carrera»: 300 de TI · 210 Trastornos Mentales · 150 Neuroanatomía · 200 Ingeniería Civil — Mente Académica · `resumenes-psicologia-es` (perforado por psicología; hermano de `mapas-visuales-pro-pe`) · 2026-11-28 (tarde) · sesión ES
+- **Qué es:** packs de mapas mentales/visuales de estudio por carrera (+300 TI, 210 trastornos mentales, +150 neuroanatomía, ¡200 ingeniería civil!), página de marca sin cara en ES, moneda BRL (operador brasileño con copy en español); formato PDF inferido por los títulos, precio no visible por API. Existe un clon/hermano «Mente Academica» (1264220650119028, USD, «280 Trastornos Mentales ⭐», 3 ads, <3 d).
+- **Por qué es ganador:** cohorte 7+ de **50/50 visibles (piso; ~464 activos estimados, 394 solo en MX)** de un solo page_id · todos creados hace 12-17 d en ≥4 tandas (~17, ~16, ~12 d) y ads reciclados con `ad_delivery_start_time` hasta hace ~2 d · 4 ofertas/ángulos sobre el mismo molde · sin cara. Sin ads creados en los últimos 12 d: puede haber zombis; verificar.
+- **Qué hacer:** modelar «mapas mentales de psicología/neuro/TI» (un pack por carrera, entregable PDF) a ~US$10-17 · fuente ES (MX, resto LATAM) → destino IT, PT, FR, DE (y US en español) · mismo molde que `mapas-mentales-idiomas` EU y Mapas Visuales PRO PE; psicología es el hueco en EU · **riesgo:** posible PLR/pack revendido; oferta/precio sin leer.
+- **Ads Library por país:** MX https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=MX&view_all_page_id=1239880759219492
+- **Landing:** no visible desde la nube (sin URL en la API): verificar en la PC precio, checkout y que sea PDF. Snapshots: https://www.facebook.com/ads/library/?id=1802371644331897 · https://www.facebook.com/ads/library/?id=1701185268192033
+- Score 3/4 (escalera n/e) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API (más viejo ~17 d), snapshot no verificado.
+
+### 🎯 «207 Tarjetas Visuales de Neurociencia» + «247 Fichas Visuales de Inglés» — Roberta Lima · `resumenes-psicologia-es` (perforado por psicología) · 2026-11-28 (tarde) · sesión ES
+- **Qué es:** packs de tarjetas/fichas visuales de estudio (207 de neurociencia, 247 de inglés), copy en español, moneda USD/BRL (operador brasileño); formato PDF inferido, precio no visible. Página con nombre de persona pero títulos de producto, sin cara visible en la API: juzgar en el snapshot.
+- **Por qué es ganador:** cohorte 7+ de **16/24 activos** de un solo page_id (24 = total completo, no es piso) · ≥5 tandas (~17, ~14, ~13, ~12 d y lotes de ~4 y ~3 d): reinvierte desde hace 2,5 semanas, el mismo producto en BRL y luego USD · 2 productos.
+- **Qué hacer:** modelar tarjetas visuales de neurociencia/psicología en PDF (~US$10) · fuente ES (LATAM) → destino IT, PT, FR, DE (+ US en español) · misma familia que Mente Académica y Atlas de neurociencia (Tiempos de Liberación): el nicho «neuro visual» tiene 4-5 operadores simultáneos · **riesgo:** posible marca personal (nombre de página), verificar en la PC.
+- **Ads Library por país:** MX https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=MX&view_all_page_id=1258894240643421
+- **Landing:** no visible desde la nube: verificar en la PC. Snapshots: https://www.facebook.com/ads/library/?id=1313510060956782 · https://www.facebook.com/ads/library/?id=1133107136375745
+- Score 2/4 (escalera n/e) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API (más viejo ~17 d), snapshot no verificado.
+
+**Señales del día ES (tarde, 2026-11-28):**
+- Digital Solutions 2 (1446368681892693): «La Biblioteca Completa de Psicología Clínica» (5 ads, ~2-3 d) + «Atlas de Estética Facial Inyectable» (4 ads): cohorte 0; re-medir ~2026-12-02.
+- Educateka (264294740092396): ≥4 ads «4,97/5», ~1,5 d, sin oferta legible; sin cohorte.
+- Rey de los Resúmenes (124459140740799, «Neurociencia Aplicada a la Psicología»): 6 ads de ~4 d, cohorte 0.
+- Lucas Andrade (1030259720163941): 18 activos, 17 de 7+ d, pero «acceso de por vida desde 5,90 €» = catálogo de cursos, no infoproducto PDF; no es tarjeta.
+- Tu Vida Organizada (1281380391719573): «250 Fichas Visuales + 7 Bonos» ~<1 d (clon del molde de Color Studio), sin cohorte.
+
 ### 🎯 «Mapas visuales / mapas mentales por carrera» + «Megapack Automatización Industrial» — Mapas Visuales PRO PE · `mapas-ingenieria-es` (re-medición modo C; hijo nuevo `mapas-visuales-pro-pe`) · 2026-11-28 (mañana) · sesión ES
 - **Qué es:** catálogo de mapas visuales/mentales de estudio por carrera (Ingeniería Civil, Automatización Industrial «Megapack», inglés «15 min al día con estos apuntes»), página de marca en Perú (moneda PEN); formato PDF inferido por los títulos («apuntes», «mapas»), precio no visible por API.
 - **Por qué es ganador:** cohorte 7+ de **17/45 activos** en un solo page_id (45 = total completo, no es piso) · ≥15 tandas de creación (~71, ~68, ~65, ~60, ~54, ~51, ~45 d… y lotes nuevos de ~5, ~3, ~2, ~1 d y hoy): operador vivo que lleva 10 semanas reinvirtiendo · 4 ángulos sobre la misma oferta («Deja de estudiar con los libros, usa mapas visuales», «Megapack Automatización Industrial», «Mapas Mentales de Ingeniería Civil», «Aprende inglés con 15 min al día») · sin cara visible. Hay un hueco de ~4 semanas sin ads nuevos (de ~45 a ~5 d): los viejos pueden ser ads que nadie apagó.
