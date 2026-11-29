@@ -165,7 +165,6 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
-| 2026-11-28 tarde | EN | B perforar (sáb tarde; todos los nodos EN tocados <7 d → virgen más viejo: planes-anuales-docentes-en) | planes-anuales-docentes-en | en curso | en curso | — |
 | 2026-11-28 tarde | ES | B perforar (sáb tarde; todos los nodos ES tocados <7 d → virgen más viejo: resumenes-psicologia-es) | resumenes-psicologia-es | en curso | en curso | superficial |
 | 2026-11-28 tarde | EN | B perforar (sáb tarde; todos los nodos EN tocados <7 d → virgen más viejo: planes-anuales-docentes-en) | planes-anuales-docentes-en | 7 consultas (year-long curriculum music, sub plans bundle, full year PE, art teacher curriculum, no prep curriculum K-2, GB planning pack ALL) + 4 page_ids | 1 tarjeta: Proud to be Teaching Primary US 15/22 (GB 0); Teaching Desk 10/27; My Nerdy Teacher = membresía/personal | superficial |
 | 2026-11-28 tarde | BR | B perforar (sáb tarde; todos los nodos BR tocados <7 d → virgen más viejo: mapas-ingles-br) | mapas-ingles-br | 4 keywords nativas (mapas mentais inglês, mapinhas de inglês [0 ALL-ACTIVE], inglês do zero pdf, vocabulário inglês pdf, flashcards inglês imprimir) + 8 page_ids por subagente | 0 tarjetas: ninguna página llega a cohorte 10; Apostilas de Inglês e Alemão 9/9 (a 1 de la vara), Ingles na Ponta do Lápis ≥50 piso cohorte 0 (ola de 5 d), Fluente com Legenda 50 piso <1 d | superficial |
