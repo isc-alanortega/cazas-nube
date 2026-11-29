@@ -165,6 +165,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-11-29 mañana | BR | lint de la cola (dom) | — | sin API | 0 tarjetas; ningún nodo BR >30 d, sin 🟡 vencidos ni re-mediciones cumplidas (próximas ~12-02 a 12-05) | sin cambios |
 | 2026-11-29 mañana | EU | lint de la cola (dom) | — | sin API | 0 tarjetas; ningún nodo EU >30 d, sin 🟡 vencidos; re-medición cumplida: Céline Moreau FR (~11-29), pendiente para la próxima corrida EU; siguientes ~12-01 a 12-03 | sin cambios |
 | 2026-11-29 mañana | EN | lint de la cola (dom) | — | sin API | 0 tarjetas; ningún nodo EN >30 d, sin 🟡 vencidos ni re-mediciones cumplidas (próximas ~12-02/12-03) | sin cambios |
 | 2026-11-28 tarde | ES | B perforar (sáb tarde; todos los nodos ES tocados <7 d → virgen más viejo: resumenes-psicologia-es) | resumenes-psicologia-es | 4 consultas nativas (resúmenes psicología pdf, apuntes psicología acceso inmediato, mapas mentales psicología, resúmenes psicología ALL CL/CO/ES) + 6 page_ids | 2 tarjetas: Mente Académica 50/50 piso (~464 activos; mapas mentales por carrera, BRL); Roberta Lima 16/24 (tarjetas neurociencia/inglés, posible marca personal); señales Digital Solutions 2, Educateka, Rey de los Resúmenes, Tu Vida Organizada <3 d | superficial; re-medir ~2026-12-02 |

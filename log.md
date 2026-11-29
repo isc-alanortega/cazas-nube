@@ -51,3 +51,4 @@
 ## [2026-11-28] caza-auto | ES B resumenes-psicologia-es (tarde) → 2 candidatos a bandeja
 ## [2026-11-29] caza-auto | EN lint cola → 0 candidatos a bandeja
 ## [2026-11-29] caza-auto | EU lint cola → 0 candidatos a bandeja
+## [2026-11-29] caza-auto | BR lint cola → 0 candidatos a bandeja
