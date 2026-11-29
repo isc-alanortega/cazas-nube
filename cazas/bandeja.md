@@ -294,6 +294,8 @@ EU 2026-11-27 tarde (B haccp-restauracion): nada que pase la vara; se barrió HA
 - Crearis Digital (1111358908733137): 173 ads IT / 46 FR lanzados en <3 días, serie «X Illustré»; re-medir en 7 días.
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
+BR 2026-11-28 tarde: nada que pase la vara; se barrió mapas-ingles-br (mapas mentais inglês, inglês do zero pdf, vocabulário inglês pdf, flashcards inglês imprimir + 8 page_ids).
+Señales del día BR (tarde): Apostilas de Inglês e Alemão 9/9 (a 1 de la vara; TOEFL + mapas alemán) · Ingles na Ponta do Lápis ≥50 piso, cohorte 0 (ola 11-23, kits imprimibles ESL) · Fluente com Legenda 50 piso <1 d.
 ### 🎯 Mapas visuales de concurso de Guarda Municipal (GCM) — Mapas da Guarda BR · `mapas-visuales-concursos-br` · 2026-11-28 · sesión BR
 - **Qué es:** «416 mapas do concurso GCM Santana» / «Edital da Guarda de Santana em mapas» / «Só o que cai na prova da GCM Campinas»: pack de mapas mentales del edital de un concurso municipal concreto; formato (PDF) y precio no legibles por API.
 - **Por qué es ganador:** BR cohorte 7+ de 33 / 40 activos (un solo page_id; 40 totales, no es piso) · 9 fechas de creación distintas · el más viejo ~31 d · ads nuevos en los últimos 30 d → operador vivo · nombre de página genérico, sin marca personal visible · 2 títulos concentran 37 de 40 ads.

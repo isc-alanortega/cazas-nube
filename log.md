@@ -46,3 +46,4 @@
 
 ## [2026-11-28] caza-auto | ES C agenda mapas-ingenieria-es → 1 candidato a bandeja
 ## [2026-11-28] caza-auto | EU B dossier-familia-fr (tarde) → 1 candidatos a bandeja
+## [2026-11-28] caza-auto | BR B mapas-ingles-br (tarde) → 0 candidatos a bandeja
