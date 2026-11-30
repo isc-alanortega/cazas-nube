@@ -446,6 +446,16 @@ BR 2026-11-25: nada que pase la vara; se barrió guia prático pdf, planilha pro
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+ES 2026-11-30: nada que pase la vara; se barrió planner imprimible PDF, plantillas Excel, guía PDF, ebook digital, checklist plantillas, apuntes PDF, oposiciones, kit maestros, presupuesto Excel, pack Canva, mapas visuales (+3 page_ids).
+
+**Señales del día ES (mañana, 2026-11-30):**
+- Recursos Digitales (1233128043210260): cohorte 19/25, ≥5 tandas, «+150 profesionales ya lo usan» / «Propuesta lista para Contadoras» (USD); oferta y formato ilegibles por API, sin tarjeta: verificar en la PC si es kit de propuestas/plantillas. https://www.facebook.com/ads/library/?id=1825981575394613
+- Clientes Todos Los Días MX (1076633928864828): cohorte 11/24, «control de pedidos de tu imprenta desde MX$197», parece panel/software; sin tarjeta.
+- Aprende con Guias Profesionales (1380966491766673) 0/33 y red Aprendia (Aprende Más 6/8 + 3 pages hermanas): fichas/mapas por oficio, lanzamiento de ~2 d; re-medir ~2026-12-03.
+- Amo los Resúmenes (104138589198341): 0/24 resúmenes de medicina, ~1,6 d; re-medir ~2026-12-03.
+- Fer Rendon (1977647735819349): Excel «Finanzas Constructoras» 5/12 (+ Black Friday); sube pero no llega a 10.
+- Artesaniaenpdf (909008755629631) 0/17 y Academia Online (1430911173431201) 0/11: embudo WhatsApp sin oferta legible, creados hoy.
+
 ### 🎯 «Mapas mentales por carrera»: 300 de TI · 210 Trastornos Mentales · 150 Neuroanatomía · 200 Ingeniería Civil — Mente Académica · `resumenes-psicologia-es` (perforado por psicología; hermano de `mapas-visuales-pro-pe`) · 2026-11-28 (tarde) · sesión ES
 - **Qué es:** packs de mapas mentales/visuales de estudio por carrera (+300 TI, 210 trastornos mentales, +150 neuroanatomía, ¡200 ingeniería civil!), página de marca sin cara en ES, moneda BRL (operador brasileño con copy en español); formato PDF inferido por los títulos, precio no visible por API. Existe un clon/hermano «Mente Academica» (1264220650119028, USD, «280 Trastornos Mentales ⭐», 3 ads, <3 d).
 - **Por qué es ganador:** cohorte 7+ de **50/50 visibles (piso; ~464 activos estimados, 394 solo en MX)** de un solo page_id · todos creados hace 12-17 d en ≥4 tandas (~17, ~16, ~12 d) y ads reciclados con `ad_delivery_start_time` hasta hace ~2 d · 4 ofertas/ángulos sobre el mismo molde · sin cara. Sin ads creados en los últimos 12 d: puede haber zombis; verificar.
