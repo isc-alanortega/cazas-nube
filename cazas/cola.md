@@ -165,6 +165,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-11-29 tarde | BR | lint de la cola (dom; NUBE.md §5 manda sobre el «B perforar» del prompt: domingo = lint y nada más) | — | sin API | 0 tarjetas; ningún nodo BR >30 d (el más viejo es de 2026-11-25), sin 🟡 vencidos ni re-mediciones cumplidas; próximas ~12-02 a 12-05 | sin cambios |
 | 2026-11-29 tarde | EU | lint de la cola (dom; NUBE.md §5 manda sobre el «B perforar» del prompt: domingo = lint y nada más) | — | sin API | 0 tarjetas; ningún nodo EU >30 d (el más viejo es de 2026-11-25), sin 🟡 vencidos; re-medición cumplida: Céline Moreau FR (~11-29) sigue pendiente para la corrida EU del lunes; siguientes ~12-01 a 12-03 | sin cambios |
 | 2026-11-29 mañana | ES | lint de la cola (dom) | — | sin API | 0 tarjetas; ningún nodo ES >30 d, sin 🟡 vencidos ni re-mediciones cumplidas (próximas ~12-01 a 12-05) | sin cambios |
 | 2026-11-29 mañana | BR | lint de la cola (dom) | — | sin API | 0 tarjetas; ningún nodo BR >30 d, sin 🟡 vencidos ni re-mediciones cumplidas (próximas ~12-02 a 12-05) | sin cambios |

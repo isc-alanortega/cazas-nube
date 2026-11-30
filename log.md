@@ -54,3 +54,4 @@
 ## [2026-11-29] caza-auto | BR lint cola → 0 candidatos a bandeja
 ## [2026-11-29] caza-auto | ES lint cola → 0 candidatos a bandeja
 ## [2026-11-29] caza-auto | EU lint cola (tarde) → 0 candidatos a bandeja
+## [2026-11-29] caza-auto | BR lint cola (tarde) → 0 candidatos a bandeja
