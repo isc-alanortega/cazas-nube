@@ -335,6 +335,8 @@ EU 2026-11-27 tarde (B haccp-restauracion): nada que pase la vara; se barrió HA
 - Crearis Digital (1111358908733137): 173 ads IT / 46 FR lanzados en <3 días, serie «X Illustré»; re-medir en 7 días.
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
+BR 2026-11-30 mañana: nada nuevo que pase la vara; se re-midieron por page_id las páginas BR de tarjetas previas (11 páginas).
+Señales del día BR (C operadores): sostienen: Joaquim Marceneiro 19/29 · Descomplicando a Reforma 23/23 (sin ads nuevos hace 10 d) · Mapa Concursos 20/50 piso · Explora Ciencias 21/37 · apagada: Mapas da Guarda 0 activos (era 33/40) · cohorte a 0 por renovación de creativos (totales altos): VGL 0/50, Concurso Da Cidade 0/50, Mapas Visuais & ilustrados 0/50 · Apostilas de Inglês e Alemão 9/9 · Ingles na Ponta do Lápis 160 activos, ~40 cruzan 7 d hoy → se mide en la tarde · Certiva ola diaria <5 d.
 BR 2026-11-28 tarde: nada que pase la vara; se barrió mapas-ingles-br (mapas mentais inglês, inglês do zero pdf, vocabulário inglês pdf, flashcards inglês imprimir + 8 page_ids).
 Señales del día BR (tarde): Apostilas de Inglês e Alemão 9/9 (a 1 de la vara; TOEFL + mapas alemán) · Ingles na Ponta do Lápis ≥50 piso, cohorte 0 (ola 11-23, kits imprimibles ESL) · Fluente com Legenda 50 piso <1 d.
 ### 🎯 Mapas visuales de concurso de Guarda Municipal (GCM) — Mapas da Guarda BR · `mapas-visuales-concursos-br` · 2026-11-28 · sesión BR
