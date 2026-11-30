@@ -155,6 +155,20 @@ EN 2026-11-24 (tarde): nada que pase la vara; se barrió printable planner, inst
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «+300 cartes mentales · De A1 à C2» (mapas mentales de inglés en PDF) — Céline Moreau FR · `mapas-mentales-idiomas` · 2026-11-30 · sesión EU
+- **Qué es:** pack de «+300 cartes mentales» para aprender inglés de A1 a C2 («pour parler sans traduire»); mismo molde que Camille Dubois FR (520 mapas, tarjeta 11-26) y la red clon IT/PT. Formato y precio sin confirmar (Camille: 12,90 €; Mappe in inglese IT: «+300 por 15 €»).
+- **Por qué es ganador:** cohorte 7+ 13 / 18 activos de un solo page_id en FR (7 ads «+300 cartes» del 20/21-nov ≈9 d + 1 del 19-nov + 5 de reseñas «4,9 +1 200 avis» del 17-nov ≈10 d; 5 ads nuevos del 23 al 27-nov sin contar) · re-medición del 11-29 cumplida: pasó de 8/34 a 13/18 · segundo operador FR con la misma oferta tras Camille Dubois = molde validado, aunque podrían ser sockpuppets de un mismo operador (clones <3 d: BFS Academy 630 cartes, Esprit Académique).
+- **Qué hacer:** modelar «mapas mentales de inglés A1-C2» en PDF, no sumar al conteo la cohorte de las páginas hermanas · destino FR (probar DE/IT/PT con `Lingua Chiara` IT/DE como prueba) · ángulo «arrête de traduire dans ta tête» · ver la tarjeta de Camille Dubois (11-26) para el detalle del molde.
+- **Ads Library:** FR https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=FR&view_all_page_id=1367953336410558
+- **Landing:** no verificada desde la nube (sin URL en la API): verificar en la PC (precio, PDF o app, cara de «Céline Moreau»: página con nombre propio pero títulos de producto). Snapshots: https://www.facebook.com/ads/library/?id=2171900303693538 · https://www.facebook.com/ads/library/?id=1152474167196613
+- Score 3/4 (escalera n/e) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API (más viejo ≈10 d), snapshot no verificado.
+
+**Señales del día EU (2026-11-30):**
+- patrones-mascotas-fr: nada pasa la vara. Atelio Guides FR «+400 patrons pour chiens et chats» 7 ads del 11-25 (cohorte 0, cruzan 7 d el 12-02); Das Haustiermode-Business DE (1535677056285745) ≈8 ads de ≈4 d + >20 de hoy; Pfotenschnitt DE (1567687659755436) 11 ads de ≈1 d; Marcela's Custom Patterns IT (820219877845515) 5 ads de ≈3 d (103 cartamodelli per cani e gatti, mismo molde «103 patrones»: red clon en FR/DE/IT). Re-medir ~2026-12-03/04.
+- Sartoria a 4 Zampe IT (1356440454216963) era el molde de patrones de mascotas (ads del 10-22 al 11-06, ahora apagados) y pasó a «Digital Library» (mapping, soccorritori 118): ola cerrada. Toutou/Sur Mesure/IMCO FR: ACTIVE 0.
+- BFS Academy FR (505995965919909) «630 Cartes Mentales pour apprendre l'anglais»: ads de ≈3 d, cohorte 0; re-medir ~2026-12-03.
+
 ### 🎯 «Notfallordner zum Ausfüllen» (carpeta de emergencia familiar) — Plainleaf Publishing DE · `dossier-familia-fr` · 2026-11-28 tarde · sesión EU
 - **Qué es:** carpeta/dossier «para rellenar» que dice a la familia dónde está todo si falta alguien (documentos, contactos, poderes, seguros); ángulo «Wer weiss, wo alles liegt?». Formato y precio sin confirmar: la página también vende libros personalizados (probable físico) y el ad sale en CHF.
 - **Por qué es ganador:** cohorte 7+ 22 / 22 activos de un solo page_id en DE (ads creados el 17 y 18-nov, ≈11-12 d) · el producto se relanza en 5 fechas desde el 22-oct (10-22, 10-27, 11-04, 11-17, 11-18) = operador vivo · sin cara en los títulos · mismo molde que Atelio Guides FR (tarjeta 11-27): ya son 2 operadores del molde en 2 idiomas.
