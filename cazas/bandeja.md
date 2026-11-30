@@ -25,6 +25,20 @@ histórico.
 ## Pendientes de revisión
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
+### 🎯 Guía/cheat sheet de cortes de pelo «36 trending haircuts, step by step» para barberos y estilistas — The Haircut Map US · `guias-peinados-barberos-en` (nodo nuevo; hallado por huella `cheat sheet`) · 2026-11-30 · sesión EN
+- **Qué es:** guía digital (PDF inferido) de 36 cortes de moda paso a paso, «una página por corte», ángulo «el cheat sheet que la escuela de cosmetología no te dio». Precio no visible.
+- **Por qué es ganador:** cohorte 7+ US 36/44 activos de un solo page_id · 9+ fechas de creación (más viejo ~20 d) · tandas nuevas hasta 11-27 = operador vivo · página de marca, sin persona · un creativo repetido = escalado. GB no medido.
+- **Qué hacer:** modelar tal cual: guía visual de cortes/técnicas por tipo de cabello para profesionales · destino US y GB, luego DE/FR/IT/PT (Friseur/coiffure/parrucchiere) · ángulo «tu cliente trae una foto, abrí una página».
+- **Ads Library:** US https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=1499518683235527
+- **Landing:** no visible desde la nube: verificar en la PC (precio, formato, checkout, que no haya cara = marca personal).
+- Score 3/4 (escalera n/e) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API (más viejo ~20 d), snapshot no verificado.
+
+**Señales del día EN (2026-11-30, A huella):**
+- Studio Facile (1272162682644374): ya tiene tarjeta en PT/FR/IT; ahora también en US+GB (309 activos, GB ~63 de cohorte estimada, ad nuevo hoy): señal de apertura de ventana EN.
+- Rosie Crochet US (1219724157896197): 15/21 pero 1-2 fechas (ráfaga de 15 ads en 14 s, «5,000+ Patterns for $11.99»), posible zombi; re-medir ~12-04.
+- Notorio Media (1261298507061288) y The Kit Library (1440434845817613, 7/31, «$27» visual) y FemBooks (1428908536975654): multi-SKU $27, cohorte ≥5-7 visible; re-medir por producto ~12-04.
+- Sarah-bl US (1039128409281892) kit herbal 0/50 piso <3 d y Smart Capsule GB (782705728270652) 0/31: re-medir ~12-04.
 ### 🎯 Bundles imprimibles para maestros de primaria (Math Mats, Writing Mats, Daily Reading Comprehension, SEL Curriculum K-2) con lead magnet gratis — Proud to be Teaching Primary US · `planes-anuales-docentes-en` (hijo de `material-docentes-pdf`; hallado perforando el nodo) · 2026-11-28 tarde · sesión EN
 - **Qué es:** packs de recursos imprimibles para aulas K-2 («Math Mat Bundles», «Writing Mats», «Daily Reading Comprehension», «Mind + Heart SEL Curriculum for K–2», «Mindful Math Curriculum») y lead magnet «12 FREE Printable Math Mats». Formato PDF inferido; precio no visible.
 - **Por qué es ganador:** cohorte 7+ US 15/22 activos de un solo page_id · 6 fechas de creación (más viejo ~69 d) · tanda nueva hace ~1 d (7 ads) = operador vivo · página de marca temática, no persona · GB 0 (hueco).
