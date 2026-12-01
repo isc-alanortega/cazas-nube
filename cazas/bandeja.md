@@ -337,6 +337,16 @@ EU 2026-11-27 tarde (B haccp-restauracion): nada que pase la vara; se barrió HA
 - Crearis Digital (1111358908733137): 173 ads IT / 46 FR lanzados en <3 días, serie «X Illustré»; re-medir en 7 días.
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
+### 🎯 Materiales pedagógicos para docentes por WhatsApp — Materiais Pedagógicos BR · `kits-profesores-br` · 2026-11-30 · sesión BR
+- **Qué es:** página genérica «Materiais Pedagógicos» (page_id 759619130561032) que corre ads con embudo WhatsApp (link «api.whatsapp.com»); títulos casi vacíos, el material exacto y el precio no son legibles por API.
+- **Por qué es ganador:** cohorte 20 / 22 activos (piso no, 22 < 50), 18 fechas de creación distintas, ad más viejo de 2025-10-12 y uno creado el 2026-11-27 (operador vivo).
+- **Qué hacer:** abrir el snapshot en la PC y leer el copy: ¿qué vende (kits de atividades, planejamento) y a qué precio? Si es PDF modelable, llevarlo a FR/DE como material docente.
+- **Ads Library por país:** BR https://www.facebook.com/ads/library/?id=1363649945191963 (ad más viejo; page_id 759619130561032).
+- **Landing:** WhatsApp (nunca se le escribe al vendedor); escalera «no evaluable»; precio piso desconocido.
+- **Score:** cohorte 20/22 · longevidad por API 13 meses · marca personal no (página genérica).
+- **Decisión:** —
+- Evidencia: API; snapshot y embudo no verificados desde la nube; la oferta no está legible en el copy (verificar en la PC antes de decidir; si no es infoproducto, tirar).
+Señales del día BR (tarde, B kits-profesores-br): Atividades Educacionais 7/43 («+4 Mil cópias vendidas», a 3 de la vara) · Cursos Profissionalizantes e Materiais Pedagógicos 32/42 WhatsApp pero mezcla con material de Natal cristão y cursos (no va) · ola «Kit do Professor 2027» (Giz & Plano, Salva Aula, Clube do professor) <5 d.
 BR 2026-11-30 mañana: nada nuevo que pase la vara; se re-midieron por page_id las páginas BR de tarjetas previas (11 páginas).
 Señales del día BR (C operadores): sostienen: Joaquim Marceneiro 19/29 · Descomplicando a Reforma 23/23 (sin ads nuevos hace 10 d) · Mapa Concursos 20/50 piso · Explora Ciencias 21/37 · apagada: Mapas da Guarda 0 activos (era 33/40) · cohorte a 0 por renovación de creativos (totales altos): VGL 0/50, Concurso Da Cidade 0/50, Mapas Visuais & ilustrados 0/50 · Apostilas de Inglês e Alemão 9/9 · Ingles na Ponta do Lápis 160 activos, ~40 cruzan 7 d hoy → se mide en la tarde · Certiva ola diaria <5 d.
 BR 2026-11-28 tarde: nada que pase la vara; se barrió mapas-ingles-br (mapas mentais inglês, inglês do zero pdf, vocabulário inglês pdf, flashcards inglês imprimir + 8 page_ids).
