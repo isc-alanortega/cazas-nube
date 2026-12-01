@@ -172,6 +172,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-11-30 tarde | ES | B perforar (lun tarde; todos los nodos ES tocados <7 d → virgen más viejo: agenda-tdah-sin-fechas-es) | agenda-tdah-sin-fechas-es | en curso | en curso | — |
 | 2026-11-30 tarde | EN | B perforar (lun tarde; todos los nodos EN tocados <7 d → virgen más viejo: fichas-psicopatologia-pdf) | fichas-psicopatologia-pdf | en curso | en curso | — |
 | 2026-11-30 tarde | BR | B perforar (lun tarde; todos los nodos BR tocados <7 d → virgen más viejo: kits-profesores-br) | kits-profesores-br | 4 keywords nativas (atividades prontas professores, planejamento BNCC, kit alfabetização, material pedagógico) + 23 page_ids por subagente | 1 tarjeta: Materiais Pedagógicos BR 20/22 (WhatsApp, oferta no legible); señales Atividades Educacionais 7/43, Cursos Profissionalizantes 32/42 (mezcla religión, no va) | superficial; informe RAW/cazas-auto/2026-11-30-br-b-kits-profesores-br-tarde.md |
 | 2026-11-30 tarde | EU | B perforar (lun tarde; virgen más viejo EU libre: fichas-dibujadas-it) | fichas-dibujadas-it | 4 keywords nativas IT (schede illustrate, schemi disegnati, atlante illustrato, manuale illustrato) + page_ids Kapidea, Marco Rinaldi, Studio Facile | 0 tarjetas: toda la red IT <7 d (Kapidea 21 ads del 11-24 ≈6,3 d; Marco Rinaldi 189 ads de 11-27/28; Studio Facile 12 ads del 11-24/25) | superficial |
