@@ -25,6 +25,21 @@ histórico.
 ## Pendientes de revisión
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
+### 🎯 Kits de actividades y notas para terapeutas pediátricos (120 Activities Sorted by Problem, sensory diet, plan de sesión, qué decir a los padres) — The Play Therapy Room US+GB · `notas-clinicas-plantillas-en` · 2026-12-01 · sesión EN
+- **Qué es:** serie de kits para terapeutas infantiles (play therapy/OT): «120 Activities, Sorted by Problem», «Sensory Diet Draft in Minutes», «Tomorrow's Session, Tonight's Note», «20-Minute Groups, Already Planned», «Know What to Say to Parents»; Black Friday «+4 Free Kits». Precio y formato no visibles (la API solo trae el título).
+- **Por qué es ganador:** cohorte 7+ US 10/10 y GB 10/10 activos de un solo page_id (mismos 10 ads en ambos países; justo en la vara) · 5 fechas de creación (10-05, 10-12, 10-22, 10-24, 11-12; el más viejo 57 d) · 89 ads históricos con creación continua hasta 11-25 (operador vivo, el ad más nuevo activo tiene 19 d) · página de marca sin persona.
+- **Qué hacer:** modelar el catálogo «un problema = un set de actividades/plan de sesión» para terapeutas · destino US y GB, luego DE/FR/IT/PT (Spieltherapie/thérapie par le jeu/ludoterapia) · ángulo «tomorrow's session, already planned» + plantilla de nota en minutos. Ojo: público = terapeuta, no padres; «sensory diet» roza el nicho excluido neurokids → el dueño decide.
+- **Ads Library:** US https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=1384720518057451 · GB https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=GB&view_all_page_id=1384720518057451
+- **Landing:** no visible desde la nube (la API no trae URL): verificar en la PC (precio, PDF vs. herramienta/IA, checkout, que no haya cara = marca personal).
+- Score 3/4 (escalera n/e) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API (más viejo 57 d), snapshot no verificado.
+
+**Señales del día EN (2026-12-01 mañana, B perforar):**
+- The Clinical Documentation Kit (1500449439816931): 9/16 activos (9 del 11-13 + 7 nuevos del 11-28, incl. edición en español «1,000+ kits sold»); solo 2 fechas; no llega a 10; re-medir ~12-04.
+- Stress Free Psych NP (103325305378833): ~18 activos de 2 tandas (10-05 y 10-12, 50+ d) sin ads nuevos en 30 d → posible zombi; bundle «$29» en copy.
+- The Note Ninjas (120478321017238) US: 17 activos, todos de una sola ráfaga del 11-18 (1 fecha); re-medir ~12-04.
+- Wise Spreadsheets Shop (1224882067373571): 3/7 (templates de notas de terapia, moneda ILS); no llega.
+
 ### 🎯 Toolkit visual para terapeutas y estudiantes de psicología (72 CBT Skills, 120+ EMDR Session Maps, 200 Body Language Signals, 210 Psychopathology Sheets) — Psyacademy GB · `fichas-psicopatologia-pdf` (clon/competidor de Zentra, ya con tarjeta 11-25; hallado perforando el nodo) · 2026-11-30 tarde · sesión EN
 - **Qué es:** serie de PDF/atlas visuales de una página por concepto («CBT Atlas™», «PsychAtlas™»): «72 Illustrated CBT Skills for Sessions» («Show · Fill · Send», «Print or Share Screen»), «120+ Visual EMDR Session Maps», «200 Body Language Signals, Made Visual» y «210 Visual Psychopathology Study Sheets»; «5 bonos» en la guía. Formato digital inferido; precio no visible.
 - **Por qué es ganador:** cohorte 7+ GB 40/48 activos de un solo page_id (25 con entrega ≥7 d) · ≥8 fechas de creación (más viejo ~18.6 d; tandas de 11-11, 11-15, 11-19, 11-22, 11-23, 11-26 y 11-28) · operador vivo (ads nuevos hace <1 d) · página de marca, sin persona · un SKU nuevo cada ~4 d con el mismo molde = escalado multi-SKU. US 0 de cohorte en la muestra de EMDR (9 ads, 6.8 d, borde).
