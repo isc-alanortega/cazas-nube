@@ -68,3 +68,4 @@
 ## [2026-12-01] caza-auto | EN B perforar notas-clinicas-plantillas-en → 1 candidatos a bandeja
 ## [2026-12-01] caza-auto | EU C operadores re-medición señales EU → 0 candidatos a bandeja
 ## [2026-12-01] caza-auto | BR A huella → 1 candidatos a bandeja
+## [2026-12-01] caza-auto | ES B mapas-ingenieria-es → 0 candidatos a bandeja

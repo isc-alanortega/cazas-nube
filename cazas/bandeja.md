@@ -505,6 +505,13 @@ BR 2026-11-25: nada que pase la vara; se barrió guia prático pdf, planilha pro
 - Mapinhas de Inglês (1482528891605436): «+500 Mapinhas» 15 ads, todos <1 d; Edital Organizado (481942552171664): kits de concurso R$ 27-49, 9 ads, cohorte 2.
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
+ES 2026-12-01 (mañana, B mapas-ingenieria-es): nada que pase la vara; se barrió mapas visuales/fichas/manuales de ingeniería civil, eléctrica, minas, topografía, mecánica, industrial, hidráulica (12 consultas + 9 page_ids).
+
+**Señales del día ES (2026-12-01 mañana, B perforar):**
+- Mente Académica (1239880759219492): SKU nuevo «200 Mapas Mentales de Ingeniería Civil» 37/44 en cohorte (37 ads de un solo día de creación, ~19,7 d, + 7 de ~1 d); multi-nicho, ≈475 activos; el operador ya tiene tarjeta (11-28) → candidato a profundizar, oferta/precio no visibles.
+- Mapas Visuales PRO (1291088710759821) re-medido 19/24 (ya tiene tarjeta). C-Ingeniería PE (837918803252851): manuales ilustrados 3D + Excel S/ 15-49, 0/32 (<4,3 d), re-medir ~12-06.
+- Red Aprendia (≥13 páginas, MXN «N FICHAS»): ninguna página llega a 10 (Guias profesionales - aprendia 6/7, Guias Practicas 5/8); AGP ≈1136 activos con cohorte 0 (<5 d); Lena Braun ≈138 activos, cohorte 0.
+
 
 ### 🎯 «O planner feito pro seu cérebro» (planner TDAH «baseado em ciência») — Planner Sem Caos TDAH BR · `agenda-tdah-sin-fechas-es` (perforado; fuente BR, es el original del molde de Mente Inquieta) · 2026-11-30 (tarde) · sesión ES
 - **Qué es:** planner para TDAH en portugués («O planner feito pro seu cérebro», «O planner nº1 para TDAH, baseado em ciência»); entregable digital/PDF inferido, precio y formato no visibles por API. Es la versión original del planner «hecho para tu cerebro» que ya está como tarjeta con Mente Inquieta (ES 42/50): mismo título traducido.
