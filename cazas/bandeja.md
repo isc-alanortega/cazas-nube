@@ -473,6 +473,20 @@ BR 2026-11-25: nada que pase la vara; se barrió guia prático pdf, planilha pro
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «O planner feito pro seu cérebro» (planner TDAH «baseado em ciência») — Planner Sem Caos TDAH BR · `agenda-tdah-sin-fechas-es` (perforado; fuente BR, es el original del molde de Mente Inquieta) · 2026-11-30 (tarde) · sesión ES
+- **Qué es:** planner para TDAH en portugués («O planner feito pro seu cérebro», «O planner nº1 para TDAH, baseado em ciência»); entregable digital/PDF inferido, precio y formato no visibles por API. Es la versión original del planner «hecho para tu cerebro» que ya está como tarjeta con Mente Inquieta (ES 42/50): mismo título traducido.
+- **Por qué es ganador:** BR cohorte 7+ de 40/41 activos (conteo completo, un solo page_id; 39/39 también contados con el set ES) · ≥15 fechas de creación distintas desde ~hace 207 d hasta ~hace 2 d (lote nuevo del 11-28): operador vivo que reinvierte meses · ad más viejo ~207 d, 2 hooks que rotan («baseado em ciência» → «feito pro seu cérebro») · página de marca, sin cara en los títulos.
+- **Qué hacer:** modelar el planner TDAH con respaldo «basado en ciencia» + «hecho para tu cerebro» · fuente BR → destino US y GB (en inglés; ahí la red `ADHD Brain Dump Planner Pad` es física), luego DE, FR, IT, PT · ojo: los clones en español de este molde (Chiara Bellini AR 8 ads, Aline Morais, Herramientas Terapeuticas) están todos **inactivos** (ALL > 0, ACTIVE 0): el molde sobrevive en BR y en Mente Inquieta (ES), no en el resto del hispano.
+- **Ads Library por país:** BR https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=841724172349872
+- **Landing:** no visible desde la nube (sin URL en la API): verificar en la PC precio, checkout y que el entregable sea PDF/app y no físico. Snapshots (los 2 más viejos): https://www.facebook.com/ads/library/?id=4337496039796991 · https://www.facebook.com/ads/library/?id=1731797638482273
+- Score 3/4 (escalera n/e) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API (más viejo ~207 d), snapshot no verificado.
+
+**Señales del día ES (tarde, 2026-11-30):**
+- Mente Inquieta (1335956396276935): re-medido 42/50 piso (50 activos, 8 ads de ~2-3 d, lote nuevo hace ~1 d: sigue escalando); ya tiene tarjeta (11-27).
+- Mente en Orden (1381307301734523) 0/13 y Síntesis propia (1369314172941905) 0/35 (todo <6 d, ola de lanzamiento); Visión Vida «Agenda Digital Perpetua» 0/7 y Modo Fluir 0/9 (<4 d); Nova Habits AR (agenda de papel, físico): sin tarjeta. Re-medir Síntesis propia y Mente en Orden ~2026-12-04.
+- Casa Tranquila (1333650446508238): sin cambio, 4/4 (último lote del 11-24); El Manual Del Orden / Guiasfera no reaparecen.
+
 ES 2026-11-30: nada que pase la vara; se barrió planner imprimible PDF, plantillas Excel, guía PDF, ebook digital, checklist plantillas, apuntes PDF, oposiciones, kit maestros, presupuesto Excel, pack Canva, mapas visuales (+3 page_ids).
 
 **Señales del día ES (mañana, 2026-11-30):**
