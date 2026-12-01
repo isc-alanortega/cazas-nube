@@ -155,6 +155,8 @@ EN 2026-11-24 (tarde): nada que pase la vara; se barrió printable planner, inst
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+EU 2026-11-30 tarde: nada que pase la vara; se barrió IT (schede illustrate, schemi disegnati, atlante illustrato, manuale illustrato; Kapidea, Marco Rinaldi, Studio Facile): toda la red <7 d. Re-medir Kapidea y Studio Facile IT ~12-02, Marco Rinaldi ~12-04.
+
 ### 🎯 «+300 cartes mentales · De A1 à C2» (mapas mentales de inglés en PDF) — Céline Moreau FR · `mapas-mentales-idiomas` · 2026-11-30 · sesión EU
 - **Qué es:** pack de «+300 cartes mentales» para aprender inglés de A1 a C2 («pour parler sans traduire»); mismo molde que Camille Dubois FR (520 mapas, tarjeta 11-26) y la red clon IT/PT. Formato y precio sin confirmar (Camille: 12,90 €; Mappe in inglese IT: «+300 por 15 €»).
 - **Por qué es ganador:** cohorte 7+ 13 / 18 activos de un solo page_id en FR (7 ads «+300 cartes» del 20/21-nov ≈9 d + 1 del 19-nov + 5 de reseñas «4,9 +1 200 avis» del 17-nov ≈10 d; 5 ads nuevos del 23 al 27-nov sin contar) · re-medición del 11-29 cumplida: pasó de 8/34 a 13/18 · segundo operador FR con la misma oferta tras Camille Dubois = molde validado, aunque podrían ser sockpuppets de un mismo operador (clones <3 d: BFS Academy 630 cartes, Esprit Académique).
