@@ -66,3 +66,4 @@
 ## [2026-11-30] caza-auto | EN B perforar fichas-psicopatologia-pdf (tarde) → 1 candidatos a bandeja
 ## [2026-11-30] caza-auto | ES B agenda-tdah-sin-fechas-es (tarde) → 1 candidatos a bandeja
 ## [2026-12-01] caza-auto | EN B perforar notas-clinicas-plantillas-en → 1 candidatos a bandeja
+## [2026-12-01] caza-auto | EU C operadores re-medición señales EU → 0 candidatos a bandeja

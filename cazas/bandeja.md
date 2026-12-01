@@ -185,6 +185,15 @@ EN 2026-11-24 (tarde): nada que pase la vara; se barrió printable planner, inst
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+**EU 2026-12-01 (C operadores): nada nuevo que pase la vara; se re-midieron 14 page_ids (todo lo que pasa ya es tarjeta pendiente).**
+**Señales del día EU (2026-12-01, C operadores):**
+- Atelio Guides FR (1363006713573237): SKU nuevo «+400 patrons pour chiens et chats» (7 ads del 11-25, sin cohorte aún; cruza con nodo patrones-mascotas-fr) + país nuevo DE (5 ads «Kostenloser Test», 12-01, <7 d); dossier sigue 21/50 piso.
+- Rachel Bennett (280579905138659, tarjeta Kita 11-25): ya corre en DE 19/50 piso, IT ~20/50 (est 85) y PT 29/50 (est 57), más ES/CZ sin medir = ventana abierta en 3+ países; posibles SKU nuevos por título (trazar el nombre, cuento de dormir). Cohorte por país, piso.
+- Céline Moreau FR (1367953336410558): cayó de 13/18 a 0/9 (todos los ads del 11-25 al 12-01, renovación de creativos): re-medir ~12-07 antes de decidir la tarjeta del 11-30.
+- Leah Marlowe DE (1156064160915083): de ≥23/25 a 6 ads nuevos (0 cohorte) con embudo «Kommentiere STRICK»: la tarjeta del 11-26 quedó con la cohorte apagada.
+- Claire Dubois: FR 45/50 piso (creció); DE apagada (ACTIVE 0, ALL 25).
+- Sostienen: Amélie Boissieu FR 41/50 piso, Plainleaf DE 22/22, L'Année Prête FR 14/23, Emito DE 50/50 piso y EDT Labs FR 27/36, Mappe di Fluidità IT 50/50 piso, Lingua Chiara DE 41/50 piso (IT y Camille Dubois FR: top 50 todo reciente, no miden); Legavia IT sigue apagada.
+
 EU 2026-11-30 tarde: nada que pase la vara; se barrió IT (schede illustrate, schemi disegnati, atlante illustrato, manuale illustrato; Kapidea, Marco Rinaldi, Studio Facile): toda la red <7 d. Re-medir Kapidea y Studio Facile IT ~12-02, Marco Rinaldi ~12-04.
 
 ### 🎯 «+300 cartes mentales · De A1 à C2» (mapas mentales de inglés en PDF) — Céline Moreau FR · `mapas-mentales-idiomas` · 2026-11-30 · sesión EU
