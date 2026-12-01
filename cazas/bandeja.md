@@ -25,6 +25,21 @@ histórico.
 ## Pendientes de revisión
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
+### 🎯 Toolkit visual para terapeutas y estudiantes de psicología (72 CBT Skills, 120+ EMDR Session Maps, 200 Body Language Signals, 210 Psychopathology Sheets) — Psyacademy GB · `fichas-psicopatologia-pdf` (clon/competidor de Zentra, ya con tarjeta 11-25; hallado perforando el nodo) · 2026-11-30 tarde · sesión EN
+- **Qué es:** serie de PDF/atlas visuales de una página por concepto («CBT Atlas™», «PsychAtlas™»): «72 Illustrated CBT Skills for Sessions» («Show · Fill · Send», «Print or Share Screen»), «120+ Visual EMDR Session Maps», «200 Body Language Signals, Made Visual» y «210 Visual Psychopathology Study Sheets»; «5 bonos» en la guía. Formato digital inferido; precio no visible.
+- **Por qué es ganador:** cohorte 7+ GB 40/48 activos de un solo page_id (25 con entrega ≥7 d) · ≥8 fechas de creación (más viejo ~18.6 d; tandas de 11-11, 11-15, 11-19, 11-22, 11-23, 11-26 y 11-28) · operador vivo (ads nuevos hace <1 d) · página de marca, sin persona · un SKU nuevo cada ~4 d con el mismo molde = escalado multi-SKU. US 0 de cohorte en la muestra de EMDR (9 ads, 6.8 d, borde).
+- **Qué hacer:** modelar una serie «un tema = una hoja visual» para clínicos (CBT, EMDR, lenguaje corporal) además de la de psicopatología · destino US y GB (ya corre en GB), luego DE/FR/IT/PT (Psychotherapie/psychothérapie/psicoterapia) · ángulo «Stop explaining CBT. Show it.» + pantalla compartida en telesalud.
+- **Ads Library:** GB https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=GB&view_all_page_id=944317715424068 · US https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=944317715424068
+- **Landing:** no visible desde la nube (el API no trae la URL): verificar en la PC (precio, formato, checkout, que no haya cara = marca personal). Ojo: Psyacademy también corre anuncios en español sobre terapia de pareja (nicho excluido «relaciones»; no se modela).
+- Score 3/4 (escalera n/e) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API (más viejo ~18.6 d), snapshot no verificado.
+
+**Señales del día EN (2026-11-30 tarde, B perforar):**
+- Zentra Digital (1105623172639006): ya tiene tarjeta; re-medido US+GB cohorte ≥12 en una muestra de 50 de 80 activos (la ola de 11-23 + dos ads de 11-20); sigue vivo (ads nuevos 11-30).
+- Psychology Made Visual (1390501117490655) US+GB: 7/7 (todos de 11-22), «220 DSM-5-TR maps + 6 bonuses»; llega a 7, no a 10; re-medir ~12-04.
+- Sasha Michells (1326658733867606): clon de «210 Visual Psychopathology Study Sheets» pero página multi-producto (cookie bible, Route 66, «From Frustration to Success»), todo <5 d; no modelable.
+- Nexora (1198702456659886; 1.221 ads): fábrica multi-SKU (nursing, boudoir, biología, trance); «240 Visual Nursing Study Sheets» 10 ads de 4.8 d, cohorte 0; re-medir ~12-04. Alex Carter «120 Visual PPL Study Sheets UK CAA £14,90» (aviación, <1 d) y Mia Parker skincare (<1 d): moldes nuevos, re-medir ~12-07.
+- Red «Student Visual Atlas» (Allsetvault 1164939496707056, Zonaebook.pro 858351214021820, DigitalCenter.pro 1101179479753110): ads por carrera de 3-5 d, cohorte 0; re-medir ~12-05.
 ### 🎯 Guía/cheat sheet de cortes de pelo «36 trending haircuts, step by step» para barberos y estilistas — The Haircut Map US · `guias-peinados-barberos-en` (nodo nuevo; hallado por huella `cheat sheet`) · 2026-11-30 · sesión EN
 - **Qué es:** guía digital (PDF inferido) de 36 cortes de moda paso a paso, «una página por corte», ángulo «el cheat sheet que la escuela de cosmetología no te dio». Precio no visible.
 - **Por qué es ganador:** cohorte 7+ US 36/44 activos de un solo page_id · 9+ fechas de creación (más viejo ~20 d) · tandas nuevas hasta 11-27 = operador vivo · página de marca, sin persona · un creativo repetido = escalado. GB no medido.

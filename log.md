@@ -63,3 +63,4 @@
 ## [2026-11-30] caza-auto | ES A huella → 0 candidatos a bandeja
 ## [2026-11-30] caza-auto | EU B perforar fichas-dibujadas-it (tarde) → 0 candidatos a bandeja
 ## [2026-11-30] caza-auto | BR B kits-profesores-br (tarde) → 1 candidatos a bandeja
+## [2026-11-30] caza-auto | EN B perforar fichas-psicopatologia-pdf (tarde) → 1 candidatos a bandeja
