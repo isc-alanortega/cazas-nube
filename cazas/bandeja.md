@@ -376,6 +376,15 @@ EU 2026-11-27 tarde (B haccp-restauracion): nada que pase la vara; se barrió HA
 - Crearis Digital (1111358908733137): 173 ads IT / 46 FR lanzados en <3 días, serie «X Illustré»; re-medir en 7 días.
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
+### 🎯 Revisiones en audio + mapas mentales de enfermería/EBSERH a R$ 5,90 — Alessandra Almeida BR · `enfermagem-audio-revisoes-br` · 2026-12-01 · sesión BR
+- **Qué es:** catálogo de estudio para salud a precio piso R$ 5,90: «Revisões em áudio + mapas mentais», «50 Revisões de Enfermagem em Áudio», «600 Questões Comentadas para EBSERH», videoaulas por cargo (farmacéutico, fisioterapia) y «Quest» (estudiar jugando); formato exacto (PDF/audio/app) no legible por API.
+- **Por qué es ganador:** BR cohorte 7+ de 18 / 23 activos (un solo page_id, no es piso) · 14 fechas de creación · más viejo ~79 d · ad nuevo de hace <1 d → operador vivo.
+- **Qué hacer:** abrir un snapshot en la PC: ¿entrega audio/mapas descargables (modelable) o es un app tipo «Quest»? Si es descargable, molde «repaso en audio + mapas por carrera de salud a precio piso» → FR/IT/DE (formación sanitaria, concursos).
+- **Ads Library por país:** BR https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1190561410812649 (más viejo: https://www.facebook.com/ads/library/?id=1028655656894023).
+- **Landing:** no verificada desde la nube (sin URL en el copy).
+- **Score:** cohorte 18/23 · longevidad por API ~79 d, snapshot no verificado · escalera n/e · marca personal no visible (nombre de persona en la página, verificar) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube; posible marca personal y posible app (verificar en la PC antes de decidir).
+Señales del día BR (A huella): DireitoReverso 23/45 («Memory Master» jogoprf/appc/jogogcm, parece app/juego, no PDF) · Klareza Financeira 9/28 (imposto 2027, a 1 de la vara; servicio contable) · Práticas Guiadas Pedagógicas 3/10 (kit de fechamento R$ 27,90, ola 25 d) · InternaPocus 2/12 · Central do Engenheiro 0/28 (mapas visuais de motores, <2 d) · Valéria Moura 0/39 (PCP R$ 147, <6 d) · Psicologia 100 mapas R$ 9,90 0/14 (<2 d) · Revisão Civil 0/15 · Reescrevendo seu Caminho 0/50 piso (numerología, <5 d).
 ### 🎯 Materiales pedagógicos para docentes por WhatsApp — Materiais Pedagógicos BR · `kits-profesores-br` · 2026-11-30 · sesión BR
 - **Qué es:** página genérica «Materiais Pedagógicos» (page_id 759619130561032) que corre ads con embudo WhatsApp (link «api.whatsapp.com»); títulos casi vacíos, el material exacto y el precio no son legibles por API.
 - **Por qué es ganador:** cohorte 20 / 22 activos (piso no, 22 < 50), 18 fechas de creación distintas, ad más viejo de 2025-10-12 y uno creado el 2026-11-27 (operador vivo).
