@@ -25,6 +25,31 @@ histórico.
 ## Pendientes de revisión
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
+### 🎯 Guías ilustradas de precios y cotización para oficios («The Money Side of X. Explained With Drawings.», Same Room. One Bid Is $512 Short.) — By Made Simple US · `guias-visuales-oficios-multi-sku` · 2026-12-01 tarde · sesión EN
+- **Qué es:** serie multi-SKU de guías dibujadas sobre cuánto cobrar y cómo cotizar, una por oficio (drywall, carpintería, plomería, pintura, pisos, albañilería, pool service, mobile detailing, camión volquete, hot shot, pressure washing, roofing). Formato digital inferido (guía/PDF dibujado); precio no visible (la API solo trae el título).
+- **Por qué es ganador:** cohorte 7+ US 11/41 activos de un solo page_id (GB 4/9; piso: el conteo sin filtro topa en 50) · 3 tandas viejas (inicio 11-09, 11-11 y 11-19; más viejo ~22 d) + ≥6 fechas de creación en total · operador vivo (ads nuevos hace <1 d) · página de marca sin persona · un SKU nuevo por oficio cada pocos días con el mismo molde = escalado multi-SKU. Ojo: red de páginas hermanas del mismo molde (Trucking Made Simple, Made Easy, Landscaping Made Simple, US Insurance Made Simple…), todas con ads <1 d: no se suman.
+- **Qué hacer:** modelar tal cual: «un oficio = una guía visual de precios/cotización» (el ángulo «same job, one quote is $X short» es el gancho) · destino US y GB, luego DE/FR/IT/PT (Handwerker-Kalkulation / devis artisans / preventivi / orçamento) · ojo: los ads dicen $ en GB (£ en el copy de algunos).
+- **Ads Library:** US https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=1335135919689466 · GB https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=GB&view_all_page_id=1335135919689466
+- **Landing:** no visible desde la nube (la API no trae URL): verificar en la PC (precio, PDF vs. calculadora/app, checkout).
+- Score 3/4 (escalera n/e) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API (más viejo ~22 d; cohorte de 3 tandas con inicio 11-09, 11-11 y 11-19), snapshot no verificado.
+
+### 🎯 Guía visual para juzgar ganado de carne («Learn to evaluate beef cattle», «The guide + 4 free bonuses») — Stockman's Eye US+GB · `guias-visuales-oficios-multi-sku` · 2026-12-01 tarde · sesión EN
+- **Qué es:** guía para comprar/juzgar novillos por la conformación (patas, costilla, madurez temprana) con 4 bonos gratis; ads tipo quiz «same weight, same price: which one do you take?». Formato (PDF o video) y precio no visibles.
+- **Por qué es ganador:** cohorte 7+ US 10/41 y GB 10/31 activos de un solo page_id (los mismos 10 ads; justo en la vara) · los 10 con inicio 11-22/11-23 (más viejo ~8,9 d) y tandas más nuevas (11-24, 11-26, 11-27, 11-29, 12-01) · operador vivo (ads de hace <1 d) · página de marca sin persona · hermana `The Stockman's Eye` (1398344513369834) con ads de hoy, no sumada.
+- **Qué hacer:** modelar «cómo leer un animal antes de comprar» como guía visual con quiz · destino US y GB; DE/FR/IT/PT solo si el nicho ganadero tiene tracción (Rinder beurteilen / juger un bovin / valutare bovini). Ojo: nicho muy angosto y puede ser video; el dueño decide.
+- **Ads Library:** US https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=1441934369008955 · GB https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=GB&view_all_page_id=1441934369008955
+- **Landing:** no visible desde la nube (la API no trae URL): verificar en la PC (PDF vs. video/curso, precio, checkout, que no haya cara).
+- Score 2/4 (escalera n/e) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API (más viejo ~8,9 d), snapshot no verificado.
+
+**Señales del día EN (2026-12-01 tarde, B perforar):**
+- Oliver Smith (1240345179171490): «100+ 3D Printing Configuration Guides» 9/21 activos (US+GB; ads de 10-31 a 11-26, más viejo ~42 d), a 1 de la vara; nombre de persona, verificar cara en la PC; re-medir ~12-04. Hermana The Creative Bench (1360892823783502) «80+ Bambu Studio Visual Guides» 3 ads <3 d.
+- Maestrías Digitales (1242730725591726): «All of Math/Chemistry/US History in 100 Maps», ~270 activos todos <3 d; cohorte 0; re-medir ~12-05.
+- Veterans Claim Map (1524037214118576) y Disability Claim Map (1502022972989056): hojas visuales de reclamos VA/SSDI, 173 activos <2 d; cohorte 0; área legal/servicios, observar.
+- Red «Made Simple» (Trucking 4/10, Made Easy, Landscaping, US Insurance, Real Estate, Esthetics, Therapy): todo <1 d salvo Trucking; re-medir ~12-05.
+- Olivia Morgan (1565866733266403) «210 Mental Health Visual Study Maps»: 1 ad <1 d (clon del molde Zentra/Psyacademy ya con tarjeta); sin cohorte.
+
 ### 🎯 Kits de actividades y notas para terapeutas pediátricos (120 Activities Sorted by Problem, sensory diet, plan de sesión, qué decir a los padres) — The Play Therapy Room US+GB · `notas-clinicas-plantillas-en` · 2026-12-01 · sesión EN
 - **Qué es:** serie de kits para terapeutas infantiles (play therapy/OT): «120 Activities, Sorted by Problem», «Sensory Diet Draft in Minutes», «Tomorrow's Session, Tonight's Note», «20-Minute Groups, Already Planned», «Know What to Say to Parents»; Black Friday «+4 Free Kits». Precio y formato no visibles (la API solo trae el título).
 - **Por qué es ganador:** cohorte 7+ US 10/10 y GB 10/10 activos de un solo page_id (mismos 10 ads en ambos países; justo en la vara) · 5 fechas de creación (10-05, 10-12, 10-22, 10-24, 11-12; el más viejo 57 d) · 89 ads históricos con creación continua hasta 11-25 (operador vivo, el ad más nuevo activo tiene 19 d) · página de marca sin persona.

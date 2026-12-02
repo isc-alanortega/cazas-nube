@@ -74,3 +74,4 @@
 
 ## [2026-12-01] caza-auto | BR B planos-carpinteria-br (tarde) → 1 candidatos a bandeja
 ## [2026-12-01] caza-auto | ES B propuestas-profesionales-es (tarde) → 0 candidatos a bandeja (Recursos Digitales 31/37, oferta ilegible: señal)
+## [2026-12-01] caza-auto | EN B perforar guias-visuales-oficios-multi-sku (tarde) → 2 candidatos a bandeja
