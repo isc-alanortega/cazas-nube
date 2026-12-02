@@ -77,3 +77,4 @@
 ## [2026-12-01] caza-auto | EN B perforar guias-visuales-oficios-multi-sku (tarde) → 2 candidatos a bandeja
 ## [2026-12-02] caza-auto | EN C operadores (re-medición 7 page_ids) → 0 candidatos a bandeja (Oliver Smith 9/25, a 1 de la vara)
 ## [2026-12-02] caza-auto | EU A huella → 2 candidatos a bandeja (Laboratori Pronti IT 32/50, Kit de Documentos do Consultório PT 25/32)
+## [2026-12-02] caza-auto | BR perforar apostilas-concurso-municipal-br → 2 candidatos a bandeja

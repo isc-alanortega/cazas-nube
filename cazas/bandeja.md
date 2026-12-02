@@ -440,6 +440,27 @@ EU 2026-11-27 tarde (B haccp-restauracion): nada que pase la vara; se barrió HA
 - Crearis Digital (1111358908733137): 173 ads IT / 46 FR lanzados en <3 días, serie «X Illustré»; re-medir en 7 días.
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
+### 🎯 Apostilas de concurso por edital a R$ 29,90–37,90 — Aprovaconcursobb BR · `apostilas-concurso-municipal-br` · 2026-12-02 · sesión BR
+- **Qué es:** apostilas (presumiblemente PDF) por concurso/edital: SEDUC MA/AM, SEE-SP, TJ-SP, GCM Angra, DETRAN-MA, Jandira; precio en el título, R$ 29,90–37,90 (aprox., moneda de IP).
+- **Por qué es ganador:** BR cohorte 7+ de 35 / 50 activos (piso, la página tiene ~233) · un solo page_id · ~15 fechas de creación (11-15 → 12-02) → operador vivo y escalonado · un ad nuevo por edital (molde reproducible) · longevidad por API, snapshot no verificado desde la nube.
+- **Qué hacer:** abrir un snapshot en la PC: ¿PDF o curso/app?, ¿checkout o WhatsApp?, ¿persona con cara? Si es modelable: molde «apostila por edital» → PT (concursos públicos) / IT (concorsi pubblici, dispense per concorso) con un ad por convocatoria; ojo: la oferta depende de convocatorias locales.
+- **Ads Library:** [BR · Aprovaconcursobb](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1067637653109051)
+- **Landing:** no disponible por API; embudo no verificado desde la nube: verificar en la PC antes de decidir.
+- Score — · Evidencia: API; snapshot y embudo no verificados desde la nube · Decisión: —
+
+### 🎯 Apostilas digitais de concurso municipal (WhatsApp) — Apostilas Digitais BR · `apostilas-concurso-municipal-br` · 2026-12-02 · sesión BR
+- **Qué es:** apostilas de concurso por prefeitura (Aparecida de Goiânia-GO, Boa Viagem-CE «pós-edital + 3 bônus»); CTA «Fale conosco» → embudo WhatsApp/Messenger probable; precio no legible (piso: no evaluable).
+- **Por qué es ganador:** BR cohorte 7+ de 10 / 30 activos (justo en la vara: los 10 son un solo lote del 11-23 sin oferta en el título; el resto, 12-01/02, sí la trae) · un solo page_id · 3 fechas de creación, ads nuevos <2 d → operador vivo · longevidad por API ~8 d.
+- **Qué hacer:** arbitraje de embudo: probar la landing a un precio piso; comprobar en la PC que el lote del 11-23 vende lo mismo; mismo destino y molde que la tarjeta de Aprovaconcursobb (PT/IT). Reserva: cohorte mínima y de un solo día.
+- **Ads Library:** [BR · Apostilas Digitais](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=104515792564994)
+- **Landing:** WA: ficha por reconstruir; se desconoce precio, formato (PDF/impreso) y respuesta del vendedor (no se le escribe).
+- Score — · escalera n/e · Evidencia: API; snapshot y embudo no verificados desde la nube · Decisión: —
+
+Señales del día BR:
+- Método Supera.con 213644898494314: cohorte 13/20 (5 fechas 11-04→11-25), títulos vacíos/«Fale conosco» y «Curso online + Apostila» → mezcla con curso; verificar en la PC.
+- Aprova Concursos 944287872093252 (PRF) 5/36 y Aprovex 231136366760782 9/38 (USD, app de questões): cerca, re-medir ~2026-12-06.
+- Ola <3 d sin cohorte: Edital Master (50 piso, R$ 57–67), QC Aprova «65% OFF» (50 piso), 8020dosconcursos R$ 19,90, Concursos Brasil, Seu Polícia (GCM 2027), MJB Editora «Mapa Visual GCM»: re-medir ~2026-12-09.
+- Canjicayt (GCM Campinas «100 vagas») = lead/noticia, no es producto.
 ### 🎯 Planos PDF de marcenaria «Pegue Seus Projetos» + lembrancinhas — Marceneiro Gabriel BR · `planos-carpinteria-br` · 2026-12-01 · sesión BR
 - **Qué es:** proyectos/planos de carpintería y lembrancinhas (souvenirs) de madera, presumiblemente PDF con medidas; precio no legible (moneda del ad: USD). Misma plantilla de títulos que la red «Marceneiro <nombre>» (Junin 3/9, Jorge 0/4) y que Joaquim Marceneiro (tarjeta pendiente).
 - **Por qué es ganador:** BR cohorte 7+ de 26 / 50 activos (piso: la página tiene ~81) · un solo page_id · 6 fechas de creación (11-23 → 12-01) → operador vivo y escalonado · 2 SKUs («Projetos» x35, «Lembrancinhas» x15) · mismo molde corriendo en 4+ páginas.
