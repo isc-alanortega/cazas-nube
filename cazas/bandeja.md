@@ -212,6 +212,29 @@ EN 2026-11-24 (tarde): nada que pase la vara; se barrió printable planner, inst
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «150+ dinamiche di gruppo, mai più le solite» (kit de dinámicas para facilitadores, docentes y equipos) — Laboratori Pronti IT · `kits-dinamicas-grupo-it` · 2026-12-02 · sesión EU
+- **Qué es:** kit digital de dinámicas «già pronte» para llevar a un grupo (clima de clase, workshops de empresa, grupos de bienestar, encuentros de padres, team day): «150+ dinamiche», «pronto in 10 minuti», «zero materiali». Formato y precio sin confirmar.
+- **Por qué es ganador:** cohorte 7+ 32 / 50 activos (piso: devuelve 50 de est. 158) de un solo page_id en IT; lotes de creativos en 5 fechas desde el 28-oct (ads de hasta ~35 d) y lote nuevo del 12-01 = operador vivo; sin persona en el nombre de página; DE/FR/PT = 0 (mercado abierto).
+- **Qué hacer:** modelar «kit de dinámicas de grupo listas» por contexto (aula / equipo / bienestar / padres) · destino IT, luego FR/DE/PT (nadie lo corre) · ángulo «niente sermone, un gioco» / «pronto in 10 minuti, zero materiali».
+- **Ads Library por país:** IT https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&view_all_page_id=1382771494909214
+- **Landing:** no está en la API (embudo no verificado desde la nube: verificar en la PC antes de decidir; precio, PDF vs. curso en vivo/servicio).
+- Score 3/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API (más viejo ≈35 d), snapshot no verificado.
+
+### 🎯 «294 modelos editáveis para o seu consultório» (kit de documentos para psicólogos) — Kit de Documentos do Consultório PT · `kit-documentos-consultorio-pt` · 2026-12-02 · sesión EU
+- **Qué es:** kit de 294 documentos editables para consulta de psicología (consentimiento, regla de faltas, declaraciones, notas de sesión, cabecera con nombre y cédula); mismo molde que las notas clínicas EN y el kit psicológico IT («Oltre 270 documenti»).
+- **Por qué es ganador:** cohorte 7+ 25 / 32 activos de un solo page_id en PT; lotes del 11-08, 11-12, 11-24 y 7 ads nuevos hoy (operador vivo); ads de hasta ~24 d; sin persona en el nombre de página; molde hermano en IT (Kit di Documenti Psicologici, 2/14, lote nuevo 11-26).
+- **Qué hacer:** modelar «kit de documentos del consultorio» por profesión (psicólogo / terapeuta / nutri) · destino PT (cédula = Ordem dos Psicólogos), probar IT/FR/DE · ángulo «a papelada de antes e depois da sessão» / «a terceira falta seguida».
+- **Ads Library por país:** PT https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=PT&view_all_page_id=1331767043363980
+- **Landing:** no está en la API (embudo no verificado desde la nube: verificar en la PC antes de decidir; precio, PDF/Word vs. app).
+- Score 3/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API (más viejo ≈24 d), snapshot no verificado.
+
+**Señales del día EU (2026-12-02, A huella):**
+- Kit di Documenti Psicologici IT (1316795101520270): 2/14, «Oltre 270 documenti per psicologi» (2 ads de sept) + lote nuevo 11-26 «Quando la carta ti sommerge» (<7 d): mismo molde que Kit de Documentos PT; re-medir ~12-04. Elmbridge Editions PT (109366474804212) «+120 documentos para psicólogos» 1 ad hoy.
+- Baustellen-Paket DE (1528931866959482) «Baustellen-Paket 2027»: 17 ads, 0 de cohorte (más viejo 11-26): re-medir ~12-04.
+- Pasta do Consultor PT (1392466677291802) 3 ads del 11-24 (≈8 d, Excel «fim do mês»): sin medir. One Click Templates FR (294040147136220) 6 ads <3 d (Sashiko); Punto Digital IT (222625143077846) 2/7 (manualidades de Navidad).
+
 ### 🎯 «7 Bände · 56 Klangsitzungen · 5 Boni» (kit de sesiones de sonoterapia / Klangschalen, 27 €) — ProfessionalHub DE · `kits-sesiones-profesionales-pdf` · 2026-12-01 · sesión EU
 - **Qué es:** kit digital para instructores de cuencos tibetanos: 7 volúmenes con 56 sesiones planeadas «Wort für Wort» (Klangreisen, Klangabende, Atlas de cuencos) + 5 bonos; precio en el copy: 27 €. Misma página vende el mismo molde («84 sesiones · 7 tomos + 5 bonus») para yoga infantil, yoga en silla, autohipnosis y otros oficios.
 - **Por qué es ganador:** cohorte 20/68 activos en DE (18/68 por fecha de inicio), ≥10 fechas de creación y ads creados hoy (operador vivo); longevidad máx ~12 d por API; fábrica multi-SKU y ahora 368 ads nuevos en FR/IT/PT (<1 d). Sin persona en el nombre de página (no marca personal).
