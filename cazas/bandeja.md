@@ -528,6 +528,12 @@ BR 2026-11-25: nada que pase la vara; se barrió guia prático pdf, planilha pro
 - Mapinhas de Inglês (1482528891605436): «+500 Mapinhas» 15 ads, todos <1 d; Edital Organizado (481942552171664): kits de concurso R$ 27-49, 9 ads, cohorte 2.
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
+ES 2026-12-01 (tarde, B propuestas-profesionales-es): nada que pase la vara; se barrió propuestas/cotizaciones/contratos/plantillas por profesión (contadoras, arquitectos, diseñadores, freelancers; 8 consultas + 1 page_id).
+
+**Señales del día ES (2026-12-01 tarde, B perforar):**
+- Recursos Digitales (1233128043210260): re-medido **31/37** en cohorte 7+ (11-30: 19/25), ≥9 fechas de creación (11-07 a 11-30), ad más viejo ~23 d, un solo page_id, USD; sin tarjeta porque la oferta sigue ilegible por API (títulos «+150 profesionales ya lo usan», «Propuesta lista para Contadoras»; sin cuerpo ni URL). Es el único operador del molde «propuesta lista para <profesión>» → **prioridad para verificar landing/precio/formato en la PC**; si es kit de propuestas digital, pasa. https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=MX&view_all_page_id=1233128043210260
+- Cotizaciones/diseñadores y arquitectos: solo agencias de servicios (Bomp Agency, UVA) → no aplica.
+
 ES 2026-12-01 (mañana, B mapas-ingenieria-es): nada que pase la vara; se barrió mapas visuales/fichas/manuales de ingeniería civil, eléctrica, minas, topografía, mecánica, industrial, hidráulica (12 consultas + 9 page_ids).
 
 **Señales del día ES (2026-12-01 mañana, B perforar):**
