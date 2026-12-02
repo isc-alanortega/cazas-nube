@@ -185,6 +185,20 @@ EN 2026-11-24 (tarde): nada que pase la vara; se barrió printable planner, inst
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «7 Bände · 56 Klangsitzungen · 5 Boni» (kit de sesiones de sonoterapia / Klangschalen, 27 €) — ProfessionalHub DE · `kits-sesiones-profesionales-pdf` · 2026-12-01 · sesión EU
+- **Qué es:** kit digital para instructores de cuencos tibetanos: 7 volúmenes con 56 sesiones planeadas «Wort für Wort» (Klangreisen, Klangabende, Atlas de cuencos) + 5 bonos; precio en el copy: 27 €. Misma página vende el mismo molde («84 sesiones · 7 tomos + 5 bonus») para yoga infantil, yoga en silla, autohipnosis y otros oficios.
+- **Por qué es ganador:** cohorte 20/68 activos en DE (18/68 por fecha de inicio), ≥10 fechas de creación y ads creados hoy (operador vivo); longevidad máx ~12 d por API; fábrica multi-SKU y ahora 368 ads nuevos en FR/IT/PT (<1 d). Sin persona en el nombre de página (no marca personal).
+- **Qué hacer:** modelar el kit tal cual («cursos/sesiones fertig geplant» por oficio de instructor); destino: DE/FR/IT (el operador ya entra ahí, ventana de re-medir en ~7 d); empezar por el SKU que lleva ads de 12 d (Klangschalen) y probar yoga infantil/autohipnosis.
+- **Ads Library:** DE https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=DE&view_all_page_id=1326720760533367 · FR/IT/PT mismo `view_all_page_id` con `country=FR|IT|PT`.
+- **Landing:** no está en la API (embudo no verificado desde la nube: verificar en la PC antes de decidir; confirmar PDF vs físico).
+- Score 3/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube.
+
+**Señales del día EU (2026-12-01 tarde, B perforar kits-sesiones-profesionales-pdf):**
+- ProfessionalHub FR/IT/PT (1326720760533367): 368 ads activos todos <1 d (círculos de mujeres, baño de bosque, yoga infantil, acuarela, mediación ecuestre): re-medir ~12-08 por país.
+- Sector Digital DE (1122535934265327): cayó de 42/50 a cohorte 8/10 (perinatal/adicciones, copy en inglés): ya no pasa.
+- Psy.creativetherapy FR (1419550437915304) 3/3 y Therapy Toolkit DE (102506312071455) 3/3: kits de terapia, cohortes chicas; Lumen Akasha FR «+300 pages» (<7 d), Rowan Sterling FR (<2 d), Sara Brooks IT EMDR (1 ad).
+
 **EU 2026-12-01 (C operadores): nada nuevo que pase la vara; se re-midieron 14 page_ids (todo lo que pasa ya es tarjeta pendiente).**
 **Señales del día EU (2026-12-01, C operadores):**
 - Atelio Guides FR (1363006713573237): SKU nuevo «+400 patrons pour chiens et chats» (7 ads del 11-25, sin cohorte aún; cruza con nodo patrones-mascotas-fr) + país nuevo DE (5 ads «Kostenloser Test», 12-01, <7 d); dossier sigue 21/50 piso.
