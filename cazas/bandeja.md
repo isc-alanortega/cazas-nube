@@ -599,6 +599,12 @@ BR 2026-11-25: nada que pase la vara; se barrió guia prático pdf, planilha pro
 - Mapinhas de Inglês (1482528891605436): «+500 Mapinhas» 15 ads, todos <1 d; Edital Organizado (481942552171664): kits de concurso R$ 27-49, 9 ads, cohorte 2.
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
+ES 2026-12-02 (mañana, C operadores): nada que pase la vara; se re-midieron 20 page_ids de señales ES.
+
+**Señales del día ES (2026-12-02 mañana, C operadores):**
+- Recursos Digitales (1233128043210260): **31/49** (11-30: 19/25; 12-01: 31/37), +12 ads nuevos hoy, «+200 profesionales ya lo usan»; sigue sin oferta legible por API (sin cuerpo ni URL) → verificar landing/precio en la PC. https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=MX&view_all_page_id=1233128043210260
+- Medical System Global (1299254193268099): 7/23 (ads de hasta 71 d, antes «Aula de Enfermería»); fichas de farmacología; cruza 10 en ~2-3 d → re-medir 2026-12-04. Fer Rendon (1977647735819349): 8/30, Excel costeo/finanzas de constructoras, nombre personal; re-medir 12-04.
+- Mente Académica 42/50 piso (~478 activos), ya tiene tarjeta. Síntesis propia 0/34 (cruza 7 d el 12-03), Aprende con Guias Profesionales 0/50 piso (~1109 activos, subida masiva de hoy), Lena Braun 0/50 piso, Estudia Sencillo 0/50 piso, Clientes Todos Los Días MX 0/50 piso (renovó creativos).
 ES 2026-12-01 (tarde, B propuestas-profesionales-es): nada que pase la vara; se barrió propuestas/cotizaciones/contratos/plantillas por profesión (contadoras, arquitectos, diseñadores, freelancers; 8 consultas + 1 page_id).
 
 **Señales del día ES (2026-12-01 tarde, B perforar):**
