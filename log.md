@@ -83,3 +83,5 @@
 ## [2026-12-02] caza-auto | EU B cartas-mentales-estudio-fr (tarde) → 1 candidato a bandeja
 
 ## [2026-12-02] caza-auto | BR B enfermagem-audio-revisoes-br (tarde) → 2 candidatos a bandeja
+
+## [2026-12-02] caza-auto | EN B guias-dibujadas-examenes-en (tarde) → 2 candidatos a bandeja

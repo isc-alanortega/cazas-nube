@@ -25,6 +25,30 @@ histórico.
 ## Pendientes de revisión
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
+### 🎯 Guías de estudio dibujadas «una página por concepto» para exámenes de certificación (USMLE Step 1, Bar MBE/MEE, SIE, Series 65, CISSP, CFP®, CDA, NCE, MFT…) — Study Pages Co. US · `guias-dibujadas-examenes-en` · 2026-12-02 tarde · sesión EN
+- **Qué es:** serie multi-SKU de guías dibujadas/visuales por examen de certificación («see the pages first», «pay once, keep the whole book», «one lesson, one page, one key point»); ≥18 exámenes distintos. Formato digital inferido (libro/PDF con vista previa de páginas); precio no visible (la API solo trae el título).
+- **Por qué es ganador:** cohorte 7+ US ≥25 de 100 activos de un solo page_id (piso: la API topa en 50 por consulta; 21 en la consulta «see the pages first» [29 ads] + 4 más en el barrido general) · inicios desde 2026-11-19 (~14 d) hasta hoy, ≥10 fechas de creación · operador vivo (ads nuevos hace <1 d) · página de marca sin persona (sin cara en los títulos) · un SKU nuevo por examen con el mismo molde = escalado multi-SKU; GB 0 (solo US).
+- **Qué hacer:** modelar «un examen = una guía visual de una página por concepto» · destino US y GB (cert. propias: NCLEX, ACCA, CIPD), luego DE/FR/IT/PT (exámenes locales: Heilpraktiker, concours, esami di stato, exames de ordem) · ojo: misma red/molde que Learned Visually, Fenix Library y Doitvisual (ver cola).
+- **Ads Library:** US https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=1385043808036718 · GB https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=GB&view_all_page_id=1385043808036718
+- **Landing:** no visible desde la nube (la API no trae URL): verificar en la PC (precio, PDF vs. app, checkout).
+- Score 3/4 (escalera n/e) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API (más viejo ~14 d, inicio 11-19), snapshot no verificado. Ads más duplicados: https://www.facebook.com/ads/library/?id=1669777824643055 · https://www.facebook.com/ads/library/?id=1125736476969541 · https://www.facebook.com/ads/library/?id=1635911454177088
+
+### 🎯 Guías de examen dibujadas por materia (agrimensura PS/FS «77 drawn topics», «60 drawn topics, five parts», Captain's License + 2 bonus books, Pest Control 68 pages) — Learned Visually US · `guias-dibujadas-examenes-en` · 2026-12-02 tarde · sesión EN
+- **Qué es:** guías digitales dibujadas («Digital Guide», 68–90 páginas) para exámenes de licencia de oficios/técnicos: agrimensura FS/PS, licencia de capitán, control de plagas; bonos de 2 libros gratis. Precio y formato exacto no visibles.
+- **Por qué es ganador:** cohorte 7+ US 10/20 activos de un solo page_id (todos los activos vistos; GB 0) · dos tandas viejas (inicio ~11-25 y ~11-26, ~7,5–8 d) + tandas de ~1–2 d, ≥6 fechas de creación · operador vivo · página de marca sin persona. Justo en la vara: re-medir en 3–4 días (el 11-27 medía 0/20 por ads <4 d).
+- **Qué hacer:** igual molde que Study Pages Co. (misma red): «un examen de licencia = una guía visual». Probar el ángulo «exámenes de oficios» (surveying, captain, pest control) en US/GB y llevarlo a DE/FR/IT/PT (Meisterprüfung/Sachkunde, brevet/CAP, patente nautica) · destino US y GB primero.
+- **Ads Library:** US https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=1467037616489759 · GB https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=GB&view_all_page_id=1467037616489759
+- **Landing:** no visible desde la nube (la API no trae URL): verificar en la PC (precio, PDF vs. app, checkout).
+- Score 2/4 (escalera n/e; cohorte justa) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API (más viejo ~8,6 d), snapshot no verificado. Ads más duplicados: https://www.facebook.com/ads/library/?id=1861090268225984 · https://www.facebook.com/ads/library/?id=1094294356996045 · https://www.facebook.com/ads/library/?id=1121122757501510
+
+**Señales del día EN (2026-12-02 tarde, B perforar):**
+- Paramedic Flash US 108668195466583: ≥29 de 147 activos con 7+ d (todos «Get 40% Off Today!», inicio desde ~11-13); flashcards de paramédico: verificar en la PC si es digital o mazo físico antes de tarjeta.
+- EMT Med Note 1420343801158647: 3/18 (EUR; «EMT/AEMT Review Notes 100+ pages», ola <6 d); re-medir ~12-06.
+- Claire Sullivan 1468676676328852 (BCBA, «one page per concept») 0/15 (<2 d) · Doitvisual 1412297858634656, Pilot Chapter 1436686132867551, Daniel Brooks 1507236519130397, Grace Whitman 1504793122709679, Ready Room Academy 1485217448010276: ads <2 d (misma red de guías dibujadas); re-medir ~12-07.
+- S&C Study Notes 1334923649714131: 5 ads (EUR), ~12–23 d, cohorte 5/5; chica.
+
 EN 2026-12-02 (C operadores): nada que pase la vara; se re-midieron Oliver Smith, Fenix Library, The Kit Library, Clinical Documentation Kit, Studio Facile, Psychology Made Visual, FemBooks.
 Señales del día EN (C operadores): Oliver Smith 1240345179171490 «100+ 3D Printing Configuration Guides» 9/25 US (a 1 de la vara; 2 ads cruzan 7 d el 12-03 → 11/25, re-medir mañana; verificar cara en la PC) · Fenix Library 0/50 piso (249 activos, ola <3 d; re-medir ~12-04) · FemBooks 0/50 piso (243 activos <3,5 d: numerología 2027 + prep certificaciones perros/gatos) · Studio Facile US 0/50 piso (301 activos) · The Kit Library 6/42 · Psychology Made Visual 7/15 (antes 7/7) · Clinical Documentation Kit 0/14 (renovó creativos, antes 9/16).
 ### 🎯 Guías ilustradas de precios y cotización para oficios («The Money Side of X. Explained With Drawings.», Same Room. One Bid Is $512 Short.) — By Made Simple US · `guias-visuales-oficios-multi-sku` · 2026-12-01 tarde · sesión EN
@@ -765,7 +789,7 @@ ES 2026-11-30: nada que pase la vara; se barrió planner imprimible PDF, plantil
 - **Ads Library por país:** AR https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=AR&view_all_page_id=1314377845092137 (MX, CO, PE: 0 ads)
 - **Landing:** no visible desde la nube (sin URL en la API); verificar en la PC precio, checkout y que el entregable sea digital. Snapshots: https://www.facebook.com/ads/library/?id=1863638174764908 · https://www.facebook.com/ads/library/?id=1162639796167148
 - Score 3/4 (escalera n/e) · Decisión: —
-- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API (más viejo ~8 d), snapshot no verificado.
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API (más viejo ~8,6 d), snapshot no verificado.
 
 **Señales del día ES (tarde, 2026-11-26):**
 - Magnus - Recursos profesionales (1447686328422547): cohorte 7+ 14/30, pero solo título «DESCÁRGALO AQUÍ», oferta no identificable por API (¿lead magnet?); abrir snapshot en la PC.
