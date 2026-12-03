@@ -511,6 +511,23 @@ EU 2026-11-27 tarde (B haccp-restauracion): nada que pase la vara; se barrió HA
 - Crearis Digital (1111358908733137): 173 ads IT / 46 FR lanzados en <3 días, serie «X Illustré»; re-medir en 7 días.
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
+### 🎯 Kit «1.000 Questões Comentadas» de enfermería R$ 10 — Maria BR · `enfermagem-audio-revisoes-br` · 2026-12-03 · sesión BR
+- **Qué es:** kit en PDF de 1.000 preguntas comentadas para concursos de enfermería/salud (EBSERH) + bono, a R$ 10 (título «1.000 Questões Comentadas + Bônus por R$ 10»); formato exacto no legible por API.
+- **Por qué es ganador:** BR cohorte 7+ de 20 / 28 activos · un solo page_id · 10 fechas de creación (10-18 → 12-02) · ad nuevo de hace 1 d → operador vivo · longevidad ~46 d por API, snapshot no verificado desde la nube · hermana Maria Clara (mismo kit) 0/8 <5 d, no se suma.
+- **Qué hacer:** abrir un snapshot en la PC (¿PDF/banco de preguntas?, ¿cara de persona?). Si es modelable: molde «banco de preguntas comentadas por carrera de salud a precio piso» → FR / IT / DE / PT (formación en enfermería); precio de destino 3-4× el de BR.
+- **Ads Library por país:** BR https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1303528502850034
+- **Landing:** no verificada desde la nube (sin URL en el copy).
+- **Score:** cohorte 20/28 · longevidad ~46 d por API · escalera n/e · nombre de persona en la página (verificar marca personal) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube.
+### 🎯 Mapas de revisión por edital — Resumos Animados BR · `mapas-visuales-concursos-br` · 2026-12-03 · sesión BR
+- **Qué es:** packs de «115-158 Mapas de Revisão» por convocatoria (UFPE, IFFar, Contagem-MG, Câmara de Petrolina…); precio no legible por API.
+- **Por qué es ganador:** BR cohorte 7+ de 11 / 38 activos (justo en la vara; el 12-02 medía 5/21: crece con la ola) · un solo page_id · 12 fechas de creación (11-06 → 12-03) · ad nuevo de hoy → operador vivo · longevidad ~27 d por API, snapshot no verificado desde la nube.
+- **Qué hacer:** abrir snapshot en la PC: precio, PDF o no. Molde «mapas de repaso por convocatoria/examen» → IT / FR / DE (concursi, concours) con mapas por edital local.
+- **Ads Library por país:** BR https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1454128997777436
+- **Landing:** no verificada desde la nube (sin URL en el copy).
+- **Score:** cohorte 11/38 · longevidad ~27 d por API · escalera n/e · marca personal no visible · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube; oferta/precio ilegibles.
+Señales del día BR (C operadores jue): Supera.con 15/20 (curso online + apostila, embudo «Fale conosco»; mezcla curso, no va) · Descomplicando a Reforma 23/33 (ya tiene tarjeta 11-27; sigue vivo, ad nuevo hoy) · Enfermagem Resumida 39/50 piso, Camila Furtado 13/17, Alessandra Almeida 18/26 (sostienen; ya tienen tarjeta) · Aprova Concursos 8/36 y Aprovex 7/36 (a punto) · Atividades Educacionais 7/50 piso · Edital Organizado 2/4 · Escala Nova 2/3 · Mapas Visuais & ilustrados 5/50 piso (ola nueva, cayó de ≥29) · Central do Engenheiro 0/50 piso (<2 d) · Mapas da Guarda 0/8 (apagada, era 33/40).
 ### 🎯 Resúmenes de enfermería «1 hora por día» — Enfermagem Resumida BR · `enfermagem-audio-revisoes-br` · 2026-12-02 tarde · sesión BR
 - **Qué es:** página de resúmenes de enfermería para concursos («Dicas para concursos de ENFERMAGEM»); un único título «Estude Apenas 1 Hora Por Dia»; formato y precio no legibles por API (moneda USD, aprox.).
 - **Por qué es ganador:** BR cohorte 7+ de 37 / 50 activos (piso; la página tiene ~128 activos) · un solo page_id · 20+ fechas de creación (11-11 → 11-30) · ad nuevo de hace <3 d → operador vivo · longevidad por API ~20 d, snapshot no verificado desde la nube.

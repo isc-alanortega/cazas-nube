@@ -91,3 +91,5 @@
 ## [2026-12-03] caza-auto | EN A huella → 1 candidato a bandeja (Mahj Mastery US 18/50)
 
 ## [2026-12-03] caza-auto | EU B perforar kita-actividades → 1 candidato a bandeja (Karolina Nowak PT 19/19)
+
+## [2026-12-03] caza-auto | BR C operadores señales BR → 2 candidatos a bandeja (Maria 20/28, Resumos Animados 11/38)
