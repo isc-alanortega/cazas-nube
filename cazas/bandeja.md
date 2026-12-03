@@ -455,6 +455,23 @@ EU 2026-11-27 tarde (B haccp-restauracion): nada que pase la vara; se barrió HA
 - Crearis Digital (1111358908733137): 173 ads IT / 46 FR lanzados en <3 días, serie «X Illustré»; re-medir en 7 días.
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
+### 🎯 Resúmenes de enfermería «1 hora por día» — Enfermagem Resumida BR · `enfermagem-audio-revisoes-br` · 2026-12-02 tarde · sesión BR
+- **Qué es:** página de resúmenes de enfermería para concursos («Dicas para concursos de ENFERMAGEM»); un único título «Estude Apenas 1 Hora Por Dia»; formato y precio no legibles por API (moneda USD, aprox.).
+- **Por qué es ganador:** BR cohorte 7+ de 37 / 50 activos (piso; la página tiene ~128 activos) · un solo page_id · 20+ fechas de creación (11-11 → 11-30) · ad nuevo de hace <3 d → operador vivo · longevidad por API ~20 d, snapshot no verificado desde la nube.
+- **Qué hacer:** abrir un snapshot en la PC: ¿qué entrega (PDF de resúmenes, app, curso) y a qué precio? Si es PDF modelable, molde «resúmenes cortos por carrera de salud» → FR / IT / DE / PT (formación en enfermería).
+- **Ads Library por país:** BR https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=101093207914538
+- **Landing:** no verificada desde la nube (sin URL en el copy).
+- **Score:** cohorte 37/50 piso · longevidad ~20 d por API · escalera n/e · marca personal no visible (nombre de tema) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube; oferta ilegible (verificar en la PC antes de decidir).
+### 🎯 Kits visuales PDF de PCR/ACLS y drogas vasoactivas — Camila Furtado BR · `enfermagem-audio-revisoes-br` · 2026-12-02 tarde · sesión BR
+- **Qué es:** kits visuales en PDF para enfermería de urgencias: «Kit Visual PCR & ACLS», «Algoritmo da PCR em páginas visuais», «Kit Visual Drogas Vasoativas em PDF»; precio no legible por API.
+- **Por qué es ganador:** BR cohorte 7+ de 10 / 18 activos (justo en la vara) · un solo page_id · 8+ fechas de creación (11-17 → 12-01) · ads nuevos de hace <2 d → operador vivo · longevidad por API ~15 d, snapshot no verificado desde la nube.
+- **Qué hacer:** abrir un snapshot en la PC: confirmar precio y si es PDF descargable; verificar si «Camila Furtado» es marca personal (cara en los creativos). Si no, molde «algoritmos clínicos en páginas visuales» → FR / DE / IT / PT.
+- **Ads Library por país:** BR https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1351586854715553
+- **Landing:** no verificada desde la nube (sin URL en el copy).
+- **Score:** cohorte 10/18 · longevidad ~15 d por API · escalera n/e · posible marca personal (nombre de persona en la página, verificar) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube.
+Señales del día BR (tarde, B enfermagem-audio-revisoes-br): Maria 1303528502850034 21/28 («1.000 Questões Comentadas + Bônus por R$ 10», ~22 d; hermana Maria Clara 0/8 <2 d; pasa la vara, fuera por cupo, candidata de la próxima) · ELS Estudo Lei Seca 23/31 (plataforma/app con prueba gratis, no PDF) · Mapa Concursos 22/50 piso (mezcla Detran/enfermería «+120 mapas», USD) · Técnico de enfermagem de valor 12/43 (cara de Izabel Gonçalves + Instagram: marca personal) · Bruna.carneiros 6/9 (app farmacéutico) · Daiane santos 6/16 y Alessandra Almeida 18/28 (molde audio+juego R$ 5,90, ya tiene tarjeta) · Edital Master 2/43 (ola EBSERH <3 d) · FlashCards da Enfermeira 2/16 · Camila Gomes 1/9 · Gabriela Almeida 0/4, Estuda Leve 0/4, Resumos de Enfermagem 1 y Br Concursos «400 anotações ilustradas» <2 d.
 ### 🎯 Apostilas de concurso por edital a R$ 29,90–37,90 — Aprovaconcursobb BR · `apostilas-concurso-municipal-br` · 2026-12-02 · sesión BR
 - **Qué es:** apostilas (presumiblemente PDF) por concurso/edital: SEDUC MA/AM, SEE-SP, TJ-SP, GCM Angra, DETRAN-MA, Jandira; precio en el título, R$ 29,90–37,90 (aprox., moneda de IP).
 - **Por qué es ganador:** BR cohorte 7+ de 35 / 50 activos (piso, la página tiene ~233) · un solo page_id · ~15 fechas de creación (11-15 → 12-02) → operador vivo y escalonado · un ad nuevo por edital (molde reproducible) · longevidad por API, snapshot no verificado desde la nube.
