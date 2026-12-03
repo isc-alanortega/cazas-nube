@@ -25,6 +25,23 @@ histórico.
 ## Pendientes de revisión
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
+### 🎯 Guías y drills de American Mah Jongg (leer la tarjeta NMJL, «85 Mah Jongg Drills», bundle «Everything You Need to Play Better Mahj») — Mahj Mastery US · `mahjong-guias-en` · 2026-12-03 mañana · sesión EN
+- **Qué es:** kit digital para aprender/practicar American Mah Jongg: lectura de la tarjeta NMJL «en 2 minutos», 85 drills para practicar en casa, bundle «todo lo que necesitás para jugar mejor»; ángulo «visual learner» y regalo de Navidad. Precio y formato (PDF vs. curso) no visibles: la API solo trae títulos.
+- **Por qué es ganador:** cohorte 7+ US 18/50 activos de un solo page_id (piso: la API topa en 50; est. 140 activos) · creados desde 2026-11-12 (~20 d) hasta hoy, ≥10 fechas de creación · operador vivo (ads nuevos hace <1 d) · página de marca sin persona · GB 5/5 (ads viejos, más chico) · nicho con ola de clones <3 d (American MAH JONGG, American Mah Jongg Made Easy, American Mah Jongg in 7 Days) = demanda viva.
+- **Qué hacer:** modelar «reglas + tarjeta anual + drills» para un juego de mesa con boom social; destino US y GB; para EU el juego equivalente es Mahjong (DE/FR/NL), pero la tarjeta NMJL es exclusiva de US: llevar el molde «aprendé un juego de mesa en 7 días» a Rommé/Skat (DE), belote/tarot (FR), scopa/briscola (IT), sueca (PT).
+- **Ads Library:** US https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=837048226150851 · GB https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=GB&view_all_page_id=837048226150851
+- **Landing:** no visible desde la nube (la API no trae URL): verificar en la PC (precio, PDF vs. curso, checkout).
+- Score 3/4 (escalera n/e; sin verificar embudo) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API (más viejo ~20 d, inicio 11-12), snapshot no verificado. Ads más duplicados: https://www.facebook.com/ads/library/?id=1804940014348508 · https://www.facebook.com/ads/library/?id=1868901170808937 · https://www.facebook.com/ads/library/?id=1001897016334454
+
+**Señales del día EN (2026-12-03 mañana, A huella):**
+- Lauren Scholl US 1630274987028325: 45/45 activos con 7+ d (guía «7 Days to Flat: The Hashimoto's Bloat Guide — $17», inicio ~09-26, ads nuevos hace ~16 d; GB 0) · NO tarjeta: página con nombre de persona y copy en primera persona («Give Me 7 Days», «Hashi Moms») = posible marca personal; verificar en la PC si hay cara.
+- OT Toolkit US 100531775571406: 50/50 piso (est. 146), «500+ Pediatric Occupational Therapy Activities» (~13 d y ~49 d) · NO tarjeta: roza neurokids (excluido); decide el dueño si cuenta.
+- Download Studio 1344017652136102 (ya en bandeja 11-27): hoy 4/50 con 7+ d (planes de clase/entrenador/«Capstone», wiring cards; tanda de ~6,5 d); re-medir 12-04 (≈36 pasan a 7+ d).
+- Visual CDL Exam Guide 1498511936671903: 3/6 (US, «100 Visual Pages», misma red de guías dibujadas); chica.
+- Balmy.craft 111506601530448 (patrones crochet/knitting «$48 for $8.99»): 34 ads, todos <4 d; Sonia Estep Designs 456813701754003 (patrones de costura $7/$27): <2 d; Maestrías Digitales 1242730725591726 («All of math in 120 maps»): <1 d. Re-medir ~12-08.
+- Thrift Kitchen Press, Healthy Diet Library, Unique Ideas: recetarios (excluido; ignorado).
+
 ### 🎯 Guías de estudio dibujadas «una página por concepto» para exámenes de certificación (USMLE Step 1, Bar MBE/MEE, SIE, Series 65, CISSP, CFP®, CDA, NCE, MFT…) — Study Pages Co. US · `guias-dibujadas-examenes-en` · 2026-12-02 tarde · sesión EN
 - **Qué es:** serie multi-SKU de guías dibujadas/visuales por examen de certificación («see the pages first», «pay once, keep the whole book», «one lesson, one page, one key point»); ≥18 exámenes distintos. Formato digital inferido (libro/PDF con vista previa de páginas); precio no visible (la API solo trae el título).
 - **Por qué es ganador:** cohorte 7+ US ≥25 de 100 activos de un solo page_id (piso: la API topa en 50 por consulta; 21 en la consulta «see the pages first» [29 ads] + 4 más en el barrido general) · inicios desde 2026-11-19 (~14 d) hasta hoy, ≥10 fechas de creación · operador vivo (ads nuevos hace <1 d) · página de marca sin persona (sin cara en los títulos) · un SKU nuevo por examen con el mismo molde = escalado multi-SKU; GB 0 (solo US).

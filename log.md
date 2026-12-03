@@ -87,3 +87,5 @@
 ## [2026-12-02] caza-auto | EN B guias-dibujadas-examenes-en (tarde) → 2 candidatos a bandeja
 
 ## [2026-12-02] caza-auto | ES B perforar mapas-visuales-pro-pe (tarde) → 1 candidato a bandeja
+
+## [2026-12-03] caza-auto | EN A huella → 1 candidato a bandeja (Mahj Mastery US 18/50)
