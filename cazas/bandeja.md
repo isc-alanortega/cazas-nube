@@ -212,6 +212,21 @@ EN 2026-11-24 (tarde): nada que pase la vara; se barrió printable planner, inst
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «55/89 Mapas Mentais para Aprender, Rever e Ensinar Língua Portuguesa» (mapas mentales de lengua materna para docentes) — Prof.ª Leonor Língua Portuguesa PT · `mapas-mentales-idiomas` · 2026-12-02 · sesión EU
+- **Qué es:** pack digital de mapas mentales de Língua Portuguesa («55» y «89 mapas», lote nuevo del 11-01) para aprender, repasar y enseñar; precio y formato sin confirmar.
+- **Por qué es ganador:** cohorte 7+ 30 / 31 activos (conteo completo) de un solo page_id en PT; ≥ 9 fechas de creación desde ≈ 10-04 (ad más viejo ≈ 55-60 d) y un ad de ≈ 6,8 d = operador vivo; el molde ya se copia: Professora Inês PT (5 ads), Professoressa Giulia IT («80 Mappe Mentali… l'Italiano», 25 ads de ≈ 4,9 d) y Ana Beatriz Martins IT (4 ads de ≈ 2 d).
+- **Qué hacer:** modelar «N mapas mentales de la lengua materna» por materia (gramática, ortografía, literatura) · destino PT y llevarlo a FR (cartes mentales français), DE e IT (IT ya tiene clones nuevos: entrar con otro ángulo) · ángulo «para aprender, repasar y enseñar» (doble público alumno/docente).
+- **Ads Library por país:** PT https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=PT&view_all_page_id=1267446486456948
+- **Landing:** no está en la API (embudo no verificado desde la nube: verificar en la PC precio, PDF o app, y si «Prof.ª Leonor» es persona con cara = marca personal; moneda de los ads en su mayoría BRL).
+- Score 3/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API (más viejo ≈ 55-60 d), snapshot no verificado.
+
+**Señales del día EU (tarde 2026-12-02):**
+- Professoressa Giulia IT (1306984409175850): 25 ads «80 Mappe Mentali… Italiano» de ≈ 4,9 d, cohorte 0; re-medir ~2026-12-05.
+- Ines.maths FR (491164377421021): 8 activos, 0 de cohorte (packs brevet/spé de ≈ 6,2 d); re-medir ~2026-12-04.
+- Bibliothèque d'Idées FR (1368362826369398) «Atlas de l'Anglais 540 cartes 12,90 €» 6 ads <2 d y BFS Academy FR 8 ads ≈ 1 d: clones de mapas-mentales-idiomas, cohorte 0.
+- Juliana Andrade PT y Prof. Laura PT: ACTIVE 0 en PT (cementerio).
+
 ### 🎯 «150+ dinamiche di gruppo, mai più le solite» (kit de dinámicas para facilitadores, docentes y equipos) — Laboratori Pronti IT · `kits-dinamicas-grupo-it` · 2026-12-02 · sesión EU
 - **Qué es:** kit digital de dinámicas «già pronte» para llevar a un grupo (clima de clase, workshops de empresa, grupos de bienestar, encuentros de padres, team day): «150+ dinamiche», «pronto in 10 minuti», «zero materiali». Formato y precio sin confirmar.
 - **Por qué es ganador:** cohorte 7+ 32 / 50 activos (piso: devuelve 50 de est. 158) de un solo page_id en IT; lotes de creativos en 5 fechas desde el 28-oct (ads de hasta ~35 d) y lote nuevo del 12-01 = operador vivo; sin persona en el nombre de página; DE/FR/PT = 0 (mercado abierto).

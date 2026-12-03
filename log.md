@@ -79,3 +79,5 @@
 ## [2026-12-02] caza-auto | EU A huella → 2 candidatos a bandeja (Laboratori Pronti IT 32/50, Kit de Documentos do Consultório PT 25/32)
 ## [2026-12-02] caza-auto | BR perforar apostilas-concurso-municipal-br → 2 candidatos a bandeja
 ## [2026-12-02] caza-auto | ES C operadores (re-medición 20 page_ids) → 0 candidatos a bandeja (Recursos Digitales 31/49 oferta ilegible; Mente Académica ya tiene tarjeta)
+
+## [2026-12-02] caza-auto | EU B cartas-mentales-estudio-fr (tarde) → 1 candidato a bandeja
