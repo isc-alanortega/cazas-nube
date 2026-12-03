@@ -253,6 +253,21 @@ EN 2026-11-24 (tarde): nada que pase la vara; se barrió printable planner, inst
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «+800 atividades infantis» (pack de actividades para educación infantil, red de clones) — Karolina Nowak PT · `kita-actividades` · 2026-12-03 · sesión EU
+- **Qué es:** pack digital de «+800 atividades infantis» (versión PT de la familia «+500 Aktivitäten / +500 attività» de Rachel Bennett: misma oferta, número mayor); formato y precio sin confirmar (la familia vende a ≈ 5 €).
+- **Por qué es ganador:** cohorte 7+ 19 / 19 activos (conteo completo) de un solo page_id en PT; ≥ 3 fechas de creación (11-11 a 11-13) y entregas hasta el 11-28 = operador vivo; páginas hermanas en PT con la misma oferta (no se suman): Kylie Jones 1275876908950255 12/12, Nicole Wilson 100140035626134 7/7, Monika Kowalska 1378416355357361 4/4, Julia Novak 1001234523075507 2/2; el nombre de página es un nombre propio genérico pero los títulos son de producto, sin cara en el copy.
+- **Qué hacer:** modelar «pack de N actividades imprimibles para educación infantil» · destino PT, luego FR/DE/IT (DE e IT ya los corre Rachel Bennett con +500; FR casi vacío: L'Année d'Éveil Prête 4/6) · ángulo «planificación ya hecha» + número grande (800 > 500).
+- **Ads Library por país:** PT https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=PT&view_all_page_id=1413482335174829
+- **Landing:** no está en la API (embudo no verificado desde la nube: verificar en la PC precio, PDF o app, y si el nicho cae en neurokids/excluidos; moneda de los ads USD).
+- Score 3/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API (más viejo ≈ 22 d), snapshot no verificado.
+
+**Señales del día EU (2026-12-03, B perforar kita-actividades):**
+- Rachel Bennett DE (280579905138659): 16 de cohorte 7+ de ≈ 20 activos (ya con tarjeta 11-25); IT +500 attività: 8 ads del 12-01 (<7 d), cohorte 0; clon IT Maestra Elena 1394028280466352: 8 ads del 12-01 (BRL), cohorte 0; re-medir ~2026-12-10.
+- Flux Up DE (394957990375716): 10/10 «Über 120 Vorlagen zum Ausdrucken» pero una sola fecha de creación (09-27) y ninguno nuevo = posible zombi, no pasa.
+- L'Année d'Éveil Prête FR (1436576162862622): 4 de cohorte de 8 activos (actividades 0-3 años, «prêt en 5 minutes»); hermana de L'Année Prête; re-medir ~2026-12-10.
+- Portfolio/Vorlagen Erzieher DE: 0 resultados; Vorschule Arbeitsblätter DE: 10, sin cohorte (Lernraupe, Lernfarm <3 d); Krippe Eingewöhnung DE: guarderías y empleo, sin infoproducto.
+
 ### 🎯 «55/89 Mapas Mentais para Aprender, Rever e Ensinar Língua Portuguesa» (mapas mentales de lengua materna para docentes) — Prof.ª Leonor Língua Portuguesa PT · `mapas-mentales-idiomas` · 2026-12-02 · sesión EU
 - **Qué es:** pack digital de mapas mentales de Língua Portuguesa («55» y «89 mapas», lote nuevo del 11-01) para aprender, repasar y enseñar; precio y formato sin confirmar.
 - **Por qué es ganador:** cohorte 7+ 30 / 31 activos (conteo completo) de un solo page_id en PT; ≥ 9 fechas de creación desde ≈ 10-04 (ad más viejo ≈ 55-60 d) y un ad de ≈ 6,8 d = operador vivo; el molde ya se copia: Professora Inês PT (5 ads), Professoressa Giulia IT («80 Mappe Mentali… l'Italiano», 25 ads de ≈ 4,9 d) y Ana Beatriz Martins IT (4 ads de ≈ 2 d).

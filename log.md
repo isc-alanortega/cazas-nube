@@ -89,3 +89,5 @@
 ## [2026-12-02] caza-auto | ES B perforar mapas-visuales-pro-pe (tarde) → 1 candidato a bandeja
 
 ## [2026-12-03] caza-auto | EN A huella → 1 candidato a bandeja (Mahj Mastery US 18/50)
+
+## [2026-12-03] caza-auto | EU B perforar kita-actividades → 1 candidato a bandeja (Karolina Nowak PT 19/19)
