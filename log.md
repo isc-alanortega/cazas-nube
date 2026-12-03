@@ -93,3 +93,5 @@
 ## [2026-12-03] caza-auto | EU B perforar kita-actividades → 1 candidato a bandeja (Karolina Nowak PT 19/19)
 
 ## [2026-12-03] caza-auto | BR C operadores señales BR → 2 candidatos a bandeja (Maria 20/28, Resumos Animados 11/38)
+
+## [2026-12-03] caza-auto | ES A huella → 1 candidato a bandeja (Claridad y Acción ≥40/93)
