@@ -85,3 +85,5 @@
 ## [2026-12-02] caza-auto | BR B enfermagem-audio-revisoes-br (tarde) → 2 candidatos a bandeja
 
 ## [2026-12-02] caza-auto | EN B guias-dibujadas-examenes-en (tarde) → 2 candidatos a bandeja
+
+## [2026-12-02] caza-auto | ES B perforar mapas-visuales-pro-pe (tarde) → 1 candidato a bandeja

@@ -655,6 +655,20 @@ BR 2026-11-25: nada que pase la vara; se barrió guia prático pdf, planilha pro
 - Mapinhas de Inglês (1482528891605436): «+500 Mapinhas» 15 ads, todos <1 d; Edital Organizado (481942552171664): kits de concurso R$ 27-49, 9 ads, cohorte 2.
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
+### 🎯 «Oficios en mapas visuales / con dibujos» (Durlock, soldadura y herrería, mecánica de motos y auto, cerrajería, reparación de celulares, cámaras de seguridad, aire acondicionado) — Serie Oficios · `mapas-visuales-pro-pe` (perforado; hijo nuevo `oficios-mapas-visuales-es`) · 2026-12-02 (tarde) · sesión ES
+- **Qué es:** catálogo de guías ilustradas por oficio («X en mapas visuales», «Soldadura y herrería con dibujos», «Cerrajería desde cero», «Mecánica del auto desde cero», «Colocá sin huecos ni escalones» = cerámica/pisos) con prueba social «⭐ 4,9/5 de valoración promedio»; página de marca sin persona (Serie Oficios), USD, voseo rioplatense en un copy (AR probable); entregable PDF/digital inferido por los títulos, precio no visible por API.
+- **Por qué es ganador:** cohorte 7+ de **≥11 de 104 activos** en un solo page_id (piso: 5 consultas por creativo; «valoración promedio» 7/35, «soldadura y herrería» 4/13, resto de oficios sin medir completo) · ad más viejo visto ~14 d, ≥8 fechas de creación distintas desde ~11-18 hasta hoy y ~50 ads nuevos en los últimos 3 d: operador vivo escalando · 1 solo molde repetido por 10+ oficios · sin cara visible. Riesgo: la ola grande es de <6 d (puede ser test reciente).
+- **Qué hacer:** modelar «guías visuales de oficios» (un PDF por oficio, dibujos + pasos) a ~US$7-15 · fuente ES (AR/LATAM) → destino US y GB (en inglés: trades, DIY, drywall/welding/locksmith), luego DE, FR, IT, PT · mismo molde que `guias-visuales-oficios-multi-sku` (EN) y `fichas-ilustradas-oficios-br`: el molde se repite en 4 idiomas.
+- **Ads Library por país:** AR https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=AR&view_all_page_id=1334674903071850
+- **Landing:** no visible desde la nube (sin URL en la API): verificar en la PC país principal, precio, checkout y que sea PDF y no curso en video. Snapshots (los más viejos de la cohorte): https://www.facebook.com/ads/library/?id=1860311628720466 · https://www.facebook.com/ads/library/?id=1125803763585757
+- Score 3/4 (escalera n/e) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API (más viejo ~14 d), snapshot no verificado.
+
+**Señales del día ES (tarde, 2026-12-02, B perforar):**
+- Mapas Visuales PRO PE (1291088710759821): re-medido **22/26** activos (ya tiene tarjeta 11-28; más viejo ~75 d, Megapack Automatización Industrial desde sept) · cohorte estable y creciendo.
+- Mapas de la Carrera (1472738682589061, +700 mapas psicología, EGEL Derecho, fluidos/termodinámica/estadística) 0/~30, toda la red <5 d; Derecho en Mapas (1356269490904663) 0/18, Mapa HyS (1365722676631758) 0/4 (<2 d): re-medir ~12-06. Lucella (1478635865333164, Guía Visual de Electricidad en Casa) 0/17 (<2 d, BRL).
+- Megapack Online (1088051231049912, velas/trading) 0/50 piso (<5 d); fuera de molde.
+
 ES 2026-12-02 (mañana, C operadores): nada que pase la vara; se re-midieron 20 page_ids de señales ES.
 
 **Señales del día ES (2026-12-02 mañana, C operadores):**
