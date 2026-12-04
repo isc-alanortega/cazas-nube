@@ -276,6 +276,23 @@ EN 2026-11-24 (tarde): nada que pase la vara; se barrió printable planner, inst
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «O ano inteiro de Educação Musical, pronto» (planificaciones anuales de Educación Musical, 1.º al 9.º año) — Sara Brooks PT · `material-docentes-pdf` · 2026-12-04 · sesión EU
+- **Qué es:** pack digital de planificaciones/aulas de Educación Musical «já feitas» para profesores PT: «Cada aula. Minuto a minuto», «Do 1.º ao 9.º ano», «Tudo pronto a imprimir», «Nunca mais planear do zero». Formato y precio sin confirmar (moneda de los ads USD).
+- **Por qué es ganador:** cohorte 7+ 10 / 22 activos (conteo completo, 1 solo page_id PT) · creada el 11-27 y el 11-30 (≈ 7,5–10 d) y siguen vivos, + lotes del 12-02 y 12-03 = ≥ 3 fechas y operador vivo · el 11-27 tenía 12 ads de ≤ 6 d (cohorte 0): maduró en 7 días · mismo page_id corre un molde hermano IT para terapeutas EMDR (0/12, ≤ 5,5 d).
+- **Qué hacer:** modelar «planificación anual lista por asignatura/ciclo» sobre una materia docente no saturada (música ya es de Sara Brooks) · destino PT, luego FR/DE/IT (Emito DE y L'Année Prête FR ya corren el molde en maths/CP; música/arte/educación física sin dueño) · ángulo «nunca mais planear do zero / uma aula por minuto».
+- **Ads Library por país:** PT https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=PT&view_all_page_id=1574600642393121
+- **Landing:** no está en la API (embudo no verificado desde la nube: verificar en la PC precio, PDF vs. plataforma, y si «Sara Brooks» esconde una persona/cara). Ejemplo: https://www.facebook.com/ads/library/?id=4555306004784988
+- Score 3/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API (más viejo ≈ 10 d), snapshot no verificado.
+
+**Señales del día EU (2026-12-04, C operadores):**
+- Katie McDow (1239557552584396): 8 de cohorte de 20 activos sumando DE/IT/FR/PT (BRL; «SCARICA ORA», «Backe an einem Wochenende»), por país < 10; no pasa.
+- Puntada Maestra (1314855495043139): 6/22 (pesebre crochet + ropa de perro), lote nuevo hoy; no pasa.
+- Crearis Digital (1111358908733137): 130 activos, todos ≤ 2,3 d (FR: Aide-Soignant, Plaquiste, Comptabilité, Syndic…); madura ~12-09.
+- ProfessionalHub FR/IT/PT (1326720760533367): 526 activos, todos ≈ 1,5 d (ateliers enfants/círculos); re-medir ~12-08.
+- Klarbedacht DE (1441807579016268): 0/8 (≤ 3,8 d); Legavia Italia IT: 0 activos; Kit di Documenti Psicologici IT: 2/2 sin escala.
+- Sara Brooks IT EMDR: 0/12 (≤ 5,5 d), molde hermano; re-medir ~12-08.
+
 ### 🎯 Fichas «a disegni» por oficio/examen (OSS, HACCP, ECG, elettricista) — Kapidea IT · `fichas-dibujadas-it` · 2026-12-03 tarde · sesión EU
 - **Qué es:** PDFs de fichas ilustradas «paso a paso / en un dibujo» por oficio o examen (OSS «ogni gesto passo per passo», «Prova pratica OSS», HACCP «ogni regola in un disegno», ECG «metodo in 8 passi», elettricista «guarda gli schemi prima»); precio y formato sin confirmar; mismo molde que Studio Facile.
 - **Por qué es ganador:** cohorte 7+ 18 / 21 activos (conteo completo, 1 solo page_id IT, EUR) · el lote de 18 se creó el mismo día hace ~10 d y sigue vivo, + 3 ads de los últimos 2-3 d (3 fechas de creación, operador vivo) · el 11-27 estaba en 0/36 porque el lote tenía <7 d; sobrevivió la ventana de 7 d.
