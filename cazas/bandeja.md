@@ -25,6 +25,21 @@ histórico.
 ## Pendientes de revisión
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
+### 🎯 Budget planner digital «sin fórmulas» con variante ADHD («ADHD Budget Planner», «5 Budget Trackers», «Budget, No Formulas», «Nine Bucks») — Budget by Steph US · `adhd-planners` · 2026-12-03 tarde · sesión EN
+- **Qué es:** planner/tracker de presupuesto digital para gente que odia las fórmulas, con ángulo ADHD («Budget Planner For ADHD Minds», «No Blank Page Budget», «Every Bill, One Place») y estacionales (Black Friday 80 %, Christmas Budget, Your 2027 Budget). Formato (Sheets/Excel/PDF) y precio no visibles; «One Water. One Snack. Nine Bucks.» sugiere ≈$9.
+- **Por qué es ganador:** cohorte 7+ US ≥18 / 79 activos de un solo page_id (piso: la API topa en 50 por consulta; la página tiene ~96 activos) · ≥5 fechas de creación (11-17, 11-24, 11-27, 12-01 ×2) · ads nuevos hace ~1,6 d (operador vivo) · escaló de 1-2 ads el 11-25 a 79 en la keyword en 8 días · GB: solo 1 ad viejo (mercado libre). ⚠ Nombre «Budget by <nombre>» y copy en primera persona («I Quit 9 Budgets Before This», «She Asked For The Link»): posible marca personal / UGC; sin cara visible en los títulos.
+- **Qué hacer:** modelar «budget planner sin fórmulas + una variante por neurotipo/estacionalidad» · destino GB primero (vacío), luego DE/FR/IT/PT (Haushaltsbuch Vorlage Excel, tableur budget mensuel, budget familiare Excel, orçamento mensal Excel) · si en la PC se ve la cara de la dueña, descartar como marca personal.
+- **Ads Library:** US https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=186045074586148 · GB https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=GB&view_all_page_id=186045074586148
+- **Landing:** no visible desde la nube (la API no trae URL): verificar en la PC (precio, formato, ¿cara?).
+- Score 2/4 (escalera n/e) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API (más viejo ~16 d en US, inicio 11-17), snapshot no verificado. Ads más duplicados: https://www.facebook.com/ads/library/?id=1750887489718698 · https://www.facebook.com/ads/library/?id=2407007320139568 · https://www.facebook.com/ads/library/?id=1731888245171193
+
+**Señales del día EN (2026-12-03 tarde, B adhd-planners):**
+- The EaseUp Planners US 1194131877121706: 36 activos con 7+ d pero todos de UN solo lote de creación (~23 d) → no pasa el filtro de zombis; planner digital «Never Going Back To Paper».
+- Definitein 2B US 1101927103005915: 618 activos / 3.682 inactivos (fábrica de churn, títulos vacíos, top-50 <3 d); oferta ilegible; solo 6 ads ADHD de 40-65 d. Sin tarjeta.
+- Atril Estudio US 1282575998279080: 435 activos, todos <2 d (ola «4.9/5 Stars»); cohorte 0, re-medir ~12-08.
+- Hustle Ledger 1323924464148358 («ADHD Planner Kit $9.45»): 9 ads de 2-9 d, cohorte ≈4; chica.
+- Workaround/Healing Pathways («Executive Functioning Bundle»): <6 d; Efficient Coach = certificaciones (servicio); Upbility = niños (neurokids, ignorado).
 ### 🎯 Guías y drills de American Mah Jongg (leer la tarjeta NMJL, «85 Mah Jongg Drills», bundle «Everything You Need to Play Better Mahj») — Mahj Mastery US · `mahjong-guias-en` · 2026-12-03 mañana · sesión EN
 - **Qué es:** kit digital para aprender/practicar American Mah Jongg: lectura de la tarjeta NMJL «en 2 minutos», 85 drills para practicar en casa, bundle «todo lo que necesitás para jugar mejor»; ángulo «visual learner» y regalo de Navidad. Precio y formato (PDF vs. curso) no visibles: la API solo trae títulos.
 - **Por qué es ganador:** cohorte 7+ US 18/50 activos de un solo page_id (piso: la API topa en 50; est. 140 activos) · creados desde 2026-11-12 (~20 d) hasta hoy, ≥10 fechas de creación · operador vivo (ads nuevos hace <1 d) · página de marca sin persona · GB 5/5 (ads viejos, más chico) · nicho con ola de clones <3 d (American MAH JONGG, American Mah Jongg Made Easy, American Mah Jongg in 7 Days) = demanda viva.
