@@ -97,3 +97,5 @@
 ## [2026-12-03] caza-auto | ES A huella → 1 candidato a bandeja (Claridad y Acción ≥40/93)
 
 ## [2026-12-03] caza-auto | EU B perforar fichas-visuales-pdf (tarde) → 1 candidato a bandeja (Kapidea IT 18/21)
+
+## [2026-12-03] caza-auto | BR B perforar mapas-visuais-mecanica-br (tarde) → 0 candidatos a bandeja
