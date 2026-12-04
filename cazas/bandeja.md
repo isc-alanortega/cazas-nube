@@ -253,6 +253,23 @@ EN 2026-11-24 (tarde): nada que pase la vara; se barrió printable planner, inst
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Fichas «a disegni» por oficio/examen (OSS, HACCP, ECG, elettricista) — Kapidea IT · `fichas-dibujadas-it` · 2026-12-03 tarde · sesión EU
+- **Qué es:** PDFs de fichas ilustradas «paso a paso / en un dibujo» por oficio o examen (OSS «ogni gesto passo per passo», «Prova pratica OSS», HACCP «ogni regola in un disegno», ECG «metodo in 8 passi», elettricista «guarda gli schemi prima»); precio y formato sin confirmar; mismo molde que Studio Facile.
+- **Por qué es ganador:** cohorte 7+ 18 / 21 activos (conteo completo, 1 solo page_id IT, EUR) · el lote de 18 se creó el mismo día hace ~10 d y sigue vivo, + 3 ads de los últimos 2-3 d (3 fechas de creación, operador vivo) · el 11-27 estaba en 0/36 porque el lote tenía <7 d; sobrevivió la ventana de 7 d.
+- **Qué hacer:** modelar «una ficha dibujada por regla/paso» sobre un oficio o examen italiano no saturado (HACCP/OSS ya son de Kapidea) · destino IT; probar FR/DE/PT con el mismo molde (Studio Facile ya corre DE/FR/PT: ver señales) · ángulo «guarda prima, scarica dopo».
+- **Ads Library por país:** IT https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&view_all_page_id=1520707171119936
+- **Landing:** no está en la API (embudo no verificado desde la nube: verificar en la PC precio, si es PDF y si el nombre de página esconde una persona). Ejemplos: https://www.facebook.com/ads/library/?id=1672645824248336 · https://www.facebook.com/ads/library/?id=1858935998483323
+- Score 3/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API (lote más viejo ≈ 10 d), snapshot no verificado.
+
+**Señales del día EU (tarde 2026-12-03, B perforar fichas-visuales-pdf):**
+- Studio Facile 1272162682644374 (ya con tarjeta 11-25): DE 41/45 («Erst blättern, dann herunterladen», Beatmung/Dialyse/Sonografie in Bildern) = país nuevo para el molde; FR 20/50 piso; PT 16/23; IT 1/6 (ads en inglés); DE es destino abierto.
+- Studio Facile 2.ª página 1232011766670582: 669 activos IT/FR/DE/PT; sus 50 más nuevos 0/50, pero 10 ads de cohorte aparecen por keyword (IT 5 «Il muratore, con i disegni», PT 2, DE 2, FR 1); medir con search_terms por oficio.
+- Fernanda Oller DE (1262265860313000): 11/20 «Pflegehilfe lernt man mit den Augen», «Medikamente als Bild gelernt»; nombre de persona, posible marca personal (verificar cara en la PC); sin tarjeta hasta verificar.
+- Crearis Digital (1111358908733137): 112 activos, todos <6 d (lote 11-27 → 12-03); 0/50 hoy, madura ~12-05; re-medir ~2026-12-06.
+- Marco Rinaldi (1438754135979298): 0/50 de 170 (piso), «+200 strumenti pratici» y «400+ Schede di Acquariofilia», todo 2-6 d; re-medir ~12-07.
+- Mappe di Spagnolo IT (1475566698975708): «520 mappe di spagnolo A1→C2», kit €12,90, 0/13 (<1 d); clon del molde mapas-mentales-idiomas.
+
 ### 🎯 «+800 atividades infantis» (pack de actividades para educación infantil, red de clones) — Karolina Nowak PT · `kita-actividades` · 2026-12-03 · sesión EU
 - **Qué es:** pack digital de «+800 atividades infantis» (versión PT de la familia «+500 Aktivitäten / +500 attività» de Rachel Bennett: misma oferta, número mayor); formato y precio sin confirmar (la familia vende a ≈ 5 €).
 - **Por qué es ganador:** cohorte 7+ 19 / 19 activos (conteo completo) de un solo page_id en PT; ≥ 3 fechas de creación (11-11 a 11-13) y entregas hasta el 11-28 = operador vivo; páginas hermanas en PT con la misma oferta (no se suman): Kylie Jones 1275876908950255 12/12, Nicole Wilson 100140035626134 7/7, Monika Kowalska 1378416355357361 4/4, Julia Novak 1001234523075507 2/2; el nombre de página es un nombre propio genérico pero los títulos son de producto, sin cara en el copy.
