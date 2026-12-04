@@ -104,3 +104,4 @@
 ## [2026-12-03] caza-auto | ES B fichas-red-aprendia-es → 0 candidatos a bandeja
 ## [2026-12-04] caza-auto | EN B perforar acuarela-workbook-pdf → 0 candidatos a bandeja
 ## [2026-12-04] caza-auto | EU C operadores señales-EU → 1 candidato a bandeja
+## [2026-12-04] caza-auto | BR A huella → 1 candidato a bandeja
