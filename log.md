@@ -101,3 +101,4 @@
 ## [2026-12-03] caza-auto | BR B perforar mapas-visuais-mecanica-br (tarde) → 0 candidatos a bandeja
 
 ## [2026-12-03] caza-auto | EN B perforar adhd-planners (tarde) → 1 candidato a bandeja (Budget by Steph US ≥18/79)
+## [2026-12-03] caza-auto | ES B fichas-red-aprendia-es → 0 candidatos a bandeja

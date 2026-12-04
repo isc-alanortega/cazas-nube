@@ -738,6 +738,8 @@ BR 2026-11-25: nada que pase la vara; se barrió guia prático pdf, planilha pro
 - Mapinhas de Inglês (1482528891605436): «+500 Mapinhas» 15 ads, todos <1 d; Edital Organizado (481942552171664): kits de concurso R$ 27-49, 9 ads, cohorte 2.
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
+
+ES 2026-12-03 (tarde): nada que pase la vara; se barrió fichas visuales/guía visual/manual ilustrado (8 consultas) y la red Aprendia (≥10 páginas MXN, ninguna con cohorte ≥10; máx. 4).
 ### 🎯 «Workspace» de plantillas por profesión (freelancers, abogados, arquitectos/obras, inmobiliarias) — Claridad y Acción MX/AR · `workspaces-notion-profesionales-es` (nodo nuevo; hallado por huella `plantillas Notion`) · 2026-12-03 · sesión ES
 - **Qué es:** sistema/«workspace» de plantillas (probable Notion) por profesión: «Plantilla para freelancers: clientes, entregas y cobros», «Workspace para abogados», «para arquitectos» (obras en etapas), «inmobiliaria» (CRM, comisiones), «Instructivo paso a paso incluido». Cierre por comentario-palabra (Comenta FREELANCER/ABOGADOS/INMOBILIARIA/PROYECTO) → DM; precio no visible por API. Página de marca sin persona, USD.
 - **Por qué es ganador:** cohorte 7+ de **≥40 de 93 activos** en un solo page_id (piso; MX 92, AR 93) · ad más viejo ~58 d, ≥8 fechas de creación y ~30 ads nuevos de hace ~2,5 d: operador vivo escalando por profesión · 1 solo molde repetido en 4+ verticales · sin cara.
