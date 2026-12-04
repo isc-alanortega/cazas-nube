@@ -25,6 +25,14 @@ histórico.
 ## Pendientes de revisión
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
+EN 2026-12-04 mañana: nada que pase la vara; se barrió watercolor workbook, procreate brushes, calligraphy/lettering, learn to draw pdf, acrylic painting guide, colored pencil lessons (nodo `acuarela-workbook-pdf`).
+
+**Señales del día EN (2026-12-04 mañana, B acuarela-workbook-pdf):**
+- RenaSketch US 106088221554509: 19/26 cohorte 7+, 14 fechas, ads de ~107 d a 3 d, ≈US only; «One bundle. Infinite possibilities» (¿bundle de brushes Procreate?); oferta/precio ilegibles → verificar en la PC; sin tarjeta.
+- Pigment & Papier GB 906639245865957: ≥28/50 piso (est. 157), un solo título «Something that's just yours.»; oferta ilegible (¿personalizado/físico?); US 0.
+- Clara Hayes US 1235102829697325 (ya con tarjeta del 11-26): 32/37 (antes 29/32), sigue vivo con Black Friday y «Metallic Watercolor Workbook, 103 pages».
+- Cathy Barnes US 633647829832461: 1 ad nuevo «Learn Watercolor Flowers, One Step at a Time» (posible clon del molde Clara Hayes); re-medir.
+- Carlos Santana art's (curso, 80 % off) y Artistry Studio (guía acrílico, EUR) <4 d; Twotap/Freya.art curso $79 en una sola fecha: sin cohorte.
 ### 🎯 Budget planner digital «sin fórmulas» con variante ADHD («ADHD Budget Planner», «5 Budget Trackers», «Budget, No Formulas», «Nine Bucks») — Budget by Steph US · `adhd-planners` · 2026-12-03 tarde · sesión EN
 - **Qué es:** planner/tracker de presupuesto digital para gente que odia las fórmulas, con ángulo ADHD («Budget Planner For ADHD Minds», «No Blank Page Budget», «Every Bill, One Place») y estacionales (Black Friday 80 %, Christmas Budget, Your 2027 Budget). Formato (Sheets/Excel/PDF) y precio no visibles; «One Water. One Snack. Nine Bucks.» sugiere ≈$9.
 - **Por qué es ganador:** cohorte 7+ US ≥18 / 79 activos de un solo page_id (piso: la API topa en 50 por consulta; la página tiene ~96 activos) · ≥5 fechas de creación (11-17, 11-24, 11-27, 12-01 ×2) · ads nuevos hace ~1,6 d (operador vivo) · escaló de 1-2 ads el 11-25 a 79 en la keyword en 8 días · GB: solo 1 ad viejo (mercado libre). ⚠ Nombre «Budget by <nombre>» y copy en primera persona («I Quit 9 Budgets Before This», «She Asked For The Link»): posible marca personal / UGC; sin cara visible en los títulos.
