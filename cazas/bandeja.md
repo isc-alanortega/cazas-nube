@@ -773,6 +773,22 @@ BR 2026-11-25: nada que pase la vara; se barrió guia prático pdf, planilha pro
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Packs de documentos técnicos de ingeniería civil (expedientes, hojas de cálculo editables, catálogos) — Ing. Jorge Hurtado PE · `manuales-ilustrados-ingenieria-pe` (perforado; hijo nuevo `packs-documentos-tecnicos-pe`) · 2026-12-04 · sesión ES
+- **Qué es:** catálogo multi-SKU de packs descargables para ingenieros/constructores peruanos: expedientes técnicos (catastral, metalmecánica, hidráulicas «S/ 18»), Catálogo de Suelos Edición Lima «S/ 18», hojas de cálculo E.030/AISC editables, Mega Pack de Puentes, Planner de Obras, Lean Construction, 50 prompts IA; PEN, piso visible S/ 18 (~US$5); 2 de los títulos son cursos (SAP2000, PMA-CIRA).
+- **Por qué es ganador:** cohorte 7+ de **29 de 50 devueltos** en un solo page_id (piso; est. 56 activos) · ad más viejo ~44 d, ≥25 fechas de creación y ~21 ads de los últimos 7 d: operador vivo escalando · molde repetido en 15+ SKUs · riesgo: nombre de página = persona (títulos de producto, sin cara visible en la API).
+- **Qué hacer:** modelar packs de documentos/hojas de cálculo técnicas de pago único a ~US$5-15 por norma/obra local · fuente ES (PE) → destino US y GB (construction/civil engineering spreadsheet & document packs), luego DE, FR, IT, PT · ángulo: «lo que tu oficina arma en semanas, listo para editar».
+- **Ads Library:** PE https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=PE&view_all_page_id=1238361622683411
+- **Landing:** no visible desde la nube (sin URL en la API): verificar en la PC si la cara de Hurtado vende (marca personal = cae), formato (PDF/Excel/Word), checkout y precio por pack. Snapshots (los más viejos de la cohorte): https://www.facebook.com/ads/library/?id=1607860467473116 · https://www.facebook.com/ads/library/?id=2255914921618149
+- Score 2/4 (escalera n/e) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API (más viejo ~44 d), snapshot no verificado.
+
+**Señales del día ES (2026-12-04 mañana, B perforar):**
+- C-Ingeniería (837918803252851): 3/31 de cohorte (manuales RNE/CNE ilustrados 3D S/ 15-49 + cursos en vivo); re-medir ~12-08.
+- Aula Virtual 360 Perú (1186507947879871): 9/15 (packs memorias de cálculo eléctrico, Invierte.pe, control de calidad en obras); a 1 de la vara, re-medir ~12-07.
+- Biblioteca de Ingeniería Civil (110916618085422) 5/7 y de Minas (380201858511540) 4/4 («S/10 en PDF», apuntes US$7,90): red hermana, ninguna llega a 10. Cursos Para Emprendedores A1 8/12 (oferta ilegible).
+- Mentoría Global «INGENIERÍA TOTAL»: ~25 ads de <1 d (mentoría, no modelable); PyCivil Tech «Pack Profesional de Diseño Estructural» y Ingeniería 360 «$3» <1 d.
+
+
 ES 2026-12-03 (tarde): nada que pase la vara; se barrió fichas visuales/guía visual/manual ilustrado (8 consultas) y la red Aprendia (≥10 páginas MXN, ninguna con cohorte ≥10; máx. 4).
 ### 🎯 «Workspace» de plantillas por profesión (freelancers, abogados, arquitectos/obras, inmobiliarias) — Claridad y Acción MX/AR · `workspaces-notion-profesionales-es` (nodo nuevo; hallado por huella `plantillas Notion`) · 2026-12-03 · sesión ES
 - **Qué es:** sistema/«workspace» de plantillas (probable Notion) por profesión: «Plantilla para freelancers: clientes, entregas y cobros», «Workspace para abogados», «para arquitectos» (obras en etapas), «inmobiliaria» (CRM, comisiones), «Instructivo paso a paso incluido». Cierre por comentario-palabra (Comenta FREELANCER/ABOGADOS/INMOBILIARIA/PROYECTO) → DM; precio no visible por API. Página de marca sin persona, USD.
