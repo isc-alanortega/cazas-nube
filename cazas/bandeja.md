@@ -846,6 +846,14 @@ BR 2026-11-25: nada que pase la vara; se barrió guia prático pdf, planilha pro
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+ES 2026-12-05 (mañana, C agenda): nada que pase la vara; se re-midieron 7 page_ids de señales ES (Aula Virtual 360, Recursos Digitales, Mapas de la Carrera, Serie Oficios, Martín Ferreyra/Clara Salud, Comex desde Cero, Inglés en Mapas).
+
+**Señales del día ES (2026-12-05 mañana, C agenda):**
+- Serie Oficios (1334674903071850, ya tiene tarjeta 12-02): cohorte re-medida **≥28 de 130 activos** (19/36 «valoración promedio» + 9/15 «Soldadura y herrería con dibujos»; ad más viejo ~17 d); la tarjeta decía ≥11/104.
+- Recursos Digitales (1233128043210260): ≥22/50 piso (65 activos), +17 ads hoy; oferta sigue ilegible por API → verificar landing en la PC.
+- Aula Virtual 360 Perú (1186507947879871): 9/15, sin cambio; los ads nuevos son adulto mayor (excluido), huerto y Excel de gastos.
+- Mapas de la Carrera (1472738682589061) 3/50; Inglés en Mapas (1470574242805325) 0/50 (~50 ads <2,7 d); Martín Ferreyra/Clara Salud (1417896161407053) 0/10 y Comex desde Cero (1460911623762580) 0/19 (todos <3,5 d): re-medir ~12-08/12-09.
+
 ES 2026-12-04 tarde: nada que pase la vara; se barrió guías de razas de perros (Teckel 0/34, <5 d), adiestramiento canino (servicios + fichas de la red Aprende), nutrición canina, cachorro.
 
 ### 🎯 Packs de documentos técnicos de ingeniería civil (expedientes, hojas de cálculo editables, catálogos) — Ing. Jorge Hurtado PE · `manuales-ilustrados-ingenieria-pe` (perforado; hijo nuevo `packs-documentos-tecnicos-pe`) · 2026-12-04 · sesión ES

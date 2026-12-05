@@ -116,3 +116,5 @@
 ## [2026-12-05] caza-auto | EU huella — → 2 candidatos a bandeja
 
 ## [2026-12-05] caza-auto | BR B perforar mapas-visuais-br → 0 candidatos a bandeja
+
+## [2026-12-05] caza-auto | ES C agenda señales ES → 0 candidatos a bandeja
