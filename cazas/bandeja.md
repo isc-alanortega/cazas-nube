@@ -305,6 +305,30 @@ EN 2026-11-24 (tarde): nada que pase la vara; se barrió printable planner, inst
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Packs de PDFs infantiles «5 Kinder-PDFs nach Wahl für 20 €» — ZwergeZauber DE · `kita-actividades` · 2026-12-05 · sesión EU
+- **Qué es:** packs de PDFs imprimibles para niños en alemán (Forscherlabor XXL 50 págs, 144 Seiten Winterspaß 15,90 €, Wichtel/Advent, Silvester-Partyspiele, Einschulung XXL 76 págs) con el truco «5 PDFs a elección por 20 €»; mismo page_id también vende planners/finanzas en PDF. Producto digital (PDF); precio visible en los ads: 15,90–20 €.
+- **Por qué es ganador:** cohorte 7+ 14 / 26 activos (conteo completo, 1 solo page_id DE, EUR) · ≥ 7 fechas de creación entre 11-24 y 12-05 = operador vivo · el 11-28 estaba en cohorte 0 (16 ads <7 d): maduró y se renueva · muchos ángulos de un mismo molde (Advent/Wichtel/Silvester/Forscher).
+- **Qué hacer:** modelar «pack de N PDFs infantiles por temporada/tema, 5 a elección por 20 €» · destino DE; probar FR/IT/PT con el mismo molde (hoy solo DE) · ángulo estacional (Winterferien, Silvester) con bonus; cuidar que sea actividad general, no neurokids.
+- **Ads Library por país:** DE https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=DE&view_all_page_id=1249011318297085
+- **Landing:** no está en la API (embudo no verificado desde la nube: verificar en la PC tienda, precio y si es PDF único). Ejemplos: https://www.facebook.com/ads/library/?id=2778867805841793 · https://www.facebook.com/ads/library/?id=1692869925708382
+- Score 3/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API (más viejo ≈ 9,7 d), snapshot no verificado.
+
+### 🎯 «Über 4.000 Baupläne für Metallarbeiten» (planos/proyectos de forja y metalistería, DE+IT) — Daniel Brooks DE · `planos-metalisteria-pdf` · 2026-12-05 · sesión EU
+- **Qué es:** biblioteca de más de 4.000 planos/proyectos para trabajos en metal (herreros, soldadura, forja), en alemán e italiano («Oltre 4.000 progetti per fabbri»); moneda USD. Formato (PDF o app) y precio sin confirmar.
+- **Por qué es ganador:** cohorte 7+ ≥ 47 / 50 activos (piso: `limit` 50 topa; la API estima 271 activos) · 1 solo page_id · 3 fechas de creación (10-16, 11-23, 12-02) = operador vivo · un ad de ≈ 56 d sigue corriendo · mismo molde «4.000 planos» corre con otros page_id «Daniel Brooks» en EN.
+- **Qué hacer:** modelar «biblioteca de N planos por oficio» (metal ya tiene dueño; probar carpintería/electricidad/soldadura en DE/FR/IT) · destino DE/IT; llevar a FR/PT · ángulo «Über 4.000 …» + cantidad grande como gancho.
+- **Ads Library por país:** DE https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=DE&view_all_page_id=1365061430024484
+- **Landing:** no está en la API (embudo no verificado desde la nube: verificar en la PC precio, si es PDF o plataforma y si «Daniel Brooks» esconde una persona/cara). Ejemplo: https://www.facebook.com/ads/library/?id=1898238511190909
+- Score 3/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API (más viejo ≈ 12 d en el lote, 56 d el suelto), snapshot no verificado.
+
+**Señales del día EU (2026-12-05, A huella):**
+- Spagnolo Illustrato IT (1383450134858331): «520+ mappe illustrate per parlare spagnolo» 6/13 (USD); no pasa, nodo `mapas-mentales-idiomas`.
+- Thaís Alves PT (1171094152763111): «100 Mapas Mentais de Biologia e Geologia» ≥ 18 ads de 12-04 (cohorte 0; re-medir ~12-12).
+- Eureka.labs Italia (1282215861643565): Reiki «60 schede pronte», 7 ads <1 d, cohorte 0 (mismo molde ProfessionalHub); Laraaesthetics DE (596228383571065): PDF 49 € + curso 399 €, <2 d.
+- Flux Up DE (394957990375716): 10/10 de una sola fecha (09-27), sin ads nuevos = posible zombi; Holzwerkstatt Kreativ DE (1420391521165065) 1 ad <1 d.
+
 ### 🎯 «Oltre 100 piante all'uncinetto» (biblioteca de patrones crochet/costura en PDF, en italiano) — Handy Ebooks IT · `patrones-crochet-pdf` · 2026-12-04 tarde · sesión EU
 - **Qué es:** PDFs de patrones de ganchillo en italiano: «Oltre 100 piante all'uncinetto» y «Bambola di pezza con guardaroba – cartamodello PDF»; la misma página corre ~300 ads con el molde «N patrones en PDF» en ruso/otros idiomas (operador multi-idioma). Precio y formato sin confirmar (moneda de los ads USD).
 - **Por qué es ganador:** cohorte 7+ 23 / 46 activos en la consulta «amigurumi schemi PDF» IT (conteo completo de esa consulta; la página suma ≥65 activos, `limit` 50 = piso) · un solo page_id, ≥ 6 fechas de creación entre el 11-11 y 12-04 (el 12-05 sale un ad nuevo) = operador vivo · el más viejo ≈ 18 d (start 11-16) y sigue activo · tres ads antiguos figuran con el nombre de página «La biblia de la Dopamina» (página reciclada).
