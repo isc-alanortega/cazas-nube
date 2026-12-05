@@ -25,6 +25,21 @@ histórico.
 ## Pendientes de revisión
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
+### 🎯 Academias de video «Ready — The Complete 6-in-1 Video Teaching Academy» + packs «200 Games + 50 Lesson Plans» multi-SKU (French, Spanish, Plumbing, Carpentry, Yoga, PE) — Zonaebook.pro US · `kits-27-visuales-en` · 2026-12-05 mañana · sesión EN
+- **Qué es:** página de marca (no persona) de la red «Student Visual Atlas» (hermanas Allsetvault y DigitalCenter.pro) que rota SKUs digitales por oficio/idioma/deporte: «Yoga Instructor Ready», «Speak French in 30 Days», «200 Physical Education Games & Activities + 50 Lesson Plans», cursos de plomería y carpintería; formato mini-curso en video grabado + PDFs. Precio no visible por API.
+- **Por qué es ganador:** cohorte 7+ US = 20 / 50 activos de un solo page_id (piso: la API topa en 50; la página tiene ~78 activos) · 6 fechas de creación (11-24 → 12-04), ads nuevos hace ~1 d (operador vivo) · cohorte por SKU baja (French 6, Spanish 5, Plumbing 5, Carpentry 4): ningún SKU solo llega a 10 · ⚠ es fábrica, no un producto único.
+- **Qué hacer:** modelar la «academia grabada por oficio/idioma» con un molde fijo (6-en-1 + bonos) · destino US/GB abierto; llevar a DE/FR/IT/PT por oficio (Handwerker-Kurs, cours de plomberie, corso falegnameria) · verificar en la PC qué SKU escala y precio.
+- **Ads Library:** US https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=858351214021820 · GB https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=GB&view_all_page_id=858351214021820
+- **Landing:** embudo no verificado desde la nube: verificar en la PC antes de decidir.
+- Score 2/4 (escalera n/e) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API (más viejo ~11 d), snapshot no verificado.
+
+**Señales del día EN (2026-12-05 mañana, C re-medición):**
+- Budget by Steph US 186045074586148 (ya con tarjeta 12-03): 24/50 piso (80 activos), 4 fechas, Black Friday 80 %; GB solo 1 ad (sigue vacío). Clara Hayes 1235102829697325 (tarjeta 11-26): 34/38, 18 fechas, sigue vivo.
+- RenaSketch US 106088221554509: 18/25, 12 fechas (08-18 → 12-01), «One bundle. Infinite possibilities» en casi todos; oferta ilegible por API → verificar en la PC; sin tarjeta.
+- Notorio Media US 1261298507061288 (tarjeta 12-04): ahora 0/50 en consulta ACTIVE (81 activos, todos <4 d): la cohorte de la tarjeta no se reproduce hoy; ojo al revisarla.
+- The Kit Library 1440434845817613: 3/37 (Pharm «7 Workbooks for $27»); Nexora 1198702456659886: 5/16 («240 Visual Nursing Study Sheets», todos 11-26); Allsetvault 2/50; DigitalCenter.pro 0/50 (<6 d); re-medir ~12-09.
+- Maestrías Digitales 0/50 (308 activos, <3 d) · Atril Estudio 0/50 (515, 12-05) · FemBooks 0/50 (332, 12-05) · Balmy.craft 0/48 (<4 d): olas nuevas; re-medir ~12-12.
 ### 🎯 Vault de PDFs imprimibles multi-SKU («60 One-Page Grammar Maps», «220 pages… back on grade level», «723-Sewing Pattern Vault · Lifetime access», «200 Ready-to-Use Therapy Sessions») — Notorio Media US · `kits-27-visuales-en` · 2026-12-04 tarde · sesión EN
 - **Qué es:** página de marca (no persona) que rota SKUs digitales de bajo ticket: mapas de gramática de 1 página, 220 págs de remedial, 180 writing lessons, vault de 723 patrones de costura (acceso de por vida), 200 sesiones de terapia listas, entrenamiento de limpiadoras; «Print It. Teach It. Done.» y «Every page in English and Español». Precio no visible.
 - **Por qué es ganador:** cohorte 7+ US ≥15 / 57 activos de un solo page_id (piso: 50 devueltos, faltan 7 más viejos) en 3 tandas de ~16, ~13 y ~11 d (5+5+5) + 5 de terapia que cruzan 7 d en ~2 h · ≥6 fechas de creación, lotes nuevos cada 2-3 d (operador vivo) · ⚠ ningún SKU solo pasa de 5: la vara es a nivel de página.
