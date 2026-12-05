@@ -791,6 +791,8 @@ BR 2026-11-25: nada que pase la vara; se barrió guia prático pdf, planilha pro
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+ES 2026-12-04 tarde: nada que pase la vara; se barrió guías de razas de perros (Teckel 0/34, <5 d), adiestramiento canino (servicios + fichas de la red Aprende), nutrición canina, cachorro.
+
 ### 🎯 Packs de documentos técnicos de ingeniería civil (expedientes, hojas de cálculo editables, catálogos) — Ing. Jorge Hurtado PE · `manuales-ilustrados-ingenieria-pe` (perforado; hijo nuevo `packs-documentos-tecnicos-pe`) · 2026-12-04 · sesión ES
 - **Qué es:** catálogo multi-SKU de packs descargables para ingenieros/constructores peruanos: expedientes técnicos (catastral, metalmecánica, hidráulicas «S/ 18»), Catálogo de Suelos Edición Lima «S/ 18», hojas de cálculo E.030/AISC editables, Mega Pack de Puentes, Planner de Obras, Lean Construction, 50 prompts IA; PEN, piso visible S/ 18 (~US$5); 2 de los títulos son cursos (SAP2000, PMA-CIRA).
 - **Por qué es ganador:** cohorte 7+ de **29 de 50 devueltos** en un solo page_id (piso; est. 56 activos) · ad más viejo ~44 d, ≥25 fechas de creación y ~21 ads de los últimos 7 d: operador vivo escalando · molde repetido en 15+ SKUs · riesgo: nombre de página = persona (títulos de producto, sin cara visible en la API).
