@@ -197,6 +197,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-12-05 mañana | EU | A huella (sáb) | — | en curso | en curso | — |
 | 2026-12-05 mañana | EN | C agenda (sáb; agenda y operadores vacíos → re-medición de señales EN por page_id) | — | en curso | en curso | — |
 | 2026-12-04 tarde | ES | B perforar (vie tarde; todos los nodos ES tocados <7 d → virgen sin perforar: guias-razas-perros-es) | guias-razas-perros-es | 8 consultas nativas (guía completa del, adiestramiento cachorro PDF, educación canina ebook, Teckel, Bulldog/Labrador/Chihuahua/Pastor Alemán ALL, adiestramiento paso a paso, «Lee esto si tienes un», cachorro primer año ALL) + 1 page_id ×9 países | 0 tarjetas: Teckel 0/34 (<5 d); adiestramiento = servicios; red Aprende ya cubierta | superficial |
 | 2026-12-04 tarde | EN | B perforar (vie tarde; todos los nodos EN tocados <7 d → virgen más viejo: kits-27-visuales-en) | kits-27-visuales-en | 9 consultas US+GB (12 chapters for $27, workbooks bonuses $27, pattern vault lifetime access, ready-to-use therapy sessions) + page_ids Kit Library, Notorio, Julie Harper, FemBooks | 1 tarjeta: Notorio Media 1261298507061288 US ≥15/57 piso (vault multi-SKU: 723 patrones costura, 220 págs remedial, writing lessons; 5+5+5); señales Kit Library 3/35, Julie Harper ≈15/44 (curso/persona, ya excluida), FemBooks 0/50; informe RAW/cazas-auto/2026-12-04-en-b-kits-27-visuales-en-tarde.md | superficial; re-medir Notorio/Kit Library/FemBooks ~12-09 |
