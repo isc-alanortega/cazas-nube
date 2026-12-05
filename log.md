@@ -109,3 +109,4 @@
 ## [2026-12-04] caza-auto | EU B perforar patrones-crochet-pdf (tarde) → 1 candidato a bandeja
 ## [2026-12-04] caza-auto | BR B perforar fichas-ilustradas-oficios-br (tarde) → 0 candidatos a bandeja
 ## [2026-12-04] caza-auto | ES B perforar guias-razas-perros-es (tarde) → 0 candidatos a bandeja
+## [2026-12-04] caza-auto | EN B perforar kits-27-visuales-en (tarde) → 1 candidato a bandeja

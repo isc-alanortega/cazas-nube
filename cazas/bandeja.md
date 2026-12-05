@@ -25,6 +25,20 @@ histórico.
 ## Pendientes de revisión
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
+### 🎯 Vault de PDFs imprimibles multi-SKU («60 One-Page Grammar Maps», «220 pages… back on grade level», «723-Sewing Pattern Vault · Lifetime access», «200 Ready-to-Use Therapy Sessions») — Notorio Media US · `kits-27-visuales-en` · 2026-12-04 tarde · sesión EN
+- **Qué es:** página de marca (no persona) que rota SKUs digitales de bajo ticket: mapas de gramática de 1 página, 220 págs de remedial, 180 writing lessons, vault de 723 patrones de costura (acceso de por vida), 200 sesiones de terapia listas, entrenamiento de limpiadoras; «Print It. Teach It. Done.» y «Every page in English and Español». Precio no visible.
+- **Por qué es ganador:** cohorte 7+ US ≥15 / 57 activos de un solo page_id (piso: 50 devueltos, faltan 7 más viejos) en 3 tandas de ~16, ~13 y ~11 d (5+5+5) + 5 de terapia que cruzan 7 d en ~2 h · ≥6 fechas de creación, lotes nuevos cada 2-3 d (operador vivo) · ⚠ ningún SKU solo pasa de 5: la vara es a nivel de página.
+- **Qué hacer:** modelar la «biblioteca de imprimibles por nicho de profesional» con ofertas apiladas y bilingüe · destino US/GB ya abierto; llevar a DE/FR/IT/PT por SKU (Grammatik-Landkarten, soutien scolaire, Schnittmuster-Archiv/patrons de couture, cartamodelli) · verificar en la PC cuál SKU sostiene la página.
+- **Ads Library:** US https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=1261298507061288 · GB https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=GB&view_all_page_id=1261298507061288
+- **Landing:** embudo no verificado desde la nube: verificar en la PC antes de decidir.
+- Score 3/4 (escalera n/e) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API (más viejo ~16 d), snapshot no verificado.
+
+**Señales del día EN (2026-12-04 tarde, B kits-27-visuales-en):**
+- The Kit Library 1440434845817613 US: 3/35 (Pharm «12 Chapters for $27»); el bookkeeping «7 Workbooks for $27» y HVAC/Stoic Mind/skincare son <6 d; re-medir ~12-09.
+- Julie Harper Bookkeeping 1249670194904132 US: ≈15/44 (14 fechas), mismo producto «7 workbooks · 300+ exercises» que Kit Library; ya figura como curso + marca personal (relato en 1.ª persona), página renombrada de «Homemade Cat Treats»: sin tarjeta.
+- FemBooks 1428908536975654 US: 0/50 piso (283 activos, <3,5 d): NBCAAM masaje canino, CPACP, CCRP, doula, diálisis; re-medir ~12-09.
+- Emily Carter «200+ Somatic Tools» y NeuroBehavioral «160+ Teen Therapy Resources» (COP): sin cohorte medida; no son EN-destino.
 EN 2026-12-04 mañana: nada que pase la vara; se barrió watercolor workbook, procreate brushes, calligraphy/lettering, learn to draw pdf, acrylic painting guide, colored pencil lessons (nodo `acuarela-workbook-pdf`).
 
 **Señales del día EN (2026-12-04 mañana, B acuarela-workbook-pdf):**
