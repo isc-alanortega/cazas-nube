@@ -276,6 +276,22 @@ EN 2026-11-24 (tarde): nada que pase la vara; se barrió printable planner, inst
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «Oltre 100 piante all'uncinetto» (biblioteca de patrones crochet/costura en PDF, en italiano) — Handy Ebooks IT · `patrones-crochet-pdf` · 2026-12-04 tarde · sesión EU
+- **Qué es:** PDFs de patrones de ganchillo en italiano: «Oltre 100 piante all'uncinetto» y «Bambola di pezza con guardaroba – cartamodello PDF»; la misma página corre ~300 ads con el molde «N patrones en PDF» en ruso/otros idiomas (operador multi-idioma). Precio y formato sin confirmar (moneda de los ads USD).
+- **Por qué es ganador:** cohorte 7+ 23 / 46 activos en la consulta «amigurumi schemi PDF» IT (conteo completo de esa consulta; la página suma ≥65 activos, `limit` 50 = piso) · un solo page_id, ≥ 6 fechas de creación entre el 11-11 y 12-04 (el 12-05 sale un ad nuevo) = operador vivo · el más viejo ≈ 18 d (start 11-16) y sigue activo · tres ads antiguos figuran con el nombre de página «La biblia de la Dopamina» (página reciclada).
+- **Qué hacer:** modelar «biblioteca de N patrones crochet PDF + bonus» en tema de nicho (plantas, muñecas, amigurumi) · destino IT primero, luego FR/DE/PT (en FR ya corren L'Atelier Fait Main y Atelier Bouclette con el mismo molde, todos < 3 d) · ángulo «oltre 100 [objeto], schema per schema, in italiano».
+- **Ads Library por país:** IT https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&view_all_page_id=1121067244423155
+- **Landing:** no está en la API (embudo no verificado desde la nube: verificar en la PC precio, PDF vs. app y si es la misma tienda que vende los kits en ruso). Ejemplo: https://www.facebook.com/ads/library/?id=1050020764777539
+- Score 3/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API (más viejo ≈ 18 d), snapshot no verificado.
+
+**Señales del día EU (2026-12-04 tarde, B perforar patrones-crochet-pdf):**
+- Red FR «N modelos crochet PDF en français»: L'Atelier Fait Main (1510667902125283, «50 modèles + 4 bonus», 10 ads de ≤ 4,5 d), Atelier Bouclette (1493915280475999, «100 bijoux au crochet»), Anna Hekla (1502248896302642), Marie Modeles (101016612519667, 5 d), Solución Express (1455490834304375, ≤ 6,5 d), La Bibliothèque Définitive du Crochet (435748589633167, +500 patrons, 57 activos, todos ≤ 6,4 d): cohorte 0; madura ~12-08 a 12-10.
+- Espacio Noble Home IT (1139711762553753): «350 schemi di amigurumi in italiano», 5 ads, cohorte 1/5.
+- Stitchy DE (1147506285104017): 0/10 (≤ 5,5 d, costura de Navidad); Leah Marlowe y Crochet school DE: 0 activos.
+- Puntada Maestra FR/IT (1314855495043139): 3/28 (cohorte vieja de 3 ads, resto ≤ 4 d); Katie McDow FR/IT: 1/12.
+- Crocheteira de Sucesso PT/BR (1288268841039618): ≥ 40 ads «50 Receitas» ≤ 10 d; 0 ads PT con cohorte en 3 consultas (padrão tricô PT: 0 resultados).
+
 ### 🎯 «O ano inteiro de Educação Musical, pronto» (planificaciones anuales de Educación Musical, 1.º al 9.º año) — Sara Brooks PT · `material-docentes-pdf` · 2026-12-04 · sesión EU
 - **Qué es:** pack digital de planificaciones/aulas de Educación Musical «já feitas» para profesores PT: «Cada aula. Minuto a minuto», «Do 1.º ao 9.º ano», «Tudo pronto a imprimir», «Nunca mais planear do zero». Formato y precio sin confirmar (moneda de los ads USD).
 - **Por qué es ganador:** cohorte 7+ 10 / 22 activos (conteo completo, 1 solo page_id PT) · creada el 11-27 y el 11-30 (≈ 7,5–10 d) y siguen vivos, + lotes del 12-02 y 12-03 = ≥ 3 fechas y operador vivo · el 11-27 tenía 12 ads de ≤ 6 d (cohorte 0): maduró en 7 días · mismo page_id corre un molde hermano IT para terapeutas EMDR (0/12, ≤ 5,5 d).
