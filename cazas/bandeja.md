@@ -886,6 +886,31 @@ BR 2026-11-25: nada que pase la vara; se barrió guia prático pdf, planilha pro
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 100 ejercicios de lógica de programación + kits (PDF) — Estudio Listo · `ejercicios-resueltos-programacion-es` · 2026-12-07 · sesión ES
+- **Qué es:** packs de ejercicios resueltos / guías paso a paso en PDF («100 ejercicios de lógica de programación», «Kit del Consultor», «Guía paso a paso»); precio no legible por API.
+- **Por qué es ganador:** cohorte 7+ de 24 / 50 visibles (piso, est. ~78 ads) · 10 fechas de creación distintas · ad más viejo ~15,5 d, más nuevo <1 d (operador vivo) · una sola página, sin cara en el nombre.
+- **Qué hacer:** modelar el molde «100 ejercicios resueltos de X» · destino sugerido US/GB/DE (programación y consultoría traducen bien); ángulo: ejercicio resuelto paso a paso.
+- **Ads Library:** https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1302933372914156 (país no devuelto por la API)
+- **Landing:** no verificada desde la nube; verificar en la PC (producto, precio, formato) antes de decidir.
+- Score n/4 (escalera n/e) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API).
+
+### 🎯 100 ejercicios/fichas resueltos de ingeniería y salud (PDF) — Guías Expertas Aprendia · `ejercicios-resueltos-ingenieria-es` · 2026-12-07 · sesión ES
+- **Qué es:** packs «100 ejercicios de transferencia de calor resueltos», «100 gasometrías paso a paso», «54 fichas para estudiar testing», «100 ejercicios de costos y presupuestos»; PDF multi-SKU, precio no legible por API.
+- **Por qué es ganador:** cohorte 7+ de 19 / 50 visibles (piso, est. ~123 ads) · 7 fechas de creación · ad más viejo ~11,4 d, más nuevo <1 d · mismo molde que la red Aprende/Aprendia ya señalada (hermanas no sumadas).
+- **Qué hacer:** modelar un pack «N ejercicios resueltos» por carrera · destino sugerido DE/FR/IT/PT (ingeniería y salud); ángulo: examen resuelto paso a paso.
+- **Ads Library:** https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1347816741752269 (MXN; país principal probable MX, no confirmado)
+- **Landing:** no verificada desde la nube; verificar en la PC.
+- Score n/4 (escalera n/e) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API).
+
+**Señales del día ES (2026-12-07 mañana, A huella):**
+- Media Center México (102603028861491): 30/50 piso, «+25 plantillas Excel $99» / «+11,000 formatos + cursos + libros $99» MXN; mega-pack heterogéneo (posible PLR), sin tarjeta.
+- Estantería Digital (1428024453721613): 12/45, libros de derecho argentino «5 libros por $19.990»; re-medir ~12-11.
+- Imprime y Enseña 4/49 y Fe Digital 3/37 (WA «recíbelo primero»); Organizando Con Excel 3/16 (S/ 10); Fer Rendon 4/9 (Excel costeo menú, 17 d); MedicinaPractica 5/50.
+- Olas <2 d: El Rincón de Mamá (calendarios 2027, 0/38), Maestrías Digitales 0/31, Fenix Library 0/363, Kevin Usuga 39 ads <1 d (mentoría).
+
+
 ES 2026-12-05 (mañana, C agenda): nada que pase la vara; se re-midieron 7 page_ids de señales ES (Aula Virtual 360, Recursos Digitales, Mapas de la Carrera, Serie Oficios, Martín Ferreyra/Clara Salud, Comex desde Cero, Inglés en Mapas).
 
 **Señales del día ES (2026-12-05 mañana, C agenda):**
