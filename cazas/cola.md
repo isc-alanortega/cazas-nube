@@ -200,6 +200,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-12-07 mañana | EU | B perforar (lun; sin virgen EU libre → superficial más viejo libre: mapas-mentales-idiomas, último toque 11-27) | mapas-mentales-idiomas | en curso | en curso | — |
 | 2026-12-07 mañana | EN | A huella (lun) | — | 3 huellas US+GB (cheat sheet pdf, $27 guide, lifetime access pdf bundle) + 7 page_ids | 0 tarjetas: Pack de Plantillas US 16/50 piso (vectores/clipart, no infoproducto); Smarter Guides HQ 0/50 y Smart Guides 0/50 (<4 d); VA Claim Map y LLC & S-Corp Tax Map <1 d; informe RAW/cazas-auto/2026-12-07-en-A-huella.md | sin nodos nuevos; re-medir red Smarter Guides/Map ~12-11 |
 | 2026-12-06 tarde | ES | lint (dom) | — | sin API | 0 tarjetas; ningún nodo >30 d; re-mediciones vencidas: mapas-fiscales-mx, mapas-ingenieria-es, planner-vaciar-cabeza-es, mapas-visuales-pro-pe, oficios-mapas-visuales-es | sin cambios |
 | 2026-12-06 tarde | EN | lint de la cola (dom; NUBE.md §5 manda sobre el «B perforar» del prompt) | — | sin API | 0 tarjetas; ningún nodo EN >30 d, sin 🟡 vencidos. Re-mediciones vencidas: Download Studio/Sproutpals, Central Pack/Smart Digital, guias-dibujadas-examenes-en, MAX SHEETS/Sunday Budget/Session Ready, Psychology Made Visual/Nexora, Clinical Documentation Kit/Note Ninjas, red Made Simple, Stockman's Eye; informe RAW/cazas-auto/2026-12-06-en-lint-tarde.md | sin cambios |
