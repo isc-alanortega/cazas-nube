@@ -118,3 +118,4 @@
 ## [2026-12-05] caza-auto | BR B perforar mapas-visuais-br → 0 candidatos a bandeja
 
 ## [2026-12-05] caza-auto | ES C agenda señales ES → 0 candidatos a bandeja
+## [2026-12-06] caza-auto | EU B perforar kit-contable-pdf-fr (tarde) → 1 candidato a bandeja

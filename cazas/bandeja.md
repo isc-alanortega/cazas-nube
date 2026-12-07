@@ -305,6 +305,22 @@ EN 2026-11-24 (tarde): nada que pase la vara; se barrió printable planner, inst
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «Kit Contabile Pratico 2027 · 7 quaderni + 8 bonus» — Giulia Ferraresi IT · `kit-contable-pdf-fr` · 2026-12-06 tarde · sesión EU
+- **Qué es:** kit de contabilidad práctica en italiano («7 cuadernos + 8 bonus», gancho «2027»): mismo molde exacto del Kit Comptable de Amélie Boissieu FR (tarjeta 11-28; allá «7 cahiers + 6 bonus» 23,90 €). Un solo título repetido en los 48 ads. Formato (PDF/hojas imprimibles) y precio sin confirmar (moneda de los ads USD).
+- **Por qué es ganador:** cohorte 7+ 35 / 48 activos (conteo completo, 1 solo page_id IT) · ≥ 12 fechas de creación del 11-09 al 12-04 = operador vivo (13 ads <7 d, siguen subiendo) · ad más viejo ≈ 28 d · título de producto, sin cara en los ads (página con nombre de persona: juzgar en la PC) · el molde ya corre en 3 idiomas: FR (Amélie), IT (esta) y PT (Base Digital, 4/9 de cohorte, «Kit Contabilidade Prática 2027»).
+- **Qué hacer:** modelar «kit contable del año» (7 cuadernos de registro + bonus) · destino IT y DE (DE no tiene el molde: 0 resultados con el título) · ángulo «inizia il 2027 con la contabilità in ordine»; llevarlo también a DE/PT con cohorte propia.
+- **Ads Library por país:** IT https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&view_all_page_id=1299765756564104
+- **Landing:** no está en la API (embudo no verificado desde la nube: verificar en la PC precio, PDF vs físico, checkout y si hay cara). Ejemplos: https://www.facebook.com/ads/library/?id=967876952691905 · https://www.facebook.com/ads/library/?id=1111616538590737
+- Score 3/4 (escalera n/e) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API (más viejo ≈ 28 d), snapshot no verificado.
+
+**Señales del día EU (2026-12-06 tarde, B perforar kit-contable-pdf-fr):**
+- Base Digital PT (1276224245563902): «Kit Contabilidade Prática 2027 · 7 cadernos + 8 bónus» (mismo molde), cohorte 4/9; no pasa, re-medir ~12-13.
+- Dean Huxley PT (1455217380999871): «Contabilidade na Prática» / «7 cadernos, 7 temas», 14 activos, cohorte 0 (todos <5 d); red clon del mismo molde.
+- Alice Ferrari IT (1332582226608444): «Oltre 250 mappe per capire la contabilità» 2/2 (BRL, molde BR de mapas); no pasa.
+- Studio Facile IT (1232011766670582): contabilità ilustrada, ads de ≈ 11 d (ya conocido, `fichas-visuales-pdf`).
+- DE: 0 anunciantes de infoproducto contable (Buchhaltung Vorlage = software/servicios: Addison, Papierkram, WISO); FR «kit comptable»: solo Dragon Fire Method (libro) y clones «Made Simple» <7 d.
+
 ### 🎯 Packs de PDFs infantiles «5 Kinder-PDFs nach Wahl für 20 €» — ZwergeZauber DE · `kita-actividades` · 2026-12-05 · sesión EU
 - **Qué es:** packs de PDFs imprimibles para niños en alemán (Forscherlabor XXL 50 págs, 144 Seiten Winterspaß 15,90 €, Wichtel/Advent, Silvester-Partyspiele, Einschulung XXL 76 págs) con el truco «5 PDFs a elección por 20 €»; mismo page_id también vende planners/finanzas en PDF. Producto digital (PDF); precio visible en los ads: 15,90–20 €.
 - **Por qué es ganador:** cohorte 7+ 14 / 26 activos (conteo completo, 1 solo page_id DE, EUR) · ≥ 7 fechas de creación entre 11-24 y 12-05 = operador vivo · el 11-28 estaba en cohorte 0 (16 ads <7 d): maduró y se renueva · muchos ángulos de un mismo molde (Advent/Wichtel/Silvester/Forscher).
