@@ -312,6 +312,21 @@ EN 2026-11-24 (tarde): nada que pase la vara; se barrió printable planner, inst
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «Englisch in Mindmaps / Cartes mentales d'anglais» (pack de mapas mentales de inglés, «4,9/5») — Atril Estudio DE + FR + IT · `mapas-mentales-idiomas` · 2026-12-07 · sesión EU
+- **Qué es:** pack de mapas mentales de inglés (mismo molde «520 mapas A1→C2» de Lingua Chiara/Camille Dubois, 2026-11-26) vendido con anuncios de prueba social «⭐⭐⭐⭐⭐ 4,9/5» en DE, FR e IT. La oferta se lee solo en 2 ads DE («4,9 / 5 Sterne · Englisch in Mindmaps»); el resto de los títulos es solo la estrella. Precio y formato sin confirmar.
+- **Por qué es ganador:** cohorte 7+ **DE ≥ 50 / 74 activos (piso; los 50 visibles de ≥ 12 d)**, FR 44 / 50 (conteo completo), IT 18 / 50 visibles de 73 (piso) · ≥ 10 fechas de creación del 10-30 al 12-06 (ad más viejo ≈ 38 d, siguen subiendo ads) = operador vivo · página con nombre de estudio, sin cara en los títulos · mientras Lingua Chiara y Camille Dubois regeneraron sus ads (cohorte visible 0 hoy), esta página sostiene ads viejos.
+- **Qué hacer:** modelar el pack de mapas mentales de inglés por nivel con anuncio de reseñas (4,9/5) · destino DE (donde la cohorte es mayor), FR e IT; PT/ES fuente sin medir con ALL · ángulo «mira la regla en una página + prueba social».
+- **Ads Library por país:** DE https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=DE&view_all_page_id=1282575998279080 · FR …country=FR&view_all_page_id=1282575998279080 · IT …country=IT&view_all_page_id=1282575998279080
+- **Landing:** no está en la API (embudo no verificado desde la nube: verificar en la PC producto, precio, checkout y que no haya cara). Ejemplos DE: https://www.facebook.com/ads/library/?id=3503933833101765 · https://www.facebook.com/ads/library/?id=1524160566427496
+- Score 3/4 (escalera n/e) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API (más viejo ≈ 38 d), snapshot no verificado.
+
+**Señales del día EU (2026-12-07, B perforar mapas-mentales-idiomas):**
+- Camille Dubois FR (1077014278820945) y Lingua Chiara IT/DE (1034177656443347): los ads visibles se regeneraron (12-05 y 12-04), cohorte visible 0; ya tienen tarjeta (11-26), re-medir ~12-11.
+- Red «Fluidez» (Cartes de Fluidité FR, Mappe di Fluidità IT, Sprachfluss-Karten DE, Mapas da Fluência PT): «Parle-la. Ne fais pas que l'étudier.», ads <2 d en 4 idiomas; re-medir ~12-12.
+- Ola de clones <1,5 d del molde «520 cartes/mappe mentali A1→C2»: Inglese in Mappe IT (14 ads), Mappa dell'Inglese Visiva IT (12), La Carte de l'Anglais Visuelle FR (8), Mapa do Inglês PT (50), Mappe di Spagnolo IT (2); Inglese a Colpo d'Occhio IT 9 ads ~4 d («+300 mappe + 5 bonus · 16,90 €»); Studio Fiches FR 8 ads ~2,7 d.
+- DE «Spanisch Illustriert», «Spanisch ohne Fallen», «Spanisch auf einen Blick»: 0 activos (cementerio, ads de noviembre).
+
 ### 🎯 «Kit Contabile Pratico 2027 · 7 quaderni + 8 bonus» — Giulia Ferraresi IT · `kit-contable-pdf-fr` · 2026-12-06 tarde · sesión EU
 - **Qué es:** kit de contabilidad práctica en italiano («7 cuadernos + 8 bonus», gancho «2027»): mismo molde exacto del Kit Comptable de Amélie Boissieu FR (tarjeta 11-28; allá «7 cahiers + 6 bonus» 23,90 €). Un solo título repetido en los 48 ads. Formato (PDF/hojas imprimibles) y precio sin confirmar (moneda de los ads USD).
 - **Por qué es ganador:** cohorte 7+ 35 / 48 activos (conteo completo, 1 solo page_id IT) · ≥ 12 fechas de creación del 11-09 al 12-04 = operador vivo (13 ads <7 d, siguen subiendo) · ad más viejo ≈ 28 d · título de producto, sin cara en los ads (página con nombre de persona: juzgar en la PC) · el molde ya corre en 3 idiomas: FR (Amélie), IT (esta) y PT (Base Digital, 4/9 de cohorte, «Kit Contabilidade Prática 2027»).
