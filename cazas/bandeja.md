@@ -25,6 +25,13 @@ histórico.
 ## Pendientes de revisión
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
+EN 2026-12-07 mañana: nada que pase la vara; se barrió cheat sheet pdf, $27 guide, lifetime access pdf bundle + 7 page_ids (Pack de Plantillas, Smarter Guides HQ, Smart Guides, Atlas de Gramática, Craft Lover, PatterNova, Yorkshire Beauty).
+
+**Señales del día EN (2026-12-07 mañana, A huella):**
+- Pack de Plantillas US 108486535276295: 16/50 piso (vectores navideños/clipart en pack, copy en español; activo gráfico, embudo no verificado) — sin tarjeta.
+- Smarter Guides HQ 0/50 piso (100 activos <4 d) y Smart Guides 0/50 (62 activos <3 d): red de guías ilustradas multi-SKU, re-medir ~12-11.
+- The VA Claim Map (>40 ads de ~15 h) y The LLC & S-Corp Tax Map («The full map for $27»): nuevos de la red «Map», cohorte 0; re-medir ~12-12.
+
 ### 🎯 Academias de video «Ready — The Complete 6-in-1 Video Teaching Academy» + packs «200 Games + 50 Lesson Plans» multi-SKU (French, Spanish, Plumbing, Carpentry, Yoga, PE) — Zonaebook.pro US · `kits-27-visuales-en` · 2026-12-05 mañana · sesión EN
 - **Qué es:** página de marca (no persona) de la red «Student Visual Atlas» (hermanas Allsetvault y DigitalCenter.pro) que rota SKUs digitales por oficio/idioma/deporte: «Yoga Instructor Ready», «Speak French in 30 Days», «200 Physical Education Games & Activities + 50 Lesson Plans», cursos de plomería y carpintería; formato mini-curso en video grabado + PDFs. Precio no visible por API.
 - **Por qué es ganador:** cohorte 7+ US = 20 / 50 activos de un solo page_id (piso: la API topa en 50; la página tiene ~78 activos) · 6 fechas de creación (11-24 → 12-04), ads nuevos hace ~1 d (operador vivo) · cohorte por SKU baja (French 6, Spanish 5, Plumbing 5, Carpentry 4): ningún SKU solo llega a 10 · ⚠ es fábrica, no un producto único.
