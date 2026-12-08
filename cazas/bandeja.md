@@ -916,6 +916,19 @@ BR 2026-11-25: nada que pase la vara; se barrió guia prático pdf, planilha pro
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Fichas «54 para explorar X» por oficio/carrera (PDF multi-SKU) — Guías Paso a Paso Aprendia · `fichas-paso-a-paso-aprendia-es` (hijo de `fichas-red-aprendia-es`) · 2026-12-07 (tarde) · sesión ES
+- **Qué es:** catálogo de fichas visuales en PDF «54 fichas para explorar/consultar X» (histopatología, buceo comercial, valoración prehospitalaria, obra civil solar, montacargas, OSINT, derecho administrativo en mapas mentales); precio no legible por API (MXN).
+- **Por qué es ganador:** cohorte 7+ de **47 / 50 visibles** (67 activos, piso) en un solo page_id · ≥15 fechas de creación, ad más viejo ~34 d, más nuevos ~3,5 d (operador vivo) · página de marca sin persona · hermana de la red Aprendia (Guías Expertas Aprendia ya tiene tarjeta; hermanas no sumadas; ¿mismo operador?).
+- **Qué hacer:** modelar «N fichas para consultar X» un PDF por oficio/carrera · fuente ES (MX) → destino US/GB y DE/FR/IT/PT; comparar con `fichas-visuales-pdf` (EU) y Serie Oficios. Excluir cualquier SKU de recetas.
+- **Ads Library:** MX https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=MX&view_all_page_id=1381808071689792
+- **Landing:** no verificada desde la nube (sin URL en la API): verificar en la PC producto, precio, formato (PDF vs curso) y si es el mismo operador de la red Aprendia.
+- Score n/4 (escalera n/e) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API (más viejo ~34 d). Más viejos: https://www.facebook.com/ads/library/?id=4098253287145349 · https://www.facebook.com/ads/library/?id=4600748856861045 · https://www.facebook.com/ads/library/?id=2412605569514187
+
+**Señales del día ES (2026-12-07 tarde, B perforar `oficios-mapas-visuales-es`):**
+- Red Aprendia (Aprende con Guias Profesionales 1380966491766673 ≈1.748 est., Aprende Ya, Aprende Rapido, Aprendia Guías profesionales, etc.): cohorte 0 en todas (<7 d, regeneran a diario); solo Guías Paso a Paso pasa.
+- Serie Oficios (1334674903071850): 131 activos, top-50 con cohorte visible 3 (ya tiene tarjeta 12-02); Energía Maestra (1122467570947166) 6/10 (kit electricidad, USD); Manual Pro (1395547270312509, WA «Enviar mensaje») 0/14 (<4 d); Lucella 0/14 (~6 d, re-medir 12-09).
+
 ### 🎯 100 ejercicios de lógica de programación + kits (PDF) — Estudio Listo · `ejercicios-resueltos-programacion-es` · 2026-12-07 · sesión ES
 - **Qué es:** packs de ejercicios resueltos / guías paso a paso en PDF («100 ejercicios de lógica de programación», «Kit del Consultor», «Guía paso a paso»); precio no legible por API.
 - **Por qué es ganador:** cohorte 7+ de 24 / 50 visibles (piso, est. ~78 ads) · 10 fechas de creación distintas · ad más viejo ~15,5 d, más nuevo <1 d (operador vivo) · una sola página, sin cara en el nombre.
