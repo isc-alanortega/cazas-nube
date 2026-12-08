@@ -138,3 +138,5 @@
 ## [2026-12-08] caza-auto | EU C operadores → 1 candidato a bandeja
 
 ## [2026-12-08] caza-auto | BR A huella → 2 candidatos a bandeja
+
+## [2026-12-08] caza-auto | ES B perforar mapas-visuales-pro-pe → 2 candidatos a bandeja

@@ -949,6 +949,31 @@ BR 2026-11-25: nada que pase la vara; se barrió guia prático pdf, planilha pro
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 PLC y Ladder: «+200 Mapas Visuales» de automatización industrial — Mapaclpladder ES · `mapas-plc-automatizacion-es` (hijo de `mapas-visuales-pro-pe`) · 2026-12-08 · sesión ES
+- **Qué es:** pack de mapas visuales de PLC, Ladder y redes industriales («PLC y Ladder Visual 2026 — +200 Mapas Visuales», «Redes Industriales y Protocolos +100 Mapas»); formato PDF/visual, precio no legible por API (USD).
+- **Por qué es ganador:** cohorte 7+ de **≥39 / 50 visibles** (61 activos, piso) en un solo page_id · 26 fechas de creación distintas · ad más viejo ~48,7 d, más nuevo ~0,3 d (operador vivo) · página de marca sin persona · variante EN del mismo creativo («+200 Visual Maps for Automation»).
+- **Qué hacer:** modelar «N mapas visuales de PLC/Ladder/redes industriales» como PDF · fuente ES → destino US/GB y DE (automatización industrial) y FR/IT/PT; ángulo: leer un diagrama ladder sin curso.
+- **Ads Library:** https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1253942927808210 (país no devuelto por la API)
+- **Landing:** no verificada desde la nube; verificar producto, precio, formato (PDF vs curso) y por qué el mismo creativo corre en otra página renombrada («200 poses para gestantes», 1270610086144167).
+- Score n/4 (escalera n/e) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API, más viejo ~48,7 d).
+
+### 🎯 «Quiero los mapas del Penal / CGP / Administrativo / Laboral» (mapas visuales de derecho colombiano) — Mapas del Derecho + Derecho en Mapas ES · `mapas-derecho-co-es` (hijo de `mapas-visuales-pro-pe`) · 2026-12-08 · sesión ES
+- **Qué es:** mapas visuales por rama del derecho (Penal, CGP, Administrativo, CPACA, Disciplinario, Laboral) para estudiantes/opositores; cierre «QUIERO LOS MAPAS DE…»; moneda BRL, precio no legible.
+- **Por qué es ganador:** Mapas del Derecho 1404914672699239 cohorte 7+ de **21 / 40** (5 fechas, ~20,5 d / 0,7 d) y Derecho en Mapas 1356269490904663 **16 / 50 visibles** (piso, 8 fechas, ~16,8 d / 0,75 d): dos páginas con la misma oferta (probable un operador), cada una supera la vara por separado · sin persona en el nombre.
+- **Qué hacer:** modelar el molde «mapas visuales del <código/rama>» · fuente ES (CO) → destino US/GB (legal studies, bar exam) y DE/FR/IT (derecho civil/penal propio); ángulo: el código entero en mapas.
+- **Ads Library:** Mapas del Derecho https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1404914672699239 · Derecho en Mapas https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1356269490904663 (país no devuelto por la API)
+- **Landing:** no verificada desde la nube; verificar producto, precio, formato y si ambas páginas son el mismo operador.
+- Score n/4 (escalera n/e) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API). El 12-02 Derecho en Mapas tenía 0/18: regeneró ads desde entonces.
+
+**Señales del día ES (2026-12-08, B perforar `mapas-visuales-pro-pe`):**
+- Mapas Visuales PRO PE (1291088710759821): 0 activos (apagada; antes 17/45 el 11-28, tarjeta previa). Cementerio probable.
+- Lena Braun (1369177336283007): 487 activos, muestra toda <1 d (330 mapas plantas, 250 mecánica, 192 circuitos, fichas celulares/electrónica); sin cohorte.
+- Lucella (1478635865333164) «Guía Visual de Electricidad en Casa» 0/13: los 10 más viejos cruzan 7 d hoy ~18:30; re-medir 12-09.
+- Mapas de la Carrera (1472738682589061) 3/29 (+700 mapas psicología); La Caja Digital PE (730588230134529) 4/9 (Megapack Automatización Industrial); Profesional Academy 7 c7 / Aprende Pro+ 6 c6: ninguna ≥10.
+- Aprende Hoy 0/26, Academia Contable 0/50 piso, Estudiante del Campo 0/12, Mundo Educativo 0/7: olas <4 d.
+
 ### 🎯 Fichas «54 para explorar X» por oficio/carrera (PDF multi-SKU) — Guías Paso a Paso Aprendia · `fichas-paso-a-paso-aprendia-es` (hijo de `fichas-red-aprendia-es`) · 2026-12-07 (tarde) · sesión ES
 - **Qué es:** catálogo de fichas visuales en PDF «54 fichas para explorar/consultar X» (histopatología, buceo comercial, valoración prehospitalaria, obra civil solar, montacargas, OSINT, derecho administrativo en mapas mentales); precio no legible por API (MXN).
 - **Por qué es ganador:** cohorte 7+ de **47 / 50 visibles** (67 activos, piso) en un solo page_id · ≥15 fechas de creación, ad más viejo ~34 d, más nuevos ~3,5 d (operador vivo) · página de marca sin persona · hermana de la red Aprendia (Guías Expertas Aprendia ya tiene tarjeta; hermanas no sumadas; ¿mismo operador?).
