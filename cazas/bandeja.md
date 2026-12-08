@@ -312,6 +312,19 @@ EN 2026-11-24 (tarde): nada que pase la vara; se barrió printable planner, inst
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «60 storie per imparare a leggere da soli · 17,90 €» (historias por etapas de sílabas, PDF) — Clear Guides IT · `haccp-restauracion` (hallazgo lateral) · 2026-12-07 tarde · sesión EU
+- **Qué es:** pack de «60 storie» para que el niño lea solo, ordenado por etapas de letras («tappa 3», recuadro «Lettere usate», ficha «Ho capito?», «Vocali, M, P, L. E adesso?», «Dopo MA ME MI, le storie») a 17,90 €. Formato (PDF imprimible) y entrega sin confirmar. Es el mismo operador de los kits HACCP PT/IT y «780 Prompts p/ Advogados»: una fábrica de ofertas a 17,90 € por vertical.
+- **Por qué es ganador:** cohorte 7+ **15 / 21 activos** (conteo completo, 1 solo page_id; 11 / 21 contando por `ad_delivery_start_time`) · 10 ads del mismo título «La prima storia letta da sola» creados el 11-23 (≈ 14 d) + 4 del 12-01 + 6 ads nuevos del 12-06 con otros ángulos («Domani cosa leggono?», «Quante consonanti avete fatto?») = operador vivo, ≥ 4 fechas de creación · ad más viejo ≈ 15 d · nombre de marca, sin cara en los títulos.
+- **Qué hacer:** modelar el pack de historias de lectura por etapas de sílabas en PDF a ~17,90 € · destino DE, FR, PT (en IT ya corre; verificar con ALL si DE/FR tienen oferta) · ángulo «la primera historia que lee solo» + progresión por letras. **Ojo:** confirmar en la PC que no es material para niños con dislexia/neurodiversidad (nicho excluido neurokids) antes de decidir.
+- **Ads Library por país:** IT https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&view_all_page_id=1311440805395222
+- **Landing:** no está en la API (embudo no verificado desde la nube: verificar en la PC producto, formato, precio y checkout). Ejemplos: https://www.facebook.com/ads/library/?id=1009679798853284 · https://www.facebook.com/ads/library/?id=1393904465984785
+- Score 3/4 (escalera n/e) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API (más viejo ≈ 15 d), snapshot no verificado.
+
+**Señales del día EU (2026-12-07 tarde, B perforar haccp-restauracion):**
+- Clear Guides PT «Dossier HACCP para Restaurante» (1311440805395222; Word+PDF, 16 procedimientos, 24 fichas, 17,90 € en vez de 47,90 €): 26 ads HACCP activos, cohorte 11 / 26 por fecha de creación (9 / 26 por inicio de entrega; los 2 ads al borde cumplen 7 d hoy), ≥ 6 fechas de creación, el HACCP volvió tras apagarse el 11-27. Borderline: sin tarjeta, re-medir ~12-09. IT: 9 ads «Manuale HACCP per il ristorante · 24 schede» todos < 7 d.
+- Ristorante in Ordine IT (1497833023411023, «200 schede per il tuo ristorante»): ACTIVE 0 (4 ads de ~12-14 d ya apagados) = cementerio. Blue IA «Fini le classeur HACCP» y HACCP Simple FR: software/SaaS, no infoproducto.
+
 ### 🎯 «Englisch in Mindmaps / Cartes mentales d'anglais» (pack de mapas mentales de inglés, «4,9/5») — Atril Estudio DE + FR + IT · `mapas-mentales-idiomas` · 2026-12-07 · sesión EU
 - **Qué es:** pack de mapas mentales de inglés (mismo molde «520 mapas A1→C2» de Lingua Chiara/Camille Dubois, 2026-11-26) vendido con anuncios de prueba social «⭐⭐⭐⭐⭐ 4,9/5» en DE, FR e IT. La oferta se lee solo en 2 ads DE («4,9 / 5 Sterne · Englisch in Mindmaps»); el resto de los títulos es solo la estrella. Precio y formato sin confirmar.
 - **Por qué es ganador:** cohorte 7+ **DE ≥ 50 / 74 activos (piso; los 50 visibles de ≥ 12 d)**, FR 44 / 50 (conteo completo), IT 18 / 50 visibles de 73 (piso) · ≥ 10 fechas de creación del 10-30 al 12-06 (ad más viejo ≈ 38 d, siguen subiendo ads) = operador vivo · página con nombre de estudio, sin cara en los títulos · mientras Lingua Chiara y Camille Dubois regeneraron sus ads (cohorte visible 0 hoy), esta página sostiene ads viejos.

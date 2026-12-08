@@ -126,3 +126,4 @@
 ## [2026-12-07] caza-auto | EU B mapas-mentales-idiomas → 1 candidato a bandeja
 ## [2026-12-07] caza-auto | BR C operadores señales-br → 0 candidatos a bandeja
 ## [2026-12-07] caza-auto | ES A huella → 2 candidatos a bandeja
+## [2026-12-07] caza-auto | EU B haccp-restauracion (tarde) → 1 candidatos a bandeja
