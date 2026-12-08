@@ -25,6 +25,14 @@ histórico.
 ## Pendientes de revisión
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
+EN 2026-12-07 tarde: nada que pase la vara; se barrió guías de precios/cotización para oficios (pricing guide contractors, markup margin bid guide, quoting guide tradesmen GB, flat rate pricing, estimate template bundle) + 7 page_ids (By Made Simple, Construction Made Simple, Magistium, SmallBiz Toolkit, Practical Pace).
+
+**Señales del día EN (2026-12-07 tarde, B perforar guias-precios-oficios-en):**
+- By Made Simple US 1335135919689466: re-medido 20/41 (era 11/41 el 12-01; ya tiene tarjeta) · GB 6/9.
+- Construction Made Simple 1471876469333115 (hermana del molde «Money Side of X»): US 8/8 · GB 6/6 (14 sumados, ninguno país llega a 10); re-medir ~12-11.
+- Magistium 201532649717913: 0/50 piso, 356 activos <3 d; fábrica multi-SKU (handyman pricing, markup vs margin, «contractor kit», electricidad, soldadura); moneda MXN; re-medir ~12-11.
+- SmallBiz Toolkit («Job Profit & Pricing Calculator») y Practical Pace («Electrician's Quoting Toolkit»): 0 activos.
+
 EN 2026-12-07 mañana: nada que pase la vara; se barrió cheat sheet pdf, $27 guide, lifetime access pdf bundle + 7 page_ids (Pack de Plantillas, Smarter Guides HQ, Smart Guides, Atlas de Gramática, Craft Lover, PatterNova, Yorkshire Beauty).
 
 **Señales del día EN (2026-12-07 mañana, A huella):**

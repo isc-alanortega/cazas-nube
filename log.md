@@ -129,3 +129,4 @@
 ## [2026-12-07] caza-auto | EU B haccp-restauracion (tarde) → 1 candidatos a bandeja
 
 ## [2026-12-07] caza-auto | BR B perforar planillas-listas-br (tarde) → 1 candidato a bandeja
+## [2026-12-07] caza-auto | EN B guias-precios-oficios-en (tarde) → 0 candidatos a bandeja
