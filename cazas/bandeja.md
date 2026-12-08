@@ -322,6 +322,20 @@ EN 2026-11-24 (tarde): nada que pase la vara; se barrió printable planner, inst
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «Dossier HACCP para Restaurante» (Word+PDF, 16 procedimientos, 24 fichas, 17,90 €) — Clear Guides PT · `haccp-restauracion` · 2026-12-08 · sesión EU
+- **Qué es:** dossier HACCP listo para restaurante en Portugal (Word + PDF editable; 16 procedimientos y 24 fichas; 17,90 € en vez de 47,90 €, datos de la señal del 12-07). Títulos: «Dossier HACCP para Restaurante», «Dossier HACCP pronto numa tarde», «Os 40 pontos + o dossier completo». Precio y checkout sin reconfirmar hoy. Es la misma página/fábrica del pack «60 storie» IT (tarjeta 12-07 tarde).
+- **Por qué es ganador:** cohorte 7+ **11 / 48 activos** solo HACCP (12 / 48 contando un ad OCEPE; conteo completo, 1 solo page_id, PT) · ≥ 8 fechas de creación del HACCP (11-18 hasta 12-06) = operador vivo, sigue lanzando ads (6 ads <1 d de otras ofertas hoy) · ad HACCP más viejo ≈ 15 d · nombre de marca, sin cara. Esto cierra la re-medición: el 12-07 estaba 9-11/26, hoy cruza la vara.
+- **Qué hacer:** modelar «dossier HACCP / autocontrol sanitario» en Word+PDF a ~17,90 € · destino DE, FR, IT (en PT ya corre; IT con 9 ads <7 d, DE sin oferta en 3 consultas, FR cementerio) · ángulo «monta el dossier en una tarde, listo para inspección».
+- **Ads Library por país:** PT https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=PT&view_all_page_id=1311440805395222
+- **Landing:** no está en la API (embudo no verificado desde la nube: verificar en la PC producto, precio real, checkout). Ejemplos: https://www.facebook.com/ads/library/?id=4655973874549258 · https://www.facebook.com/ads/library/?id=1401785312031758
+- Score 3/4 (escalera n/e) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API (más viejo HACCP ≈ 15 d), snapshot no verificado. Ya figuraba como señal borderline el 12-07; sube a tarjeta.
+
+**Señales del día EU (2026-12-08, C operadores re-medición):**
+- Sara Brooks (1574600642393121, PT+IT): 21 activos mezclados (spin class EN, «Fisica Illustrata» IT, música PT); música PT solo 4-5 ads ≥7 d → cohorte <10, sin cambio de tarjeta del 12-04.
+- Handy Ebooks (1121067244423155, IT/DE/FR/PT): 52 activos, cohorte 7+ ≈ 8 (muñeca de trapo, plantas crochet); resto ads <7 d, multi-idioma (ruso) y recetas/ergoterapia (nichos excluidos); sin cambio.
+- Clear Guides PT otras ofertas: «O próximo domingo é teu» (11 ads 12-02→12-08), OCEPE «avaliação/frases por idade» (ads de hoy): <7 d, re-medir ~12-12.
+
 ### 🎯 «60 storie per imparare a leggere da soli · 17,90 €» (historias por etapas de sílabas, PDF) — Clear Guides IT · `haccp-restauracion` (hallazgo lateral) · 2026-12-07 tarde · sesión EU
 - **Qué es:** pack de «60 storie» para que el niño lea solo, ordenado por etapas de letras («tappa 3», recuadro «Lettere usate», ficha «Ho capito?», «Vocali, M, P, L. E adesso?», «Dopo MA ME MI, le storie») a 17,90 €. Formato (PDF imprimible) y entrega sin confirmar. Es el mismo operador de los kits HACCP PT/IT y «780 Prompts p/ Advogados»: una fábrica de ofertas a 17,90 € por vertical.
 - **Por qué es ganador:** cohorte 7+ **15 / 21 activos** (conteo completo, 1 solo page_id; 11 / 21 contando por `ad_delivery_start_time`) · 10 ads del mismo título «La prima storia letta da sola» creados el 11-23 (≈ 14 d) + 4 del 12-01 + 6 ads nuevos del 12-06 con otros ángulos («Domani cosa leggono?», «Quante consonanti avete fatto?») = operador vivo, ≥ 4 fechas de creación · ad más viejo ≈ 15 d · nombre de marca, sin cara en los títulos.

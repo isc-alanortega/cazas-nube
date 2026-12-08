@@ -134,3 +134,5 @@
 ## [2026-12-07] caza-auto | ES B perforar oficios-mapas-visuales-es (tarde) → 1 candidato a bandeja
 
 ## [2026-12-08] caza-auto | EN B perforar guia-ganado-vacuno-en → 0 candidatos a bandeja
+
+## [2026-12-08] caza-auto | EU C operadores → 1 candidato a bandeja
