@@ -25,6 +25,8 @@ histórico.
 ## Pendientes de revisión
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
+
+EN 2026-12-08: nada que pase la vara; se barrió ganado vacuno (cattle guide, breeding, cow calf, heifer selection, judging, bull buying; Cattle Eye ≤4/16 tester, Ryan Mitchell vacuno <2 d, Stockman's Eye apagada).
 EN 2026-12-07 tarde: nada que pase la vara; se barrió guías de precios/cotización para oficios (pricing guide contractors, markup margin bid guide, quoting guide tradesmen GB, flat rate pricing, estimate template bundle) + 7 page_ids (By Made Simple, Construction Made Simple, Magistium, SmallBiz Toolkit, Practical Pace).
 
 **Señales del día EN (2026-12-07 tarde, B perforar guias-precios-oficios-en):**
