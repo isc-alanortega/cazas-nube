@@ -141,3 +141,5 @@
 
 ## [2026-12-08] caza-auto | ES B perforar mapas-visuales-pro-pe → 2 candidatos a bandeja
 ## [2026-12-08] caza-auto | EU B fichas-visuales-pdf (tarde) → 0 candidatos a bandeja
+
+## [2026-12-08] caza-auto | BR B perforar mapas-ingles-br (tarde) → 0 candidatos a bandeja

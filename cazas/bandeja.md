@@ -715,6 +715,7 @@ EU 2026-11-27 tarde (B haccp-restauracion): nada que pase la vara; se barrió HA
 - Crearis Digital (1111358908733137): 173 ads IT / 46 FR lanzados en <3 días, serie «X Illustré»; re-medir en 7 días.
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
+BR 2026-12-08 tarde (B mapas-ingles-br): nada que pase la vara; se barrió inglês mapas mentais, apostila inglês pdf, inglês para viagem pdf, colorindo, flashcards, espanhol mapas mentais; mejor: Inglês Com CLEY 8/8, Inglês para Viagem 5/5.
 ### 🎯 Biblioteca de códigos/prompts para ChatGPT-Gemini y eBook visual con IA — Guia Digital Prático BR · `guias-prompts-ia-br` · 2026-12-08 · sesión BR
 - **Qué es:** infoproducto digital de «127 Códigos Prontos» / «Mais de 100 códigos» (prompts para ChatGPT y Gemini), «biblioteca oculta» y «Crie seu eBook visual com o ChatGPT»; precio y formato de entrega no legibles por API (mezcla USD/BRL).
 - **Por qué es ganador:** BR cohorte 7+ de 27 / 35 activos (no es piso) · un solo page_id · ≥12 fechas de creación (20-jul → 12-08), 9 ads creados en los últimos 30 d → operador vivo · longevidad ~4 meses por API, snapshot no verificado desde la nube · rota ángulos (127 códigos, biblioteca oculta, eBook visual).
