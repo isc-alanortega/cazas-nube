@@ -749,6 +749,28 @@ EU 2026-11-27 tarde (B haccp-restauracion): nada que pase la vara; se barrió HA
 - Crearis Digital (1111358908733137): 173 ads IT / 46 FR lanzados en <3 días, serie «X Illustré»; re-medir en 7 días.
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
+### 🎯 Pack de +1000 slides PowerPoint (PPTX) para profesores — Mariane da Silva BR · `kits-profesores-br` · 2026-12-09 · sesión BR
+- **Qué es:** pack descargable de «+1000 Slides PPTX» para profesores (aulas listas en PowerPoint); precio y entrega no verificados.
+- **Por qué es ganador:** BR cohorte 7+ de 15 / 50 visibles (piso; est. 82 activos) · un solo page_id 845386025334212 · 5 fechas de creación (20-oct → 03-dic), ads de ~50 d → no es lote único · longevidad por API, snapshot no verificado desde la nube · creativos «SOMENTE HJ», «4.9/5.0».
+- **Qué hacer:** abrir landing en la PC (precio, si hay cara de la dueña de la página = marca personal → descartar). Si es modelable: llevarlo a US / GB («editable PowerPoint lesson slides bundle») y DE / FR.
+- **Ads Library:** [BR](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=845386025334212)
+- **Landing:** no disponible (la API no trae URL): verificar en la PC antes de decidir.
+- Score —/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube.
+
+### 🎯 Kit de actividades infantiles «Clube das Atividades» — Clube das Atividades BR · `kits-profesores-br` · 2026-12-09 · sesión BR
+- **Qué es:** probable kit/pack de actividades imprimibles para niños (oferta ilegible por API; solo «BAIXE AGORA! 👉»); precio no verificado.
+- **Por qué es ganador:** BR cohorte 7+ de 12 / 20 activos (lista completa) · un solo page_id 1254838207710286 · 6 fechas de creación (13-sep → 08-dic; 6 ads del 01-dic, 4 del 26-nov) · operador vivo (ad nuevo 12-08) · longevidad por API, snapshot no verificado.
+- **Qué hacer:** abrir snapshots/landing en la PC para leer la oferta real antes de decidir; si es PDF imprimible: FR / DE / IT / PT («kit d'activités à imprimer»).
+- **Ads Library:** [BR](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1254838207710286)
+- **Landing:** no disponible: embudo no verificado desde la nube.
+- Score —/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube.
+
+**Señales del día BR**
+- Ensina Educação 101884992837520 14/23 pero un solo lote y «aula pronta em minutos» = probable app/IA; Eduzzy Educação 0/6 y Educação Física Kids PRO 0/15 (app).
+- Alfabetize Cantafônico 103004615935609 10/26 de un solo lote del 12-02 (VSL método fônico); re-medir ~12-16.
+- Amarelinha Pedagógica 0/37, Letrolândia 0/7, Manuela Stuart 0/13, Atividades infantil 0/50 piso: olas <10 d; Prof. Jaci 7/7 (USD) a re-medir ~12-12.
 BR 2026-12-08 tarde (B mapas-ingles-br): nada que pase la vara; se barrió inglês mapas mentais, apostila inglês pdf, inglês para viagem pdf, colorindo, flashcards, espanhol mapas mentais; mejor: Inglês Com CLEY 8/8, Inglês para Viagem 5/5.
 ### 🎯 Biblioteca de códigos/prompts para ChatGPT-Gemini y eBook visual con IA — Guia Digital Prático BR · `guias-prompts-ia-br` · 2026-12-08 · sesión BR
 - **Qué es:** infoproducto digital de «127 Códigos Prontos» / «Mais de 100 códigos» (prompts para ChatGPT y Gemini), «biblioteca oculta» y «Crie seu eBook visual com o ChatGPT»; precio y formato de entrega no legibles por API (mezcla USD/BRL).
