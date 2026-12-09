@@ -148,3 +148,5 @@
 ## [2026-12-08] caza-auto | EN B perforar planes-anuales-docentes-en (tarde) → 0 candidatos a bandeja
 
 ## [2026-12-09] caza-auto | EN C operadores → 0 candidatos a bandeja
+
+## [2026-12-09] caza-auto | EU A huella → 2 candidatos a bandeja

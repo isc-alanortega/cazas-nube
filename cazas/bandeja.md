@@ -336,6 +336,26 @@ EN 2026-11-24 (tarde): nada que pase la vara; se barrió printable planner, inst
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «Il concorso docenti in +100 mappe» (mapas mentales para oposiciones docentes) — Concorsi in Mappe IT · `concursos-docentes-mapas-it` · 2026-12-09 · sesión EU
+- **Qué es:** pack PDF de +100 mapas mentales para preparar el *concorso docenti* italiano («Ripassa a pezzi da 3 minuti», «Non memorizzare. Comprendi la risposta»); precio no visible en la API (moneda USD).
+- **Por qué es ganador:** page_id 1474750579036389 IT cohorte **≥17/50 piso** (87 activos por estimado; ≥12 fechas de creación, último 12-08, ad más viejo ≈ 18 d desde el 11-21); 4 ángulos rotando; hermana 1350053468191248 (105 mappe, 7 ads, cohorte 0) = operador vivo y escalando.
+- **Qué hacer:** modelar «mapas visuales de oposiciones por cuerpo/materia» · destino IT (ya corre) y llevarlo a FR (concours enseignants/CRPE), DE y PT (par con las tarjetas BR Mapa Concursos / Mapas da Guarda como fuente) · ángulo «no memorices, comprende la respuesta».
+- **Ads Library (IT):** https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&view_all_page_id=1474750579036389
+- **Landing:** no disponible desde la nube (API sin URL); embudo no verificado: verificar en la PC antes de decidir.
+- Score 3/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API).
+
+### 🎯 «Guia RTIEBT para eletricistas» (normativa eléctrica portuguesa ilustrada) — Digital Guides PT · `guias-electricistas-rtiebt-pt` · 2026-12-09 · sesión EU
+- **Qué es:** guía/manual digital sobre las RTIEBT (reglamento de instalaciones eléctricas de Portugal): puesta a tierra, diferenciales 30 mA, verificación inicial, baño sección 701; «As RTIEBT explicadas com o porquê», «O guia que revejo antes da inspeção»; precio no visible (USD en la API).
+- **Por qué es ganador:** page_id 1364466800085331 PT cohorte **11/42** (≥6 fechas de creación, último 12-08, ad más viejo ≈ 12 d); ola nueva de 8 ads el 12-08 + 22 creativos entre 11-26 y 12-04 = escala sostenida; nicho técnico (conocimiento, no objeto).
+- **Qué hacer:** modelar «guía de la normativa local explicada, con el porqué» para oficios regulados · destino PT, luego IT (CEI 64-8), FR (NF C 15-100) y DE (VDE 0100) · ángulo «la norma explicada con el porqué, no solo el artículo».
+- **Ads Library (PT):** https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=PT&view_all_page_id=1364466800085331
+- **Landing:** no disponible desde la nube; embudo no verificado: verificar en la PC antes de decidir.
+- Score 3/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API).
+
+**Señales del día EU (2026-12-09, A huella):** Psy.creativetherapy FR 1419550437915304 cohorte 16/21 («Obtenir le kit», kit imprimible para psicólogos, 21 ads con el mismo texto, precio no visible; se dejó fuera por el tope de 2; hermana IT Psi Terapia Creativa 1435074049690324 3/13) · Elevify IT ≥34/50 piso y FR ≥41/50 piso (cursos/libros «+4 libros bonus» multi-nicho, no verificado si es infoproducto de bajo ticket o app; verificar en la PC) · Edulabs Resources PT 1057793390758198 5/33 y red Edulabs (3 page_ids, mapas/psicomotricidad, «19 € pago único»), IT 0-2, re-medir ~12-12 · ZwergeZauber DE 1249011318297085 9/19 (PDF niños 7,90-26 €, re-medir ~12-11) · Puntada Maestra DE 6/9 (patrones crochet) · Rachel Bennett DE 17/28 y Emito DE 13/17 y Giulia Ferraresi IT 12/12 ya con tarjeta · Fishers.fr FR 36/36 es lead magnet gratis (no producto) · Isabel Silva PT, SidelineCalm IT («Kit 19,90 €»), Orbi Pages PT (19 €), La Biblioteca del Taglio Laser IT/FR: lanzamientos <7 d sin cohorte.
+
 EU 2026-12-08 tarde: nada que pase la vara; se barrió fiches visuelles / schede illustrate / fichas visuais / Lernkarten y copy «con i disegni» ×4 países (Studio Facile, Furgo Libre, Sketchwise, Rowan House).
 Señales del día EU (tarde): Studio Facile FR 24/50 piso y página IT en FR 10/42 (ya con tarjeta) · Furgo Libre 1405313469331346 IT 7/20, FR 4/15 («Il Quaderno / Le Cahier de X», molde nuevo; hermana Aprender Facil 19,90 € <7 d), re-medir ~12-12 · Sketchwise Books 1533033793216190 DE 5/25 («X in Bildern + 2 Bücher gratis»), re-medir ~12-12 · red de clones lanzó en bloque el 12-08 (Étudefacile, Einfacheslernen, Build & Sell, Studio Facile IT 0/50).
 
