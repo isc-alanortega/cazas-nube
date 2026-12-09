@@ -322,6 +322,9 @@ EN 2026-11-24 (tarde): nada que pase la vara; se barrió printable planner, inst
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+EU 2026-12-08 tarde: nada que pase la vara; se barrió fiches visuelles / schede illustrate / fichas visuais / Lernkarten y copy «con i disegni» ×4 países (Studio Facile, Furgo Libre, Sketchwise, Rowan House).
+Señales del día EU (tarde): Studio Facile FR 24/50 piso y página IT en FR 10/42 (ya con tarjeta) · Furgo Libre 1405313469331346 IT 7/20, FR 4/15 («Il Quaderno / Le Cahier de X», molde nuevo; hermana Aprender Facil 19,90 € <7 d), re-medir ~12-12 · Sketchwise Books 1533033793216190 DE 5/25 («X in Bildern + 2 Bücher gratis»), re-medir ~12-12 · red de clones lanzó en bloque el 12-08 (Étudefacile, Einfacheslernen, Build & Sell, Studio Facile IT 0/50).
+
 ### 🎯 «Dossier HACCP para Restaurante» (Word+PDF, 16 procedimientos, 24 fichas, 17,90 €) — Clear Guides PT · `haccp-restauracion` · 2026-12-08 · sesión EU
 - **Qué es:** dossier HACCP listo para restaurante en Portugal (Word + PDF editable; 16 procedimientos y 24 fichas; 17,90 € en vez de 47,90 €, datos de la señal del 12-07). Títulos: «Dossier HACCP para Restaurante», «Dossier HACCP pronto numa tarde», «Os 40 pontos + o dossier completo». Precio y checkout sin reconfirmar hoy. Es la misma página/fábrica del pack «60 storie» IT (tarjeta 12-07 tarde).
 - **Por qué es ganador:** cohorte 7+ **11 / 48 activos** solo HACCP (12 / 48 contando un ad OCEPE; conteo completo, 1 solo page_id, PT) · ≥ 8 fechas de creación del HACCP (11-18 hasta 12-06) = operador vivo, sigue lanzando ads (6 ads <1 d de otras ofertas hoy) · ad HACCP más viejo ≈ 15 d · nombre de marca, sin cara. Esto cierra la re-medición: el 12-07 estaba 9-11/26, hoy cruza la vara.
