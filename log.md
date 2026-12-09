@@ -152,3 +152,5 @@
 ## [2026-12-09] caza-auto | EU A huella → 2 candidatos a bandeja
 
 ## [2026-12-09] caza-auto | BR B perforar kits-profesores-br → 2 candidatos a bandeja
+
+## [2026-12-09] caza-auto | ES C señales ES → 1 candidato a bandeja

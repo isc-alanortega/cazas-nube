@@ -1008,6 +1008,21 @@ BR 2026-11-25: nada que pase la vara; se barrió guia prático pdf, planilha pro
 - Mapinhas de Inglês (1482528891605436): «+500 Mapinhas» 15 ads, todos <1 d; Edital Organizado (481942552171664): kits de concurso R$ 27-49, 9 ads, cohorte 2.
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
+
+### 🎯 Manuales ilustrados 3D del RNE/CNE peruano (66 manuales + Excel, S/ 15-49) — C-Ingeniería PE · `manuales-ilustrados-ingenieria-pe` · 2026-12-09 · sesión ES
+- **Qué es:** colección de manuales ilustrados en 3D de la norma de edificación peruana (RNE completo «66 Manuales · 4,298 págs», CNE eléctrico, suelos/pavimentos, SUNARP, DG-2018) + 6 Excel editables; PDF, S/ 15-49 por pack (≈ USD 4-13), un par de ads de «curso en vivo» como extra (se ignora).
+- **Por qué es ganador:** cohorte 7+ de **15 / 48 activos** (exacto) en un solo page_id · 6 fechas de creación distintas, más viejo ~12 d, más nuevo ~1,5 d (+37 ads <2 d del 12-07/08: catálogo en expansión) · página de marca sin persona · varios SKUs con precio en el título.
+- **Qué hacer:** modelar «norma local de edificación explicada en manuales ilustrados 3D + Excel» · fuente ES (PE) → destino IT (NTC 2018), PT, FR (DTU/Eurocódigos) y DE (DIN/Eurocódigos); ángulo: «evita observaciones en la municipalidad/ITSE» + pack de entrada barato (S/ 15) y colección a S/ 49.
+- **Ads Library:** https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=PE&view_all_page_id=837918803252851
+- **Landing:** no verificada desde la nube (la API no trae URL); verificar en la PC producto, entrega, precio real y qué parte es curso en vivo.
+- Score n/4 (escalera n/e) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API, más viejo ~12 d). El 12-04 medía 3/31 y el 12-01 0/32: los lotes se regeneran, la cohorte de hoy sale de ads del 11-25 al 12-02.
+
+Señales del día ES (12-09, re-medición de señales):
+- Ingles en Mapas AR 1470574242805325: ≥11/60 solo en AR (8/63 con los 9 países), pero todos los títulos dicen «Inglés en Mapas»: oferta y precio ilegibles por API → sin tarjeta; ~14 ads cruzan 7 d hoy, re-medir ~12-11.
+- Tarjetas de Enfermería 1548448715008032: 3/48, sube a ≥10 ~12-12 (100 tarjetas, USD). Comex desde Cero 1460911623762580: 3/40, ≥13 hacia ~12-12 (manual de comercio exterior + 4 bonus).
+- Valentina Ríos 1245937505280284: 5/47, ~17 hacia 12-11. Mapas de la Carrera 1472738682589061: 3/37, re-medir ~12-12. Manual Pro 1395547270312509 (WA): 0/15, ads <5,6 d, re-medir ~12-12.
+- Lucella 1478635865333164: 10/13 por creación pero solo 2 fechas y un título («Guía Visual de Electricidad en Casa») → no pasa zombi por API.
 ES 2026-12-08 tarde: nada que pase la vara; se barrió enfermería/farmacología (Valentina Ríos 5/31, Tarjetas de Enfermería 3/27, Valentina Morales 0/20, Medical System 0/22, Doctor PDF 0/6, Salud en un Minuto 0/9; Farmacología Ilustrada y Mayra Chacón <1 d, re-medir ~12-12).
 
 ### 🎯 PLC y Ladder: «+200 Mapas Visuales» de automatización industrial — Mapaclpladder ES · `mapas-plc-automatizacion-es` (hijo de `mapas-visuales-pro-pe`) · 2026-12-08 · sesión ES
