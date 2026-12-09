@@ -26,6 +26,13 @@ histórico.
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
 
+EN 2026-12-09 mañana: nada que pase la vara; se re-midieron Budget by Steph, Notorio Media, The Kit Library, FemBooks y Atril Estudio (solo Budget by Steph supera 10, y ya tiene tarjeta).
+
+**Señales del día EN (2026-12-09 mañana, C re-medición):**
+- Budget by Steph US 186045074586148 (ya con tarjeta 12-03): cohorte ≥48/50 piso (77 activos), 4 fechas de creación (11-11 → 12-01): la cohorte pasó de 24 a ≥48; sigue pendiente verificar marca personal en la PC.
+- Notorio Media US 1261298507061288 (tarjeta 12-04): 0/50 (88 activos, el más viejo 12-05); renueva creativos en lotes.
+- The Kit Library 1440434845817613: 2/34 (tarot $27, hojas de taller, 7 workbooks contabilidad $27); FemBooks 1428908536975654 0/50 (537 activos, desde 12-05); Atril Estudio 1282575998279080 0/50 (520 activos, desde 12-04): olas nuevas, re-medir ~12-13.
+
 EN 2026-12-08 tarde: nada que pase la vara; se barrió planes docentes por materia (coro, drama, PE, español, arte, ciencia, música; Everything I Want you To Know US 20/36 pero multi-SKU, ninguna oferta ≥10; Lovely Life 12/32 hermana; Olivia Parker 0/50 churn).
 
 **Señales del día EN (2026-12-08 tarde, B perforar planes-anuales-docentes-en):**
