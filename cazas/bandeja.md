@@ -952,6 +952,7 @@ BR 2026-11-25: nada que pase la vara; se barrió guia prático pdf, planilha pro
 - Mapinhas de Inglês (1482528891605436): «+500 Mapinhas» 15 ads, todos <1 d; Edital Organizado (481942552171664): kits de concurso R$ 27-49, 9 ads, cohorte 2.
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
+ES 2026-12-08 tarde: nada que pase la vara; se barrió enfermería/farmacología (Valentina Ríos 5/31, Tarjetas de Enfermería 3/27, Valentina Morales 0/20, Medical System 0/22, Doctor PDF 0/6, Salud en un Minuto 0/9; Farmacología Ilustrada y Mayra Chacón <1 d, re-medir ~12-12).
 
 ### 🎯 PLC y Ladder: «+200 Mapas Visuales» de automatización industrial — Mapaclpladder ES · `mapas-plc-automatizacion-es` (hijo de `mapas-visuales-pro-pe`) · 2026-12-08 · sesión ES
 - **Qué es:** pack de mapas visuales de PLC, Ladder y redes industriales («PLC y Ladder Visual 2026 — +200 Mapas Visuales», «Redes Industriales y Protocolos +100 Mapas»); formato PDF/visual, precio no legible por API (USD).
