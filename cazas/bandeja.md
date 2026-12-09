@@ -26,6 +26,13 @@ histórico.
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
 
+EN 2026-12-08 tarde: nada que pase la vara; se barrió planes docentes por materia (coro, drama, PE, español, arte, ciencia, música; Everything I Want you To Know US 20/36 pero multi-SKU, ninguna oferta ≥10; Lovely Life 12/32 hermana; Olivia Parker 0/50 churn).
+
+**Señales del día EN (2026-12-08 tarde, B perforar planes-anuales-docentes-en):**
+- Everything I Want you To Know 1287817197757196 US 20/36 · GB 35 activos: Moving Paper Library 9, Kids Yoga Studio 4, Origami 4, PE Studio 2; hermana Lovely Life 1421163254413388 US 12/32 (Yoga Studio 9); oferta no verificada; re-medir ~12-12.
+- Organized Chaos Music 793592420672041 («Your Whole Music Year, Already Planned»): 3 ads de ~8 d, cohorte 3.
+- Olivia Parker 1517867751399044: 0/50 piso, 288 activos <3 d, multi-SKU de currículos (incluye iglesia/pastores: excluido).
+
 EN 2026-12-08: nada que pase la vara; se barrió ganado vacuno (cattle guide, breeding, cow calf, heifer selection, judging, bull buying; Cattle Eye ≤4/16 tester, Ryan Mitchell vacuno <2 d, Stockman's Eye apagada).
 EN 2026-12-07 tarde: nada que pase la vara; se barrió guías de precios/cotización para oficios (pricing guide contractors, markup margin bid guide, quoting guide tradesmen GB, flat rate pricing, estimate template bundle) + 7 page_ids (By Made Simple, Construction Made Simple, Magistium, SmallBiz Toolkit, Practical Pace).
 

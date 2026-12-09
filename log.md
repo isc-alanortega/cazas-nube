@@ -144,3 +144,5 @@
 
 ## [2026-12-08] caza-auto | BR B perforar mapas-ingles-br (tarde) → 0 candidatos a bandeja
 ## [2026-12-08] caza-auto | ES B enfermeria-farmacologia-pdf (tarde) → 0 candidatos a bandeja
+
+## [2026-12-08] caza-auto | EN B perforar planes-anuales-docentes-en (tarde) → 0 candidatos a bandeja
