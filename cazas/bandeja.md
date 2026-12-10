@@ -25,6 +25,17 @@ histórico.
 ## Pendientes de revisión
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
+### 🎯 Planos de carpintería DIY «6 Plans, 338 Pages, One Download» — Creek and Chisel Woodworking US · `planos-carpinteria-en` · 2026-12-10 · sesión EN
+- **Qué es:** pack PDF de 6 planos de taller (miter saw stand, router table, tool wall, workbench sin table saw, gabinete rodante), 338 páginas, $37 (piso por título de ad; «All 6 Shop Plans for $37»).
+- **Por qué es ganador:** cohorte 7+ ≥38 / 55 activos en US (piso: 50 vistos) · ≥12 fechas de creación entre 10-31 y 12-04 · ad más viejo ~38 d, el de la oferta ~27 d · un solo producto con un ángulo creativo por plano · página de marca, creativos de dibujo (no marca personal aparente) · GB 0.
+- **Qué hacer:** modelar tal cual (pack de planos PDF + ángulo «costo DIY vs $400 de tienda» y «cabe el auto en el garaje») · destino sugerido DE (Heimwerker-Pläne) y FR (plans bricolage), probar GB (hoy sin ads) · existe molde hermano BR en `planos-carpinteria-br`.
+- **Ads Library:** [US](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=1165194790003345&media_type=all)
+- **Landing:** no disponible por API; verificar en la PC (precio, si es PDF, cara).
+- Score n/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API, snapshot no verificado desde la nube).
+
+**Señales del día EN (2026-12-10 mañana, A huella):** Excelbychris US 35/35 (ya tarjeta 11-25) · Bi Deals 4/4 «5000+ Excel Templates» PLR/MRR (reventa, no modelable) · Adrian Dimac 10/10 pero solo 2 fechas y oferta «faceless theme pages» (curso/leadgen; no pasa zombi) · Habit Nest 60 ads, tienda multi-SKU (yoga/declutter) · Soft Nurse Shift 13 ads <7 d (cruza 7 d ~12-12) · Matthew Peech Woodworking 2/… plan 4 por $34 (persona) · Prodigital 500 plans, Build It Weekend, Xapima <7 d (clones del molde de planos).
+
 EN 2026-12-09 tarde: nada que pase la vara; se barrió guias-peinados-barberos-en (barber/haircut guide, hair braiding, colorist formulas, fade cheat sheet, haircut guide GB ALL + 8 page_ids). Señales del día EN: The Haircut Map US 28/50 piso (ya tarjeta 11-30), GB 0 · clones del molde <7 d, re-medir ~12-13: Texaso SHOP 0/10, VariCutz 0/19 (lote único), Barber Atlas 4/10, HaircutSheets 0/3 ($27).
 
 EN 2026-12-09 mañana: nada que pase la vara; se re-midieron Budget by Steph, Notorio Media, The Kit Library, FemBooks y Atril Estudio (solo Budget by Steph supera 10, y ya tiene tarjeta).
