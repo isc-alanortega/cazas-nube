@@ -154,3 +154,5 @@
 ## [2026-12-09] caza-auto | BR B perforar kits-profesores-br → 2 candidatos a bandeja
 
 ## [2026-12-09] caza-auto | ES C señales ES → 1 candidato a bandeja
+
+## [2026-12-09] caza-auto | EU B perforar coloriage-artistes-pdf (tarde) → 1 candidato a bandeja

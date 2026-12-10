@@ -336,6 +336,17 @@ EN 2026-11-24 (tarde): nada que pase la vara; se barrió printable planner, inst
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «100 capolavori da colorare e scoprire» (PDF de 100 obras maestras para colorear con números) — Il Giardino delle Intenzioni · `coloriage-artistes-pdf` · 2026-12-09 tarde · sesión EU
+- **Qué es:** el mismo PDF «100 chefs-d'œuvre à colorier» (Van Gogh, Monet, Klimt, Hokusai; «colora un Van Gogh con i numeri», «tutto in un unico PDF da stampare») ya en bandeja para FR (Claire Dubois), ahora localizado en italiano por otra página; precio no visible (USD en la API).
+- **Por qué es ganador:** page_id 1405622072626714 IT cohorte **11/12** en la búsqueda del producto (≥5 fechas de creación, del 11-19 al 12-02, último ad 12-08; operador vivo); la página tiene 71 ads en total (incluye cartamodelli y otras ofertas, no suman a la cohorte). Es la tercera copia del molde (FR Claire Dubois 35/50 piso hoy; Pittolino 1 ad nuevo; Mister Shop IT 5 ads <7 d) = molde en expansión.
+- **Qué hacer:** modelar «obras maestras para colorear + descubrir al pintor, PDF único imprimible» · destino IT (ya corre), DE y PT sin competidores (0 resultados nativos) · ángulos «capolavori veri, zero cartoni animati», «Monet nella tua classe», «colorare insieme con i nipoti».
+- **Ads Library (IT):** https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&view_all_page_id=1405622072626714
+- **Landing:** no disponible desde la nube (API sin URL); embudo no verificado: verificar en la PC antes de decidir.
+- Score 3/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API). Ojo: verificar en la PC si es PDF o cuaderno físico y si el ángulo «nipoti» cae en el nicho excluido de adultos mayores.
+
+Señales del día EU (tarde): Claire Dubois FR 1401542033032493 sigue 35/50 piso en arte, pero desde el 12-04 mezcla «500 projets électriques / manuel de l'électricien» (página reciclada, multi-oferta) · Mister Shop IT 1263507180180992 5 ads de arte <2 d y Pittolino IT 792323877293360 1 ad <1 d: clones nuevos del molde, re-medir ~12-16 · DE/PT/FR sin otra página con «Ausmalen/colorir/coloriage» de obras maestras en 4 consultas nativas.
+
 ### 🎯 «Il concorso docenti in +100 mappe» (mapas mentales para oposiciones docentes) — Concorsi in Mappe IT · `concursos-docentes-mapas-it` · 2026-12-09 · sesión EU
 - **Qué es:** pack PDF de +100 mapas mentales para preparar el *concorso docenti* italiano («Ripassa a pezzi da 3 minuti», «Non memorizzare. Comprendi la risposta»); precio no visible en la API (moneda USD).
 - **Por qué es ganador:** page_id 1474750579036389 IT cohorte **≥17/50 piso** (87 activos por estimado; ≥12 fechas de creación, último 12-08, ad más viejo ≈ 18 d desde el 11-21); 4 ángulos rotando; hermana 1350053468191248 (105 mappe, 7 ads, cohorte 0) = operador vivo y escalando.
