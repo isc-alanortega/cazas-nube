@@ -783,6 +783,17 @@ EU 2026-11-27 tarde (B haccp-restauracion): nada que pase la vara; se barrió HA
 - Crearis Digital (1111358908733137): 173 ads IT / 46 FR lanzados en <3 días, serie «X Illustré»; re-medir en 7 días.
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
+BR 2026-12-10: nada que pase la vara; se re-midieron 22 páginas por page_id (todas con cohorte ≥10 ya tienen tarjeta; el resto <10 o posible zombi).
+
+**Señales del día BR (C operadores)**
+- Na Sala da Prô 29/50 piso: SKUs nuevos 12-09/10 (Agenda Digital 2027, Kit Mesa Posta de Natal, Confra); ya tarjeta 12-07.
+- Guia Digital Prático 21/31: SKU nuevo «eBook visual com ChatGPT» (10 ads 12-05→08); ya tarjeta 12-08.
+- Aprovaconcursobb 31/50 piso (est. 250) y Concurso Da Cidade 26/50 piso: olas nuevas por edital/cargo; ya con tarjeta.
+- Marcelomapas 20/50 piso: ola 12-09/10 (Polícia Civil PE R$97, TJSP); Mariane da Silva 39/50 piso estable; Alessandra Almeida 22/34 con «Odontologia/Nutrição Quest»; Mapas Visuais 38/50 piso con «100 Mapas Mentais de Java».
+- VGL Treinamento Digital: ola «Decisor Simples 2027» 26 ads 12-07→10 (cohorte vieja oculta por el piso); Apostilas Digitais reseteó los 22 ads el 12-09 (0/22).
+- Posibles zombis (sin ad <30 d): Packs & Moldes Pro 26/26 (último 09-16), MR.reformaresidencial 10/10 (09-17/18), Planner Sem Caos TDAH 31/31 (último 10-20).
+- Bajo vara: Coordenação em Dia 6/20, Descomplicando a Reforma 8/19 (antes 23/23), Manual do Conserto 6/9, Inglês Com CLEY 8/8, Inglês para Viagem 5/5.
+
 ### 🎯 Mapas mentais ilustrados para concursos (R$ 17–97) — Marcelomapas BR · `mapas-visuales-concursos-br` · 2026-12-09 · sesión BR (tarde)
 - **Qué es:** packs de mapas mentais ilustrados por concurso/matéria («Processo Civil ilustrado por R$ 17», «Carreiras Policiais: 22 matérias ilustradas por R$ 97», «Oficial de Justiça TJSP: 12 disciplinas por R$ 97»); entrega y formato no verificados (probable PDF); moneda mixta BRL/USD.
 - **Por qué es ganador:** BR cohorte 7+ de 18 / ≥50 activos (piso; est. 52) · un solo page_id · 12 fechas de creación (03-nov → 09-dic), 45 de 50 creados en 30 d → operador vivo y rotando editais (TJSP, PRF, policiales) · el 11-28 estaba en <5 d (ola) y hoy sostiene cohorte → se sostuvo · longevidad ~5 semanas por API, snapshot no verificado.
