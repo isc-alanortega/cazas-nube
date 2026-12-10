@@ -1067,6 +1067,21 @@ BR 2026-11-25: nada que pase la vara; se barrió guia prático pdf, planilha pro
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Apuntes, láminas y mapas de ciencias de la salud (Anatomía, Bioquímica, Odonto, Estadística, Microbiología) — Top Bolivia Digital ES · `apuntes-salud-multisku-es` · 2026-12-10 · sesión ES
+- **Qué es:** catálogo multi-SKU de material de estudio en PDF/láminas («250 láminas Estadística», «Resumen Bioquímica», «Resúmenes Odonto», «Mapas Mentales Microbiología», «Anatomía + Fisiología sin complicaciones»); USD, precio no legible por API; formato PDF presumible.
+- **Por qué es ganador:** cohorte 7+ de **12 de producto / 34 activos** (18 con 3 de tarot y 3 «Chatea con nosotros»; exacto, <50) en un solo page_id · 10+ fechas de creación, más viejo ~29 d, más nuevo ~0,4 d (ola «Anatomía» de 10 ads del 12-09: SKU nuevo) · página de marca sin persona.
+- **Qué hacer:** modelar «apuntes ilustrados por materia + pack de láminas» de ciencias de la salud · fuente ES (BO por nombre) → destino DE/FR/IT/PT (medicina/odonto en lengua local) y US/GB (anatomy study guides); ángulo: «anatomía sin complicaciones» + pack de láminas a precio de entrada; ⚠ la página mezcla tarot y japonés (fábrica de nichos): verificar qué SKU sostiene la plata.
+- **Ads Library:** https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=571777549357257 (país no devuelto por la API)
+- **Landing:** no verificada desde la nube (la API no trae URL); verificar en la PC producto, precio, formato y entrega.
+- Score n/4 (escalera n/e) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API, más viejo de producto ~29 d).
+
+Señales del día ES (12-10 mañana):
+- Ruta Prepa 1435559852979680 (Guía ECOEMS 2027 Matemáticas, USD; también corre como «Vanaema vihik»): 0/11, los 11 cruzan 7 d entre 12-12 y 12-13; re-medir ~12-13.
+- Obrakit 755738174283765 (Kit Contable 90 plantillas Guatemala): 1/14, ola del 12-02/12-04 cruza 7 d ~12-10/11; re-medir ~12-12.
+- Cuaderno de Derecho 1426557477213473 («16 materias de Derecho en tu celular», 800 resúmenes + flashcards, 300 preguntas): 0/15, ola de ~3 d; re-medir ~12-13 (posible app, formato ilegible).
+- Organizando Con Excel 455004797705877 (S/ 10, WA): 8/21; Media Center México 102603028861491 ($99 MXN, mega-bundles): 6/50 piso; Aprende Sencillo 105365362076054: 16/33 pero títulos CTA y cápsulas gourmet, oferta ilegible → sin tarjeta.
+
 ### 🎯 «Reforma fiscal 2027 en mapas: 47 páginas y 7 bonos» (RESICO, IVA, cambios del 1 de enero) — Mapa Fiscal ES · `mapas-fiscales-mx` · 2026-12-09 · sesión ES
 - **Qué es:** guía/mapas visuales de la reforma tributaria 2027 de México (RESICO: tope, IVA 7 %, salida; 2026 vs 2027 lado a lado; pendientes antes del 31 de dic.), «47 páginas y 7 bonos»; formato PDF presumible, precio no legible por API (USD).
 - **Por qué es ganador:** cohorte 7+ de **16 / 50 visibles** (≈77 activos, piso) en un solo page_id · ≥8 fechas de creación, más viejo ~12 d, más nuevo ~1 d (operador vivo) · página de marca sin persona · el mismo creativo corre en 2 páginas hermanas (Academia Contable 5/50, Reforma tributaria 0/50: no se suman).

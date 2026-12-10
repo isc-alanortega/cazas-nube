@@ -164,3 +164,4 @@
 ## [2026-12-10] caza-auto | EN A huella → 1 candidatos a bandeja
 ## [2026-12-10] caza-auto | EU B perforar plantillas-negocio-word-excel → 1 candidato a bandeja
 ## [2026-12-10] caza-auto | BR C operadores señales-br → 0 candidatos a bandeja
+## [2026-12-10] caza-auto | ES A huella → 1 candidato a bandeja
