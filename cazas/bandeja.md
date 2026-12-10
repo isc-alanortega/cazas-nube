@@ -1034,6 +1034,19 @@ BR 2026-11-25: nada que pase la vara; se barrió guia prático pdf, planilha pro
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «Reforma fiscal 2027 en mapas: 47 páginas y 7 bonos» (RESICO, IVA, cambios del 1 de enero) — Mapa Fiscal ES · `mapas-fiscales-mx` · 2026-12-09 · sesión ES
+- **Qué es:** guía/mapas visuales de la reforma tributaria 2027 de México (RESICO: tope, IVA 7 %, salida; 2026 vs 2027 lado a lado; pendientes antes del 31 de dic.), «47 páginas y 7 bonos»; formato PDF presumible, precio no legible por API (USD).
+- **Por qué es ganador:** cohorte 7+ de **16 / 50 visibles** (≈77 activos, piso) en un solo page_id · ≥8 fechas de creación, más viejo ~12 d, más nuevo ~1 d (operador vivo) · página de marca sin persona · el mismo creativo corre en 2 páginas hermanas (Academia Contable 5/50, Reforma tributaria 0/50: no se suman).
+- **Qué hacer:** modelar «cambios fiscales del año nuevo explicados en mapas + bonos» con ángulo de urgencia de fin de año · fuente ES (MX) → destino US (tax changes 2027), GB (Autumn Budget), DE/FR/IT/PT (reforma fiscal local); ⚠ la página recicla la fábrica con otros temas (Causa Raíz, Derecho Administrativo): verificar cuál SKU sostiene.
+- **Ads Library:** MX https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=MX&view_all_page_id=1387458961125724
+- **Landing:** no verificada desde la nube (la API no trae URL); verificar en la PC producto, precio, formato y entrega.
+- Score n/4 (escalera n/e) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API, más viejo ~12 d). El 11-25 medía 0 (<2 d): re-medición confirma que sobrevivió 2 semanas.
+
+Señales del día ES (12-09 tarde):
+- Academia Contable 1118542624667712: 5/50, ola «Mapa Fácil del RESICO» y «Plantilla Mis Finanzas en Orden 2027» <4 d; re-medir ~12-13.
+- Reforma tributaria 1394329377105320: «La plantilla actualizada a 42 horas» (nómina) <2 d, cohorte 0; re-medir ~12-13.
+
 ### 🎯 Manuales ilustrados 3D del RNE/CNE peruano (66 manuales + Excel, S/ 15-49) — C-Ingeniería PE · `manuales-ilustrados-ingenieria-pe` · 2026-12-09 · sesión ES
 - **Qué es:** colección de manuales ilustrados en 3D de la norma de edificación peruana (RNE completo «66 Manuales · 4,298 págs», CNE eléctrico, suelos/pavimentos, SUNARP, DG-2018) + 6 Excel editables; PDF, S/ 15-49 por pack (≈ USD 4-13), un par de ads de «curso en vivo» como extra (se ignora).
 - **Por qué es ganador:** cohorte 7+ de **15 / 48 activos** (exacto) en un solo page_id · 6 fechas de creación distintas, más viejo ~12 d, más nuevo ~1,5 d (+37 ads <2 d del 12-07/08: catálogo en expansión) · página de marca sin persona · varios SKUs con precio en el título.
