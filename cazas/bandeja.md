@@ -760,6 +760,19 @@ EU 2026-11-27 tarde (B haccp-restauracion): nada que pase la vara; se barrió HA
 - Crearis Digital (1111358908733137): 173 ads IT / 46 FR lanzados en <3 días, serie «X Illustré»; re-medir en 7 días.
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
+### 🎯 Mapas mentais ilustrados para concursos (R$ 17–97) — Marcelomapas BR · `mapas-visuales-concursos-br` · 2026-12-09 · sesión BR (tarde)
+- **Qué es:** packs de mapas mentais ilustrados por concurso/matéria («Processo Civil ilustrado por R$ 17», «Carreiras Policiais: 22 matérias ilustradas por R$ 97», «Oficial de Justiça TJSP: 12 disciplinas por R$ 97»); entrega y formato no verificados (probable PDF); moneda mixta BRL/USD.
+- **Por qué es ganador:** BR cohorte 7+ de 18 / ≥50 activos (piso; est. 52) · un solo page_id · 12 fechas de creación (03-nov → 09-dic), 45 de 50 creados en 30 d → operador vivo y rotando editais (TJSP, PRF, policiales) · el 11-28 estaba en <5 d (ola) y hoy sostiene cohorte → se sostuvo · longevidad ~5 semanas por API, snapshot no verificado.
+- **Qué hacer:** abrir landing en la PC (¿PDF? ¿cara de «Marcelo» = marca personal?). Si es modelable: molde «illustrated exam-prep mind maps by exam» → DE / FR / IT (concursos públicos locales) y US / GB (civil service / bar exam maps).
+- **Ads Library:** [BR](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=100945228762390)
+- **Landing:** no disponible (la API no trae URL): embudo no verificado desde la nube.
+- Score —/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube.
+
+**Señales del día BR (tarde)**
+- Essencial Concursos 1200210359832934 20/23 (6 fechas, 11-26 → 12-05) pero ticket alto (Combo PRF Mapas + Flashcards R$ 427,90, «Completão 41 matérias», flashcards «no card» = ¿app/plataforma?): no es bajo ticket; re-medir ~12-16.
+- Aprovatech 853990974682900 6/8 (4 fechas; «Mapas mentais para concursos»), Mapa do Aprovado 2/11 (R$10, ola 12-07), Mentagrama 0/16 (R$10, ola 12-04→08), Concurso Públicos 2/4 (Drive R$10), Mapas da Jeh 0/7: re-medir ~12-16.
+- Bravus 0/3 (50 mapas PRF R$19,90), MM Cursos 1/4 (+777 mapas PRF), Ip questões 0/2, Raciocínio Lógico 0/2, Max concurso 2/2 (Kit Visual SEDES-DF, sin ads desde agosto): sin cohorte.
 ### 🎯 Pack de +1000 slides PowerPoint (PPTX) para profesores — Mariane da Silva BR · `kits-profesores-br` · 2026-12-09 · sesión BR
 - **Qué es:** pack descargable de «+1000 Slides PPTX» para profesores (aulas listas en PowerPoint); precio y entrega no verificados.
 - **Por qué es ganador:** BR cohorte 7+ de 15 / 50 visibles (piso; est. 82 activos) · un solo page_id 845386025334212 · 5 fechas de creación (20-oct → 03-dic), ads de ~50 d → no es lote único · longevidad por API, snapshot no verificado desde la nube · creativos «SOMENTE HJ», «4.9/5.0».
