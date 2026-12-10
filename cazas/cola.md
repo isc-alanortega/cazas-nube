@@ -217,6 +217,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-12-10 mañana | BR | C operadores (jue; tabla Operadores y agenda vacías → re-medición por page_id de señales BR vencidas) | señales BR | en curso | en curso | — |
 | 2026-12-10 mañana | EN | A huella (jue) | — | 1 huella directa + 45 consultas por 3 subagentes (US+GB, ACTIVE) + 5 page_ids + `woodworking plans pdf` | 1 tarjeta: Creek and Chisel Woodworking US 1165194790003345 ≥38/55 (planos PDF $37; GB 0); señales Excelbychris, Bi Deals PLR, Adrian Dimac, Habit Nest, Soft Nurse Shift; informe RAW/cazas-auto/2026-12-10-en-A-huella.md | nodo nuevo virgen planos-carpinteria-en; re-medir clones <7 d ~12-14 |
 | 2026-12-10 mañana | EU | B perforar (jue; virgen EU todos <7 d → superficial EU libre más viejo: plantillas-negocio-word-excel, EU nunca tocado) | plantillas-negocio-word-excel | 10 consultas nativas DE/FR/IT/PT (Rechnungsvorlage, Excel Vorlagen Handwerker, Vorlagen Word Excel Paket, modèles Excel/Word, modelli Excel/Word, fogli Excel pronti, modelos/folhas Excel) + 6 page_ids | 1 tarjeta: Luca Ferrari IT 1275716428958044 ≥50/173 piso («A soli €9,99», Excel+guida); señal Mattew Jason 31 ads <3 d | superficial |
 | 2026-12-10 mañana | EN | A huella (jue) | — | en curso | en curso | — |
