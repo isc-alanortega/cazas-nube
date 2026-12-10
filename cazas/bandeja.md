@@ -25,6 +25,7 @@ histórico.
 ## Pendientes de revisión
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
+EN 2026-12-09 tarde: nada que pase la vara; se barrió guias-peinados-barberos-en (barber/haircut guide, hair braiding, colorist formulas, fade cheat sheet, haircut guide GB ALL + 8 page_ids). Señales del día EN: The Haircut Map US 28/50 piso (ya tarjeta 11-30), GB 0 · clones del molde <7 d, re-medir ~12-13: Texaso SHOP 0/10, VariCutz 0/19 (lote único), Barber Atlas 4/10, HaircutSheets 0/3 ($27).
 
 EN 2026-12-09 mañana: nada que pase la vara; se re-midieron Budget by Steph, Notorio Media, The Kit Library, FemBooks y Atril Estudio (solo Budget by Steph supera 10, y ya tiene tarjeta).
 

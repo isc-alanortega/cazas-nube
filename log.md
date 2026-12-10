@@ -158,3 +158,4 @@
 ## [2026-12-09] caza-auto | EU B perforar coloriage-artistes-pdf (tarde) → 1 candidato a bandeja
 
 ## [2026-12-09] caza-auto | BR B perforar mapas-visuales-concursos-br (tarde) → 1 candidato a bandeja
+## [2026-12-09] caza-auto | EN B guias-peinados-barberos-en (tarde) → 0 candidatos a bandeja
