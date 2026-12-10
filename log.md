@@ -162,3 +162,4 @@
 
 ## [2026-12-09] caza-auto | ES B perforar mapas-fiscales-mx (tarde) → 1 candidato a bandeja
 ## [2026-12-10] caza-auto | EN A huella → 1 candidatos a bandeja
+## [2026-12-10] caza-auto | EU B perforar plantillas-negocio-word-excel → 1 candidato a bandeja

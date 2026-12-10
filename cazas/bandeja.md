@@ -348,6 +348,17 @@ EN 2026-11-24 (tarde): nada que pase la vara; se barrió printable planner, inst
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «A soli €9,99» (pack de modelli Excel + guida en PDF a precio gancho) — Luca Ferrari · `plantillas-negocio-word-excel` · 2026-12-10 · sesión EU
+- **Qué es:** oferta IT de plantillas/guías por **€9,99** (el título del ad es solo «A SOLI €9,99»; el copy contiene «Excel», «modelli» y «guida» según la búsqueda por texto); producto exacto ilegible por API; cuenta publicitaria en BRL = operador brasileño que localiza al italiano.
+- **Por qué es ganador:** page_id 1275716428958044 IT cohorte **≥50/173 activos (piso)**: los 50 ads devueltos tienen 7+ d (creados del 11-03 al 11-25, ≥9 fechas distintas, el más viejo ≈37 d); 173 activos = escalando fuerte. DE/FR/PT: 0.
+- **Qué hacer:** modelar el molde «pack de plantillas + guía a precio gancho €9,99» · destino IT (ya corre), DE/FR/PT sin competidor en 4 consultas nativas · ángulo por oficio (preventivi, fatture, budget) según qué sea el producto.
+- **Ads Library (IT):** https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&view_all_page_id=1275716428958044
+- **Landing:** no disponible desde la nube (API sin URL); embudo no verificado: verificar en la PC antes de decidir.
+- Score 3/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API). Ojo: nombre de página = persona (posible marca personal) y oferta ilegible: verificar en la PC qué vende y si hay cara.
+
+Señales del día EU: Mattew Jason 1300043013198807 (IT «300 modelli Excel pronti», FR atlas jardines/mugs/«45 planches», PT presupuesto aire acondicionado; 31 ads, todos <3 d, multi-nicho = página fábrica; re-medir ~12-17) · Dragon Fire Method FR «300 modèles financiers Word et Excel» 1 ad <2 d (ya visto: libro) · EDT Labs DE «Buchhaltung in der Praxis 2027» 1 ad <1 d · DE/PT sin cohorte en Excel-Vorlagen/Handwerker/folhas de cálculo.
+
 ### 🎯 «100 capolavori da colorare e scoprire» (PDF de 100 obras maestras para colorear con números) — Il Giardino delle Intenzioni · `coloriage-artistes-pdf` · 2026-12-09 tarde · sesión EU
 - **Qué es:** el mismo PDF «100 chefs-d'œuvre à colorier» (Van Gogh, Monet, Klimt, Hokusai; «colora un Van Gogh con i numeri», «tutto in un unico PDF da stampare») ya en bandeja para FR (Claire Dubois), ahora localizado en italiano por otra página; precio no visible (USD en la API).
 - **Por qué es ganador:** page_id 1405622072626714 IT cohorte **11/12** en la búsqueda del producto (≥5 fechas de creación, del 11-19 al 12-02, último ad 12-08; operador vivo); la página tiene 71 ads en total (incluye cartamodelli y otras ofertas, no suman a la cohorte). Es la tercera copia del molde (FR Claire Dubois 35/50 piso hoy; Pittolino 1 ad nuevo; Mister Shop IT 5 ads <7 d) = molde en expansión.
