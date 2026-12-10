@@ -215,6 +215,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-12-09 tarde | ES | B perforar (mié tarde; nodo ES libre ≥7 d más viejo: mapas-fiscales-mx, último toque 11-25) | mapas-fiscales-mx | en curso | en curso | superficial |
 | 2026-12-09 tarde | EN | B perforar (mié tarde; superficial/virgen EN más viejo libre ≥7 d: guias-peinados-barberos-en, último toque 11-30) | guias-peinados-barberos-en | en curso | en curso | superficial |
 | 2026-12-09 tarde | BR | B perforar (mié tarde; nodo BR libre ≥7 d más viejo: mapas-visuales-concursos-br, último toque 11-28) | mapas-visuales-concursos-br | 3 consultas nativas (mapas mentais concurso PM / INSS / PRF) + 1 ALL + 12 page_ids por subagente | 1 tarjeta: Marcelomapas 18/≥50 piso; señales Essencial Concursos 20/23 (R$427), Aprovatech 6/8 | superficial |
 | 2026-12-09 tarde | EU | B perforar (mié tarde; virgen EU todos tocados <7 d → superficial más viejo libre: coloriage-artistes-pdf, último toque 12-01) | coloriage-artistes-pdf | 8 consultas nativas IT/PT/DE/FR + 2 page_ids | 1 tarjeta: Il Giardino delle Intenzioni IT 1405622072626714 11/12 (mismo molde que Claire Dubois FR, que sigue 35/50 piso y pivotó a electricidad); Mister Shop IT 5 ads y Pittolino IT 1 ad <7 d; DE/PT/FR 0 | superficial |
