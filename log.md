@@ -170,3 +170,5 @@
 ## [2026-12-13] caza-auto | EU lint de la cola (dom, tarde) → 0 candidatos a bandeja
 
 ## [2026-12-13] caza-auto | BR lint de la cola (dom, tarde) → 0 candidatos a bandeja
+
+## [2026-12-13] caza-auto | ES lint de la cola (dom, tarde) → 0 candidatos a bandeja
