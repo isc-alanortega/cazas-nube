@@ -348,6 +348,17 @@ EN 2026-11-24 (tarde): nada que pase la vara; se barrió printable planner, inst
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «350 Baupläne für Haus und Hof» + biblioteca de Schaubilder (PLC/KOP, acuarios, electrodomésticos) en PDF — Thomas Becker DE · `planos-metalisteria-pdf` · 2026-12-14 · sesión EU
+- **Qué es:** biblioteca multi-SKU de planos y diagramas en PDF (planos de construcción casa y granja, «+200 Schaubilder zu SPS und KOP», «400+ Aquaristik-Schaubilder», diagnóstico de electrodomésticos); anuncios en USD, precio y copy no visibles por API.
+- **Por qué es ganador:** page_id 1343223572213411 DE cohorte **47/47 activos** (no es piso), 3 olas de creación (10-30/11-06, 11-24/26, 12-01), el delivery más viejo ≈45 d, ≥1 ad ≤30 d; FR/IT/PT = 0. Mismo molde y país que Daniel Brooks (tarjeta 12-05).
+- **Qué hacer:** modelar el molde «biblioteca de N planos/diagramas por oficio» · destino FR/IT/PT (sin competidor en 3 consultas nativas; DE ya corre) · ángulo por oficio (construcción, electricidad, mantenimiento).
+- **Ads Library (DE):** https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=DE&view_all_page_id=1343223572213411
+- **Landing:** no disponible desde la nube (API sin URL); embudo no verificado: verificar en la PC antes de decidir.
+- Score 3/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API). Ojo: nombre de página = persona (posible marca personal, sin cara por API) y creativo de cierre «Letzte Gelegenheit» en 28 ads.
+
+Señales del día EU: WoodSense 829807413553763 DE/FR/IT/PT 569 ads = curso («Werde zum Holzprofi»), no va · Fred's Bauanleitungen 1512314422429788 DE 9 ads de 6 d, guías prepper (Vorrat/24 h), re-medir ~12-15 · Master Vault 1374129882460552 FR/IT/PT «guide technique 6 volumes» (VE/oficina) ads de ~6 d, re-medir ~12-15 · Fieldstone Editions 1261262937066944 DE «Elektroinstallation in Zeichnungen» 4 ads <2 d y Schemi Pronti IT ola <2 d, re-medir ~12-18 · Daniel Brooks DE/IT sigue vivo (4 ads DE de 11-04/12-04, IT 40+) · BauPlan PRO 1462151770308409 DE ola «Kommentiere BAUPLAN» <2 d (embudo por comentario).
+
 ### 🎯 «A soli €9,99» (pack de modelli Excel + guida en PDF a precio gancho) — Luca Ferrari · `plantillas-negocio-word-excel` · 2026-12-10 · sesión EU
 - **Qué es:** oferta IT de plantillas/guías por **€9,99** (el título del ad es solo «A SOLI €9,99»; el copy contiene «Excel», «modelli» y «guida» según la búsqueda por texto); producto exacto ilegible por API; cuenta publicitaria en BRL = operador brasileño que localiza al italiano.
 - **Por qué es ganador:** page_id 1275716428958044 IT cohorte **≥50/173 activos (piso)**: los 50 ads devueltos tienen 7+ d (creados del 11-03 al 11-25, ≥9 fechas distintas, el más viejo ≈37 d); 173 activos = escalando fuerte. DE/FR/PT: 0.
