@@ -177,3 +177,5 @@
 ## [2026-12-14] caza-auto | BR C operadores señales-br → 0 candidatos a bandeja
 
 ## [2026-12-14] caza-auto | EN A huella → 2 candidatos a bandeja
+
+## [2026-12-14] caza-auto | ES A huella → 2 candidatos a bandeja

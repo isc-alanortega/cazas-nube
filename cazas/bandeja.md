@@ -1107,6 +1107,29 @@ BR 2026-11-25: nada que pase la vara; se barrió guia prático pdf, planilha pro
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Guía de campings y rutas para casa rodante (112 campings, 72 lugares, ripio, dónde cargar) — Pasaporte Argentina AR · `guias-viaje-casa-rodante-es` · 2026-12-14 · sesión ES
+- **Qué es:** guía digital de campings y rutas para viajar en casa rodante/motorhome por Argentina («112 campings · 35 para motorhome», «72 lugares donde casi nadie llega», ripio, combustible, primer viaje, ángulo jubilados); formato PDF o app no legible por API, precio no legible (USD/ARS).
+- **Por qué es ganador:** cohorte 7+ de **15 / 37 activos** (exacto) en un solo page_id · ≥10 fechas de creación, más viejo ~27 d, más nuevo ~0,6 d (operador vivo) · página de marca sin persona · el mismo molde lo corren México en Ruedas (0/14, cruza 7 d ~12-14/15), Perú en Ruedas (4/8) y NōK Guide CL (0/4, $14.990 CLP, 166 págs + 5 bonus): red de clones en 4 países, no se suman.
+- **Qué hacer:** modelar «guía de campings/áreas de sosta + rutas por país» a precio de entrada · fuente ES (AR) → destino US/GB (campervan/RV campsite guides), DE (Wohnmobil-Stellplätze), FR (aires de camping-car), IT (aree di sosta camper); ángulo: «sabé dónde dormir y dónde cargar antes de salir» + primer viaje; ⚠ Practica Guides (misma red) vende «3.519 campings en tu celu» = app: verificar si el producto del molde es PDF.
+- **Ads Library:** AR https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=AR&view_all_page_id=1397444063445248
+- **Landing:** no verificada desde la nube (la API no trae URL); verificar en la PC producto, formato (PDF/app), precio y entrega.
+- Score n/4 (escalera n/e) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API, más viejo ~27 d).
+
+### 🎯 «20 Actividades Montessori + 4 Bonos» / «5 recursos educativos por $17.900» — Aprende Jugando en Casa ES · `actividades-montessori-casa-es` · 2026-12-14 · sesión ES
+- **Qué es:** pack digital de actividades Montessori para hacer en casa con niños + 4 bonos gratis («aprender jugando sin gastar de más», «5 recursos educativos por $17.900»); formato imprimible/PDF presumible, precio en el copy $17.900 (moneda local; la API reporta USD).
+- **Por qué es ganador:** cohorte 7+ de **19 / 33 activos** (exacto) en un solo page_id · ≥10 fechas de creación, más viejo ~12 d, más nuevo ~0,6 d (refresco 12-11/12) · página de marca sin persona · precio escrito en el copy · variantes Navidad/Año nuevo (estacional).
+- **Qué hacer:** modelar «pack de actividades Montessori por edad + bonos» con precio de entrada · fuente ES → destino US/GB (Montessori at home printables), DE/FR/IT/PT en lengua local; ángulo: bonos gratis + «sin gastar de más»; ⚠ confirmar que no cae en el nicho excluido neurokids (es Montessori general) y verificar si es PDF.
+- **Ads Library:** https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1411123785421243 (país no devuelto por la API)
+- **Landing:** no verificada desde la nube (la API no trae URL); verificar en la PC producto, formato, precio real y entrega.
+- Score n/4 (escalera n/e) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API, más viejo ~12 d).
+
+Señales del día ES (12-14 mañana, A huella):
+- México en Ruedas 375567592308012: 0/14 (más viejo ~6,8 d, mismo molde casa rodante/moto en EUR), cruza 7 d ~12-14/15; Perú en Ruedas 1324706397400470: 4/8; re-medir ~12-18 junto con Practica Guides 1287052531168587 (0/11, «3.519 campings en tu celu» = app).
+- Caos y Patitas 1272524752600029 (moldes imprimibles de mascota/costura, USD): 0/14, más viejo ~3,8 d; Club de Mujeres creadoras 613636978510090 (libros de fieltro + calendarios 2027 PDF): 0/20, ~4,5 d; El Libro del Carpintero 1403851129488584 (99 planos de muebles de pino): 0/5, ~4,8 d; Taller Creativo Perú 1421836227687652 (velas, PDF + audios): 0/12, ~4,3 d; re-medir ~12-17/18.
+- Todo Digital 916814288184704 (Excel $90 MXN) 3/12, SC Productos Digitales 1173691932489625 4/7, Excel Listo 1/5: sin cohorte.
+
 ### 🎯 Apuntes, láminas y mapas de ciencias de la salud (Anatomía, Bioquímica, Odonto, Estadística, Microbiología) — Top Bolivia Digital ES · `apuntes-salud-multisku-es` · 2026-12-10 · sesión ES
 - **Qué es:** catálogo multi-SKU de material de estudio en PDF/láminas («250 láminas Estadística», «Resumen Bioquímica», «Resúmenes Odonto», «Mapas Mentales Microbiología», «Anatomía + Fisiología sin complicaciones»); USD, precio no legible por API; formato PDF presumible.
 - **Por qué es ganador:** cohorte 7+ de **12 de producto / 34 activos** (18 con 3 de tarot y 3 «Chatea con nosotros»; exacto, <50) en un solo page_id · 10+ fechas de creación, más viejo ~29 d, más nuevo ~0,4 d (ola «Anatomía» de 10 ads del 12-09: SKU nuevo) · página de marca sin persona.
