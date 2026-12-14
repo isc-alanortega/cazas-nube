@@ -220,6 +220,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-12-14 mañana | BR | C operadores (lun; tabla Operadores y agenda vacías → re-medición por page_id de señales BR vencidas) | señales BR | en curso | en curso | — |
 | 2026-12-14 mañana | EU | B perforar (lun; virgen EU libre ≥7 d: planos-metalisteria-pdf, último toque 12-05) | planos-metalisteria-pdf | 9 consultas nativas DE/FR/IT/PT (Baupläne Holz, Schweißen Anleitung PDF, progetti carpenteria, plans bricolage PDF, projetos marcenaria, 350 Baupläne, Schaltpläne PDF, schemi elettrici, schémas/esquemas) + 8 page_ids | 1 tarjeta: Thomas Becker DE 47/47; señales WoodSense (curso), Fred's Bauanleitungen, Master Vault, Fieldstone Editions; informe RAW/cazas-auto/2026-12-14-eu-B-planos-metalisteria-pdf.md | superficial |
 | 2026-12-14 mañana | EN | A huella (lun) | — | en curso | en curso | — |
 | 2026-12-13 tarde | ES | lint de la cola (dom; NUBE.md §5 manda sobre el «B perforar» del prompt) | — | sin API | 0 tarjetas; ningún nodo ES >30 d (el más viejo, enfermeria-farmacologia-pdf 11-25), sin 🟡 vencidos; ~19 re-mediciones ES vencidas (Estudio Listo, Aprendia, mapas-derecho-co, mapas-plc, packs PE…); informe RAW/cazas-auto/2026-12-13-es-lint-tarde.md | sin cambios de estado |
