@@ -167,3 +167,4 @@
 ## [2026-12-10] caza-auto | ES A huella → 1 candidato a bandeja
 
 ## [2026-12-13] caza-auto | EN lint de la cola (dom, tarde) → 0 candidatos a bandeja
+## [2026-12-13] caza-auto | EU lint de la cola (dom, tarde) → 0 candidatos a bandeja
