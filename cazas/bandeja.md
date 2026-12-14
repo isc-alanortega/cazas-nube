@@ -794,6 +794,15 @@ EU 2026-11-27 tarde (B haccp-restauracion): nada que pase la vara; se barrió HA
 - Crearis Digital (1111358908733137): 173 ads IT / 46 FR lanzados en <3 días, serie «X Illustré»; re-medir en 7 días.
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
+BR 2026-12-14: nada que pase la vara; se re-midieron ~10 páginas por page_id (lo que cruza ya tiene tarjeta; el resto <10 o posible zombi). Evidencia: API; snapshot y embudo no verificados desde la nube.
+
+**Señales del día BR (C operadores)**
+- Coordenação Pronta 1367251416473570: clon de la ola kits-coordinacion, 72 ads (EUR) lanzados desde ~12-04, «107 documentos por R$ 37»; ≥5 con 7+ d, cohorte real no verificable (piso 50); re-medir ~12-17.
+- Manual do Conserto Online 9/9 (una página hermana, Motoca Pro): a un ad de la vara; re-medir ~12-16.
+- Alessandra Almeida 30/30 (ya tarjeta): SKUs «Quest» nuevos de Odontologia/Nutrição/Ed. Física.
+- Apostilas Digitais 0/50: reseteó los ads de nuevo (app de questões R$39,90 + Apostila Professor R$49,90).
+- Packs & Moldes Pro 26/26 pero sin ads <30 d (~91 d): posible zombi, sigue sin pasar.
+- Ana Beatriz Ferreira 2/20 (kits multi-nicho Coordenadora/Diretora/Orientadora/Nutris, <7 d); Inglês Com CLEY 8/8 sin cambio; Inglês para Viagem apagada.
 BR 2026-12-10: nada que pase la vara; se re-midieron 22 páginas por page_id (todas con cohorte ≥10 ya tienen tarjeta; el resto <10 o posible zombi).
 
 **Señales del día BR (C operadores)**
