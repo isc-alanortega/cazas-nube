@@ -219,6 +219,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-12-14 mañana | EN | A huella (lun) | — | en curso | en curso | — |
 | 2026-12-13 tarde | ES | lint de la cola (dom; NUBE.md §5 manda sobre el «B perforar» del prompt) | — | sin API | 0 tarjetas; ningún nodo ES >30 d (el más viejo, enfermeria-farmacologia-pdf 11-25), sin 🟡 vencidos; ~19 re-mediciones ES vencidas (Estudio Listo, Aprendia, mapas-derecho-co, mapas-plc, packs PE…); informe RAW/cazas-auto/2026-12-13-es-lint-tarde.md | sin cambios de estado |
 | 2026-12-13 tarde | BR | lint de la cola (dom; NUBE.md §5 manda sobre el «B perforar» del prompt) | — | sin API | 0 tarjetas; ningún nodo BR >30 d (el más viejo, tocado 12-04), sin 🟡 vencidos. Re-mediciones BR vencidas: VGL/Concurso Da Cidade (~12-11), clones kits-coordinacion y Prof. Jaci (~12-12), Apostilas Digitais (~12-14), olas mapas-visuais, posibles zombis Packs & Moldes Pro/MR/Planner Sem Caos; informe RAW/cazas-auto/2026-12-13-br-lint-tarde.md | sin cambios de estado |
 | 2026-12-13 tarde | EU | lint de la cola (dom; NUBE §5 manda sobre «B perforar») | — | sin consultas a la API | 0 tarjetas; ningún nodo EU > 30 d ni 🟡 vencido; 11 re-mediciones EU vencidas listadas en `RAW/cazas-auto/2026-12-13-eu-lint-tarde.md` | sin cambios de estado |
