@@ -25,6 +25,26 @@ histórico.
 ## Pendientes de revisión
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
+### 🎯 Mockups y plantillas de presentación «400+ Premium Mockups» — Akoya Assets US/GB · `mockups-plantillas-diseno-en` · 2026-12-14 · sesión EN
+- **Qué es:** bundle digital de 400+ mockups y plantillas (pitch deck de 88 slides, brand guidelines) «Yours Forever»; precio no visible en el título.
+- **Por qué es ganador:** cohorte 7+ 38 / 52 activos (piso: 50 vistos) · 9 fechas de creación · ad más viejo ~104 d, más nuevo ~1,5 d · un solo operador, marca de assets (no persona) · embudo no verificado.
+- **Qué hacer:** modelar tal cual (bundle de plantillas editables para diseñadores/emprendedores, oferta «de por vida») · destino sugerido DE y FR (Vorlagen/modèles), probar GB e IT · ángulo: pitch deck listo para inversores.
+- **Ads Library:** [US](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=1291905627328525&media_type=all) · [GB](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=GB&view_all_page_id=1291905627328525&media_type=all)
+- **Landing:** no disponible por API; verificar en la PC (precio, licencia, si hay cara).
+- Score n/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API, snapshot no verificado desde la nube).
+
+### 🎯 Patrones de crochet PDF «100+ Crochet Bags / Keychain / Baby Patterns» — Crochet Forge US/GB · `patrones-crochet-en` · 2026-12-14 · sesión EN
+- **Qué es:** bundles PDF «100+ patterns» por tema (bolsos, llaveros, bebé) más patrones sueltos de temporada (Navidad, mantas), «Instant Download»; precio no visible.
+- **Por qué es ganador:** cohorte 7+ 15 / 26 activos (total completo) · 8 fechas de creación · ad más viejo ~130 d, último lote 12-12 · catálogo que rota SKUs en ~4 meses · página de marca (moneda EUR) · embudo no verificado.
+- **Qué hacer:** modelar tal cual (colecciones «100+ patrones» por tema + patrones estacionales) · destino sugerido DE (Häkelanleitungen) y FR; el nodo EU `patrones-crochet-pdf` ya tiene molde (Handy Ebooks IT) · ángulo: «un año de patrones por el precio de uno».
+- **Ads Library:** [US](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=832762576593505&media_type=all)
+- **Landing:** no disponible por API; verificar en la PC (precio, si es PDF, tienda propia o Etsy).
+- Score n/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API, snapshot no verificado desde la nube).
+
+**Señales del día EN (2026-12-14 mañana, A huella):** HookieNest 1186261001247864 US 11/19, 11 fechas, ~41 d, patrones crochet novelty (pasa vara; fuera por tope de 2; hermana de Crochet Forge) · Julie Harper Bookkeeping 33/50 (curso + marca personal, sin tarjeta) · Excelbychris 15/50 vistos de 109 (ya tarjeta 11-25) · The Haircut Map 7/50 vistos de 99 (ya tarjeta 11-30) · red «visual book, una página por tema» (Fenix Library ~3759, FemBooks ~2192, Atril Estudio ~576, Studio Facile ~407, Greg Thompson, Olivia Bennett) todo <4 d, cohorte 0; re-medir ~12-18 · Quiet Table Club ($39.99 Family Kitchen Command Kit, 7 ads <1 d), Payday Pots 0/50 (3,3 d), Crochet Hall 0/16 (200+ dog crochet), Xapima 6 ads (7,0 d), Say It Anyway ($27, 0/26 <1 d) <7 d, re-medir ~12-18.
+
 ### 🎯 Planos de carpintería DIY «6 Plans, 338 Pages, One Download» — Creek and Chisel Woodworking US · `planos-carpinteria-en` · 2026-12-10 · sesión EN
 - **Qué es:** pack PDF de 6 planos de taller (miter saw stand, router table, tool wall, workbench sin table saw, gabinete rodante), 338 páginas, $37 (piso por título de ad; «All 6 Shop Plans for $37»).
 - **Por qué es ganador:** cohorte 7+ ≥38 / 55 activos en US (piso: 50 vistos) · ≥12 fechas de creación entre 10-31 y 12-04 · ad más viejo ~38 d, el de la oferta ~27 d · un solo producto con un ángulo creativo por plano · página de marca, creativos de dibujo (no marca personal aparente) · GB 0.

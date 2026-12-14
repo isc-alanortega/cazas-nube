@@ -174,3 +174,5 @@
 ## [2026-12-13] caza-auto | ES lint de la cola (dom, tarde) → 0 candidatos a bandeja
 
 ## [2026-12-14] caza-auto | EU B perforar planos-metalisteria-pdf → 1 candidatos a bandeja
+
+## [2026-12-14] caza-auto | EN A huella → 2 candidatos a bandeja
