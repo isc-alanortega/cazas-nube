@@ -25,6 +25,16 @@ histórico.
 ## Pendientes de revisión
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
+### 🎯 Pinceles y texturas Procreate «The Bottomless Bundle / Everything Bundle» — True Grit Texture Supply US · `brushes-procreate-en` · 2026-12-14 tarde · sesión EN
+- **Qué es:** tienda de pinceles/texturas digitales para Procreate (y similares) con bundles («The Bottomless Bundle», «Everything Bundle», «Drawing Bundle 30-45 % Off», «Comic Creators Bundle») y packs por estilo (acuarela, tinta, «The Rusty Nib»); precio no visible en el título. Es un activo digital descargable (no PDF/guía): confirmar en la PC si encaja como infoproducto.
+- **Por qué es ganador:** cohorte 7+ 23 / 30 activos (30 = total completo) · 8 lotes de creación distintos · ad más viejo ~134 d, más nuevo ~5 d (lote 12-09/10) → operador vivo, no zombi · un solo operador, marca de tienda (no persona) · embudo no verificado.
+- **Qué hacer:** modelar el molde «bundle de pinceles por estilo + pack total con descuento»; destino sugerido DE y FR (Pinsel-Bundles / pinceaux Procreate), probar IT; ángulo: «deja atrás los pinceles por defecto» / acuarela sin empezar de cero.
+- **Ads Library:** [US](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=1736902356579854&media_type=all)
+- **Landing:** no disponible por API; verificar en la PC (precio, licencia, formato de entrega).
+- Score n/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API, snapshot no verificado desde la nube).
+
+**Señales del día EN (2026-12-14 tarde, B perforar brushes-procreate-en):** RenaSketch US/GB 106088221554509 17/17 activos (cohorte 7+; 14+ fechas, ads de ~7 a ~160 d; «One bundle. Infinite possibilities», oferta ilegible por API, nombre = posible persona; pasa vara, sin tarjeta hasta verificar qué vende) · Brushes by Celine 259093382653447 4/6 («90 % Off» tattoo stamps/acuarela, lote 12-05) · Digital Art Junky 109564861793603 6/7 (sin título) · InkRef 703298576210537 7/7 en EUR (EU, tattoo packs, ads de ~20 d; bajo la vara) · tattooeasy.art 1/2 · Pink Lemonade Company 3/10 (cursos Procreate 3-course bundle, no brushes) · Freya.art (curso Procreate $79, ola <1 d, cara/marca personal: se ignora) · Jewels Brushes, Pretty Little Lines, Procreate Brushworks, Olguioo (<5 ads, EUR/CAD).
 ### 🎯 Mockups y plantillas de presentación «400+ Premium Mockups» — Akoya Assets US/GB · `mockups-plantillas-diseno-en` · 2026-12-14 · sesión EN
 - **Qué es:** bundle digital de 400+ mockups y plantillas (pitch deck de 88 slides, brand guidelines) «Yours Forever»; precio no visible en el título.
 - **Por qué es ganador:** cohorte 7+ 38 / 52 activos (piso: 50 vistos) · 9 fechas de creación · ad más viejo ~104 d, más nuevo ~1,5 d · un solo operador, marca de assets (no persona) · embudo no verificado.
