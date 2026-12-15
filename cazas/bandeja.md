@@ -841,6 +841,17 @@ EU 2026-11-27 tarde (B haccp-restauracion): nada que pase la vara; se barrió HA
 - Crearis Digital (1111358908733137): 173 ads IT / 46 FR lanzados en <3 días, serie «X Illustré»; re-medir en 7 días.
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
+### 🎯 Biblioteca de «projetos» (obra/rural/fogão a lenha) a R$ 4,99–5,90 — Natta BR · `planos-carpinteria-br` · 2026-12-14 tarde · sesión BR
+- **Qué es:** biblioteca de proyectos/planos a precio piso: «Mais de 3000 projetos – R$ 4,99», «De R$ 29,90 por apenas R$ 5,90», «Ideias de Fogão a Lenha», «Construa Melhor com Projetos Rurais»; formato (PDF de plantas/planos) y entrega no legibles por API.
+- **Por qué es ganador:** BR cohorte 7+ de 47 / 50 activos (piso: la página tiene ~105) · un solo page_id · ≥10 fechas de creación, ads de ~55 d a ~5 d → operador vivo · mismo anuncio reciclado en 4 ángulos (todo, descuento, fogão, rural).
+- **Qué hacer:** abrir un snapshot en la PC: ¿PDF de planos/proyectos con medidas?, precio real, ¿hay cara/persona? Si es modelable: «biblioteca de N proyectos por R$ 5» (casa rural, fogão/churrasqueira, galpão) → US/GB/DE (DIY/homestead plans).
+- **Ads Library por país:** BR https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=416554879100289 (más viejo: https://www.facebook.com/ads/library/?id=1456711986431620).
+- **Landing:** no verificada desde la nube (sin URL en el copy).
+- **Score:** cohorte 47/50 piso · longevidad por API ≤ ~55 d, snapshot no verificado · escalera n/e · marca personal: no por nombre de página · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube: verificar en la PC antes de decidir.
+
+**Señales del día BR (tarde, B planos-carpinteria-br):** Joaquim Marceneiro 1366831526505232 14/15 (ya tarjeta; «+60 Moldes de Gabaritos») · Marceneiro Gabriel regeneró ~44 ads el 12-12: cohorte 4/48 (antes 26/50) · ola «N projetos por R$ 9,90–15» toda <2 d: Impulso Digital 1474538892408103 (10 ads multi-SKU), Luiz Marceneiro «5 Mil Projetos de MDF R$ 14», Negocios Reais «1000 Projetos», Marcenaria na Prática: re-medir ~12-19 · Mestre da serralheria 3/7 (USD), Oficina de Projetos 0/4 · «moldes de marcenaria mdf pdf» = 0 con ACTIVE.
+
 BR 2026-12-14: nada que pase la vara; se re-midieron ~10 páginas por page_id (lo que cruza ya tiene tarjeta; el resto <10 o posible zombi). Evidencia: API; snapshot y embudo no verificados desde la nube.
 
 **Señales del día BR (C operadores)**
