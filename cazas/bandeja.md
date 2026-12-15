@@ -1145,6 +1145,8 @@ BR 2026-11-25: nada que pase la vara; se barrió guia prático pdf, planilha pro
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+ES 2026-12-14 tarde: nada nuevo que pase la vara; se barrió Notion por profesión (abogados, inmobiliarias, psicólogos, freelancers, emprendedores, estudiantes), workspace, sistema de gestión y panel obras. Señal: Claridad y Acción 771123896085843 (ya con tarjeta 12-03) re-medida 45/46, molde sin clones con cohorte; Planning Estudio 1/1, Talk Department 1/1, NexoMóvil 2 (taller en vivo) sin cohorte.
+
 ### 🎯 Guía de campings y rutas para casa rodante (112 campings, 72 lugares, ripio, dónde cargar) — Pasaporte Argentina AR · `guias-viaje-casa-rodante-es` · 2026-12-14 · sesión ES
 - **Qué es:** guía digital de campings y rutas para viajar en casa rodante/motorhome por Argentina («112 campings · 35 para motorhome», «72 lugares donde casi nadie llega», ripio, combustible, primer viaje, ángulo jubilados); formato PDF o app no legible por API, precio no legible (USD/ARS).
 - **Por qué es ganador:** cohorte 7+ de **15 / 37 activos** (exacto) en un solo page_id · ≥10 fechas de creación, más viejo ~27 d, más nuevo ~0,6 d (operador vivo) · página de marca sin persona · el mismo molde lo corren México en Ruedas (0/14, cruza 7 d ~12-14/15), Perú en Ruedas (4/8) y NōK Guide CL (0/4, $14.990 CLP, 166 págs + 5 bonus): red de clones en 4 países, no se suman.
