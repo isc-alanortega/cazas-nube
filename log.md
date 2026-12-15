@@ -189,3 +189,4 @@
 ## [2026-12-15] caza-auto | EN — sin conector de Meta, no corrió
 ## [2026-12-15] caza-auto | EU — sin conector de Meta, no corrió
 ## [2026-12-15] caza-auto | BR — sin conector de Meta, no corrió
+## [2026-12-15] caza-auto | ES — sin conector de Meta, no corrió
