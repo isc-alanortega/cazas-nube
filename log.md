@@ -181,3 +181,4 @@
 ## [2026-12-14] caza-auto | ES A huella → 2 candidatos a bandeja
 
 ## [2026-12-14] caza-auto | EN B brushes-procreate-en (tarde) → 1 candidato a bandeja
+## [2026-12-14] caza-auto | EU B fichas-visuales-pdf (tarde) → 2 candidatos a bandeja

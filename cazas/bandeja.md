@@ -377,6 +377,23 @@ EN 2026-11-24 (tarde): nada que pase la vara; se barrió printable planner, inst
 - Planuppro (101376582798836) 10 ads y Charles Whitmore (1367971366405651) 7 ads: bundles digitales de <2 días, sin cohorte.
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
+### 🎯 120 fichas de códigos OBD2 (diagnóstico mecánico, desde 5,90) — Diagnóstico Certo PT · `fichas-visuales-pdf` · 2026-12-14 tarde · sesión EU
+- **Qué es:** biblioteca de fichas PDF «120 fichas de códigos OBD2 · desde US$5,90 / ab 5,90 € / da 5,90 €» + variante diésel y «señal buena vs. con falla»; para mecánicos y aficionados. Precio piso en el título del ad (ticket 4,90-5,90).
+- **Por qué es ganador:** PT cohorte 7+ **15/50 activos** (piso: el tope de la API es 50, est. 63), ≥12 fechas de creación, ad más viejo en cohorte ~10-dic-2026 (start 11-24), ads creados hace <1 d → operador vivo; mismo molde corriendo en copy ES/EN/FR/IT/DE (los ads se comparten con DE: 40 activos). Sin cara en los títulos, página no persona. Longevidad por API, snapshot no verificado desde la nube.
+- **Qué hacer:** modelar tal cual (ficha por código de falla, bundle gigante a precio piso) · destino DE/FR/IT/PT (ya hay copy nativo del operador; ver si el nicho está libre en nuestras cuentas) y US/GB en inglés · ángulo «una ficha para cada código» + «señal buena vs con falla».
+- **Ads Library:** PT https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=PT&view_all_page_id=1298250496706583 · DE …country=DE&view_all_page_id=1298250496706583
+- **Landing:** embudo no verificado desde la nube (sin URL en el copy): verificar en la PC antes de decidir.
+- Score 3/4 · Evidencia: API; snapshot y embudo no verificados desde la nube · Decisión: —
+
+### 🎯 «Il programma in 137-150 mappe» (concorsi) — Mappe per Concorsi IT · `concursos-docentes-mapas-it` · 2026-12-14 tarde · sesión EU
+- **Qué es:** mapas mentales PDF por concurso italiano (OCF, ASL, SNA, ASMEL, magistrato tributario: «il programma in 137/140/142/150 mappe»). Precio no visible (moneda del anunciante BRL: operador BR vendiendo en IT).
+- **Por qué es ganador:** IT cohorte 7+ **11/28 activos**, 6 fechas de creación, ads hasta 12-12 (vivo), 5 concursos distintos con el mismo molde → test de varios SKU; hermano de «Concorsi in Mappe» (otra página, ya tarjeta 12-09). Longevidad por API (~8 d el más viejo de la cohorte), snapshot no verificado.
+- **Qué hacer:** modelar el molde «programma completo en N mappe por concurso» · destino IT (ya validado por 2 operadores) y FR/DE/PT con concursos locales · ojo: cohorte joven (~8 d), re-medir ~12-18.
+- **Ads Library:** IT https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&view_all_page_id=729140170291003
+- **Landing:** embudo no verificado desde la nube: verificar en la PC antes de decidir.
+- Score 2/4 · Evidencia: API; snapshot y embudo no verificados desde la nube · Decisión: —
+
+**Señales del día EU (2026-12-14 tarde, B fichas-visuales-pdf):** Fenix Library 1455853117614278 FR ≥10 vistos/856 activos, IT 1830 activos (ya señal EN; cohorte real sin medir por tope de 50, PDF ilustrados por oficio/examen) · FemBooks 1428908536975654 FR 841/IT 513 activos (mismo molde, cohorte real sin medir) · Online Packages IT 1555088221011077 ≥10/63 piso (catálogo disperso, mezcla religión/adultos mayores → fuera) · Aprendamos Inglés IT 24/39 (idiomas, formato PDF/app sin confirmar) · Kleine Schritte DE 1387938504406581 25 ads de un día, ya apagados (ACTIVE 0, «Der Tag in Bildern» 12,90 €) · Rowan House Press PT 7/7 (planes fitness, <10) · Smarter Guides HQ FR 5/20 · Sofia Almeida PT (fichas psicólogos) ola de ~6,5 d, re-medir ~12-16 · olas <3 d: Étudefacile FR 29, Magistium FR 18, Emilia Zabala IT 10, Mappa del Commercialista IT 13, Edulabs/Pixel Academy PT · DE «Schaubilder por oficio» (Handwerker/Elektriker/Kfz) = cero incluso con ALL.
 
 ### 🎯 «350 Baupläne für Haus und Hof» + biblioteca de Schaubilder (PLC/KOP, acuarios, electrodomésticos) en PDF — Thomas Becker DE · `planos-metalisteria-pdf` · 2026-12-14 · sesión EU
 - **Qué es:** biblioteca multi-SKU de planos y diagramas en PDF (planos de construcción casa y granja, «+200 Schaubilder zu SPS und KOP», «400+ Aquaristik-Schaubilder», diagnóstico de electrodomésticos); anuncios en USD, precio y copy no visibles por API.
