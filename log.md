@@ -186,3 +186,4 @@
 ## [2026-12-14] caza-auto | BR B planos-carpinteria-br (tarde) → 1 candidato a bandeja
 
 ## [2026-12-14] caza-auto | ES B workspaces-notion-profesionales-es (tarde) → 0 candidatos a bandeja
+## [2026-12-15] caza-auto | EN — sin conector de Meta, no corrió
