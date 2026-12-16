@@ -408,6 +408,28 @@ EN 2026-11-24 (tarde): nada que pase la vara; se barrió printable planner, inst
 - Planuppro (101376582798836) 10 ads y Charles Whitmore (1367971366405651) 7 ads: bundles digitales de <2 días, sin cohorte.
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
+
+### 🎯 Sesiones de entrenamiento de fútbol listas («650 esercizi da 19,90 €», «Oltre 500 sedute pronte da 9,90 €») — Allenamenti Calcio Pronti IT · `entrenamientos-futbol-it` · 2026-12-16 mañana · sesión EU
+- **Qué es:** biblioteca de sesiones y ejercicios de entrenamiento de fútbol juvenil ya escritos (Piccoli Amici, Esordienti, Juniores; «10 temi, una progressione per ogni età»); precio piso en el título del ad (desde 9,90 € / 19,90 €), formato (PDF) sin confirmar.
+- **Por qué es ganador:** IT cohorte 7+ **21/51 activos**, ≥8 fechas de creación, ad más viejo ~32 d, ads creados 12-15 → operador vivo; mismo texto «Solo oggi da 9,90 €» replicado en decenas de ads (tests de creativo). Página sin cara ni nombre de persona. Longevidad por API, snapshot no verificado desde la nube.
+- **Qué hacer:** modelar «sesiones listas por categoría de edad» para entrenadores y padres · destino DE/FR/PT (sin medir) y US/GB (soccer practice plans) · ángulo «la seduta è già scritta».
+- **Ads Library:** IT https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&view_all_page_id=1264730710065283
+- **Landing:** embudo no verificado desde la nube (sin URL en el copy): verificar en la PC antes de decidir.
+- Score 3/4 · Evidencia: API; snapshot y embudo no verificados desde la nube · Decisión: —
+
+### 🎯 Lernkarten y PDFs «auf einem Blatt» para exámenes (Psychiatrie in Karten 210, Kenntnisprüfung 150 Fälle, Sachkunde §11) — Mesa Ligera DE · `lernkarten-examen-de` · 2026-12-16 mañana · sesión EU
+- **Qué es:** tarjetas de estudio y resúmenes de una hoja en PDF para exámenes alemanes (psiquiatría, Heilpraktiker-Kenntnisprüfung, Sachkunde §11 con 46 Lernkarten) y otros nichos sueltos (costos de leche, plan de pilates); precio no visible (EUR).
+- **Por qué es ganador:** DE cohorte 7+ **14/37 activos**, 12 fechas de creación, ad más viejo ~19 d, ad nuevo hoy → vivo; creativos rotando por tema (test multi-SKU). Sin cara en los títulos. Longevidad por API, snapshot no verificado desde la nube.
+- **Qué hacer:** modelar el molde «examen X en N tarjetas / en una hoja» · destino FR/IT/PT (exámenes locales) y US/GB · ojo: multi-nicho disperso, elegir un examen con demanda propia.
+- **Ads Library:** DE https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=DE&view_all_page_id=1219245414615500
+- **Landing:** embudo no verificado desde la nube: verificar en la PC antes de decidir; confirmar que es PDF y no app.
+- Score 2/4 · Evidencia: API; snapshot y embudo no verificados desde la nube · Decisión: —
+
+**Señales del día EU (2026-12-16 mañana, A huella):**
+- MedicinaPractica FR 1379914801873289: 49 activos, cohorte 20, 5 fechas, ~11 d; guía ECG 68 págs «+3 livres offerts» (molde fichas-visuales; pasa vara, fuera por tope de 2).
+- Dean Huxley PT 1455217380999871: 15/15 (2 fechas, 14 d), kit contable clon de Giulia Ferraresi · Grafetta PT 9/49 (a 1 de la vara), FR 5/35 · Studio Facile PT ≥11-12/50 piso (ya con tarjeta).
+- Smarter Guides HQ, Elevify, Plainsketch, Pixel Academy: 50/tope, cohorte 0 (<3 d); re-medir ~12-20 · Giulia Ferri IT 1424687570730566 ≥3/50 tope, 7 fechas.
+- Sophia Patterns DE 18/18 (crochet 54 Anleitungen 19 €, 2 fechas) · Pflege Ausbildung DE 39/39 (posible app, sin verificar) · vigilar Taschenkiste DE (150 patrones de bolsos), Illustra Edizioni DE.
 EU 2026-12-15 tarde: nada que pase la vara; se barrió carpeta familiar de emergencia/sucesión DE/FR/IT/PT (Plainleaf, Klarbedacht, Cartella di Famiglia, Le Kit Succession, The Hoord).
 **Señales del día EU (2026-12-15 tarde, B perforar dossier-familia-fr):**
 - Klarbedacht DE 1441807579016268: 9/9 (11-30 → 12-04), una por debajo de la vara; re-medir ~12-19.
