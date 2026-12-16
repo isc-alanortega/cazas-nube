@@ -867,6 +867,15 @@ EU 2026-11-27 tarde (B haccp-restauracion): nada que pase la vara; se barrió HA
 - Crearis Digital (1111358908733137): 173 ads IT / 46 FR lanzados en <3 días, serie «X Illustré»; re-medir en 7 días.
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
+### 🎯 «87-89 Prompts de IA para Advogados» por especialidad — Mateus Brito Costa BR · `guias-prompts-ia-br` · 2026-12-15 tarde · sesión BR
+- **Qué es:** packs de prompts ChatGPT/IA por especialidad jurídica («89 Prompts para Advogados de Família e Sucessões», «89 Criminalistas», «84 Previdenciários», «87 Prompts do ChatGPT para Advogados»); precio y formato de entrega no legibles por API (BRL).
+- **Por qué es ganador:** BR cohorte 7+ de 15 / 38 activos (13 del producto de abogados + 2 lead magnet «Fotos Profissionais com IA») · un solo page_id · ≥10 fechas de creación (05-24 → 12-15), 24 ads <30 d → operador vivo · ads más viejos del producto ~82 d por API, snapshot no verificado desde la nube · un SKU nuevo por especialidad (molde fácil de replicar por oficio).
+- **Qué hacer:** abrir landing y snapshot en la PC: ¿qué se entrega (PDF/Notion/Doc), precio, ¿es persona con cara (nombre de página = persona)? Si es modelable sin marca personal: llevarlo a US / GB («ChatGPT prompts for lawyers» por práctica) y DE / FR / IT / PT con prompts por especialidad y derecho local.
+- **Ads Library por país:** BR https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=407613549674016
+- **Landing:** no verificada desde la nube (sin URL en el copy).
+- **Score:** cohorte 15/38 · longevidad ~82 d por API · escalera n/e · marca personal no verificable (nombre propio, títulos de producto) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube.
+- **Señales del día BR (2026-12-15 tarde, B guias-prompts-ia-br):** Guia Digital Prático 1096549736884898 regeneró 4/28 (24 ads «Guia Prático do Muse» <4 d; ya tarjeta 12-08), re-medir ~12-22 · Prompts Prontos 5/5 (R$ 27, una fecha 10-19, posible zombi) · Maria Santos 10/10 una tanda ~175 d (posible zombi) · olas <7 d: Copypaste.adv (kit advocacia 45 prompts), Professor de inglês com IA (64 prompts, 3/5), Daiane Neves (100 prompts fotos IA), Concurseiro IA, Corretor com IA/Corretores Vendendo Mais (prompts corretores), Jaleco IA (roteiros Reels médicos, 1 ad hoy), re-medir ~12-22.
 ### 🎯 Biblioteca de «projetos» (obra/rural/fogão a lenha) a R$ 4,99–5,90 — Natta BR · `planos-carpinteria-br` · 2026-12-14 tarde · sesión BR
 - **Qué es:** biblioteca de proyectos/planos a precio piso: «Mais de 3000 projetos – R$ 4,99», «De R$ 29,90 por apenas R$ 5,90», «Ideias de Fogão a Lenha», «Construa Melhor com Projetos Rurais»; formato (PDF de plantas/planos) y entrega no legibles por API.
 - **Por qué es ganador:** BR cohorte 7+ de 47 / 50 activos (piso: la página tiene ~105) · un solo page_id · ≥10 fechas de creación, ads de ~55 d a ~5 d → operador vivo · mismo anuncio reciclado en 4 ángulos (todo, descuento, fogão, rural).

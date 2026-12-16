@@ -193,3 +193,5 @@
 ## [2026-12-15] caza-auto | EU B dossier-familia-fr (tarde) → 0 candidatos a bandeja
 
 ## [2026-12-15] caza-auto | EN B kits-27-visuales-en (tarde) → 2 candidatos a bandeja
+
+## [2026-12-15] caza-auto | BR B guias-prompts-ia-br (tarde) → 1 candidato a bandeja
