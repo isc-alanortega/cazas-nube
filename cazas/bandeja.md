@@ -1180,6 +1180,8 @@ BR 2026-11-25: nada que pase la vara; se barrió guia prático pdf, planilha pro
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+ES 2026-12-15 tarde: nada que pase la vara; se barrió packs-documentos-tecnicos-pe (Hurtado PE 4/50 tras rotar creativos, Todo Listo Digital PE 0/11 ola S/ 9,90 → re-medir ~12-17, Todo Digital 4/18, Capacita Pro 0/5).
+
 ES 2026-12-14 tarde: nada nuevo que pase la vara; se barrió Notion por profesión (abogados, inmobiliarias, psicólogos, freelancers, emprendedores, estudiantes), workspace, sistema de gestión y panel obras. Señal: Claridad y Acción 771123896085843 (ya con tarjeta 12-03) re-medida 45/46, molde sin clones con cohorte; Planning Estudio 1/1, Talk Department 1/1, NexoMóvil 2 (taller en vivo) sin cohorte.
 
 ### 🎯 Guía de campings y rutas para casa rodante (112 campings, 72 lugares, ripio, dónde cargar) — Pasaporte Argentina AR · `guias-viaje-casa-rodante-es` · 2026-12-14 · sesión ES
