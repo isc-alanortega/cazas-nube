@@ -25,6 +25,17 @@ histórico.
 ## Pendientes de revisión
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
+### 🎯 Patrones crochet novelty en PDF «HookieNest» (Grump Hat, Dino Parade, Nativity, coasters navideños) — HookieNest US/GB · `patrones-crochet-en` · 2026-12-16 mañana · sesión EN
+- **Qué es:** patrones de crochet de temporada/novelty, uno por ad («Crochet the Grump Hat for Your Cat», «Christmas Hat Patterns for Granddogs», «Dino Parade», «Build Your Crochet Nativity»); formato PDF presumible, precio no visible; marca, no persona.
+- **Por qué es ganador:** cohorte 7+ 11 / 15 activos (15 = total completo) · 9 fechas de creación (11-03 a 12-15), ad más viejo ~43 d, más nuevo ~1 d → operador vivo · USD · un solo operador · mismo molde que Crochet Forge (tarjeta 12-14).
+- **Qué hacer:** modelar el molde «un patrón novelty por ad, temporada» para US/GB (destino directo); llevarlo a DE/FR/IT (Häkelanleitung PDF, patron crochet PDF, schema uncinetto) cruzando con el nodo EU `patrones-crochet-pdf`; ángulo: regalo/mascota/Navidad.
+- **Ads Library:** [US](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=1186261001247864&media_type=all) · [GB](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=GB&view_all_page_id=1186261001247864&media_type=all)
+- **Landing:** no disponible por API (sin URL en el copy); verificar en la PC (PDF vs. kit físico, precio, escalera). Títulos repetidos hasta 4 ads por tema: la variedad real son ~6 patrones.
+- Score n/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API, snapshot no verificado desde la nube).
+
+**Señales del día EN (2026-12-16 mañana, C re-medición):** re-medidas con page_ids US+GB ACTIVE (la API no separa país por ad) · RenaSketch 106088221554509 14/21, 7 fechas, «One bundle. Infinite possibilities», oferta sigue ilegible (sin tarjeta hasta verificar en la PC) · Smart Guides 1444944378700712 11/11 pero solo 2 fechas de creación (12-05 y 12-09, un creativo) → no pasa zombi · Labdigital 1332998043219880 0/50 piso (103 est.; los 50 vistos son de 12-10 a 12-16, cohorte real sin medir) · Cattle Eye 1474007672458143 3/10 · ya con tarjeta, re-medidas: CPA ATLAS 17/30 (EUR), The Creative Bench 29/50 piso (moneda BRL: ¿llega a US/GB?), Crochet Forge 15/27 (EUR), Akoya Assets 42/50 piso (EUR), True Grit 20/27, Creek and Chisel 44/50 piso ($37 pack 6 planos), Budget by Steph 29/29 (nombre propio; último ad 11-27).
+
 ### 🎯 Notas de repaso CPA «CPA Atlas» (una página por tema) — CPA ATLAS US/GB · `kits-27-visuales-en` · 2026-12-15 tarde · sesión EN
 - **Qué es:** PDF/colección de repaso del examen CPA (FAR una página por tema, tablas, flowcharts, «100 Core Journal Entries, Worked Out», las 6 secciones en «One Collection»); se vende como complemento del curso («Keep your course. Skip the Notes.»); precio no visible.
 - **Por qué es ganador:** cohorte 7+ 12 / 30 activos (30 = total completo) · 5 fechas de creación (~12-02 a ~12-13), ad más viejo ~14 d, más nuevo ~2 d → operador vivo · marca, no persona · un solo operador, sin clones vistos · CTA «Download CPA Atlas now» (producto digital).
