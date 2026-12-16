@@ -1230,6 +1230,8 @@ BR 2026-11-25: nada que pase la vara; se barrió guia prático pdf, planilha pro
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+ES 2026-12-16 mañana: nada que pase la vara; se barrió C operadores (Todo Listo Digital PE 5/11 límite 6,6 d, México en Ruedas 5/12, Perú en Ruedas 5/8, Practica Guides 0/4) y 12 huellas nativas (todo <2 d salvo Arquitectos de Valor CO 2/16, Aventuras Educativas 1/12; Material Con Amor 0/24 y Elevify 0/50+ cruzan 7 d ~12-18).
+
 ES 2026-12-15 tarde: nada que pase la vara; se barrió packs-documentos-tecnicos-pe (Hurtado PE 4/50 tras rotar creativos, Todo Listo Digital PE 0/11 ola S/ 9,90 → re-medir ~12-17, Todo Digital 4/18, Capacita Pro 0/5).
 
 ES 2026-12-14 tarde: nada nuevo que pase la vara; se barrió Notion por profesión (abogados, inmobiliarias, psicólogos, freelancers, emprendedores, estudiantes), workspace, sistema de gestión y panel obras. Señal: Claridad y Acción 771123896085843 (ya con tarjeta 12-03) re-medida 45/46, molde sin clones con cohorte; Planning Estudio 1/1, Talk Department 1/1, NexoMóvil 2 (taller en vivo) sin cohorte.

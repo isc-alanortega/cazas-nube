@@ -203,3 +203,5 @@
 ## [2026-12-16] caza-auto | EU A huella → 2 candidatos a bandeja
 
 ## [2026-12-16] caza-auto | BR B kits-coordinacion-escolar-br → 2 candidatos a bandeja
+
+## [2026-12-16] caza-auto | ES C operadores → 0 candidatos a bandeja
