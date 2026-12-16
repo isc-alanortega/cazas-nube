@@ -377,6 +377,12 @@ EN 2026-11-24 (tarde): nada que pase la vara; se barrió printable planner, inst
 - Planuppro (101376582798836) 10 ads y Charles Whitmore (1367971366405651) 7 ads: bundles digitales de <2 días, sin cohorte.
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
+EU 2026-12-15 tarde: nada que pase la vara; se barrió carpeta familiar de emergencia/sucesión DE/FR/IT/PT (Plainleaf, Klarbedacht, Cartella di Famiglia, Le Kit Succession, The Hoord).
+**Señales del día EU (2026-12-15 tarde, B perforar dossier-familia-fr):**
+- Klarbedacht DE 1441807579016268: 9/9 (11-30 → 12-04), una por debajo de la vara; re-medir ~12-19.
+- Plainleaf Publishing DE 1391989857327505 (ya con tarjeta 11-28): ~23/24, SKU nuevo «Klarordner» (12-12).
+- Molde clonado en otros países, todo <7 d: La Cartella di Famiglia IT 1457693240759237 (~22 ads de 12-14), Le Kit Succession FR 1051707658016952 (12 de 1 d), The Hoord PT 1285641221308955 (5/15 multi-SKU); re-medir ~12-22.
+
 ### 🎯 120 fichas de códigos OBD2 (diagnóstico mecánico, desde 5,90) — Diagnóstico Certo PT · `fichas-visuales-pdf` · 2026-12-14 tarde · sesión EU
 - **Qué es:** biblioteca de fichas PDF «120 fichas de códigos OBD2 · desde US$5,90 / ab 5,90 € / da 5,90 €» + variante diésel y «señal buena vs. con falla»; para mecánicos y aficionados. Precio piso en el título del ad (ticket 4,90-5,90).
 - **Por qué es ganador:** PT cohorte 7+ **15/50 activos** (piso: el tope de la API es 50, est. 63), ≥12 fechas de creación, ad más viejo en cohorte ~10-dic-2026 (start 11-24), ads creados hace <1 d → operador vivo; mismo molde corriendo en copy ES/EN/FR/IT/DE (los ads se comparten con DE: 40 activos). Sin cara en los títulos, página no persona. Longevidad por API, snapshot no verificado desde la nube.
