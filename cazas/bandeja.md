@@ -25,6 +25,26 @@ histórico.
 ## Pendientes de revisión
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
+### 🎯 Notas de repaso CPA «CPA Atlas» (una página por tema) — CPA ATLAS US/GB · `kits-27-visuales-en` · 2026-12-15 tarde · sesión EN
+- **Qué es:** PDF/colección de repaso del examen CPA (FAR una página por tema, tablas, flowcharts, «100 Core Journal Entries, Worked Out», las 6 secciones en «One Collection»); se vende como complemento del curso («Keep your course. Skip the Notes.»); precio no visible.
+- **Por qué es ganador:** cohorte 7+ 12 / 30 activos (30 = total completo) · 5 fechas de creación (~12-02 a ~12-13), ad más viejo ~14 d, más nuevo ~2 d → operador vivo · marca, no persona · un solo operador, sin clones vistos · CTA «Download CPA Atlas now» (producto digital).
+- **Qué hacer:** modelar tal cual para US/GB (destino directo, examen CPA); llevar el molde «una página por tema + complemento de tu curso» a exámenes locales de DE/FR/IT/PT (Steuerberater, expert-comptable, commercialista); ángulo: «no reescribas tus apuntes».
+- **Ads Library:** [US](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=1394247810433269&media_type=all) · [GB](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=GB&view_all_page_id=1394247810433269&media_type=all)
+- **Landing:** no disponible por API (sin URL en el copy); verificar en la PC (precio, formato, escalera). Cuenta en EUR.
+- Score n/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API, snapshot no verificado desde la nube).
+
+### 🎯 Guías visuales por software «80+ LightBurn / Bambu Studio / 90+ xTool Studio» — The Creative Bench US · `kits-27-visuales-en` · 2026-12-15 tarde · sesión EN
+- **Qué es:** biblioteca de guías visuales (PDF) para software de corte láser y 3D: «80+ Visual LightBurn Guides», «80+ Bambu Studio Visual Guides», «90+ xTool Studio Visual Guides»; precio no visible.
+- **Por qué es ganador:** cohorte 7+ 17 / 50 activos (piso; est. total 73) · ≥7 fechas de creación, ad más viejo ~9 d, rampa fuerte (3 ads el 12-01 → 50+; 10 ads nuevos hoy de xTool) · un solo operador · conocimiento de software, no el objeto físico · riesgo: ola joven (≤9 d), re-medir.
+- **Qué hacer:** modelar el molde «N+ guías visuales por software/máquina» y llevarlo a DE/FR/IT (LightBurn, xTool, Bambu Studio en su idioma); ángulo: «deja de buscar tutoriales sueltos». Verificar en la PC que no sea marca personal (hermana de Oliver Smith 1240345179171490, nombre de persona).
+- **Ads Library:** [US](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=1360892823783502&media_type=all)
+- **Landing:** no disponible por API; verificar en la PC. Cuenta en BRL.
+- Score n/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API, snapshot no verificado desde la nube).
+
+**Señales del día EN (2026-12-15 tarde, B perforar kits-27-visuales-en):** Labdigital 1332998043219880 9/50 piso, multi-SKU (Anesthesia, Psychology Atlas, Container Home, Tarot Map), a 1 de la vara · Smart Guides 1444944378700712 «ALL OF MATH IN 120 MAPS» 5/11 · Smarter Guides HQ 1459644813890377 0/50 piso (lote de 50 ads de hoy, 4 SKU) · Doitvisual 1412297858634656 y Fenix Library 1455853117614278 lotes <1 d · Download Studio 1344017652136102 0/50 piso multi-idioma <3,2 d · Pilot Chapter 3/43.
+
 ### 🎯 Pinceles y texturas Procreate «The Bottomless Bundle / Everything Bundle» — True Grit Texture Supply US · `brushes-procreate-en` · 2026-12-14 tarde · sesión EN
 - **Qué es:** tienda de pinceles/texturas digitales para Procreate (y similares) con bundles («The Bottomless Bundle», «Everything Bundle», «Drawing Bundle 30-45 % Off», «Comic Creators Bundle») y packs por estilo (acuarela, tinta, «The Rusty Nib»); precio no visible en el título. Es un activo digital descargable (no PDF/guía): confirmar en la PC si encaja como infoproducto.
 - **Por qué es ganador:** cohorte 7+ 23 / 30 activos (30 = total completo) · 8 lotes de creación distintos · ad más viejo ~134 d, más nuevo ~5 d (lote 12-09/10) → operador vivo, no zombi · un solo operador, marca de tienda (no persona) · embudo no verificado.
