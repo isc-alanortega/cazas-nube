@@ -900,6 +900,23 @@ EU 2026-11-27 tarde (B haccp-restauracion): nada que pase la vara; se barrió HA
 - Crearis Digital (1111358908733137): 173 ads IT / 46 FR lanzados en <3 días, serie «X Illustré»; re-medir en 7 días.
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
+### 🎯 Kit «107 documentos por R$ 37» para diretora/coordenadora/orientadora — Coordenação Pronta BR · `kits-coordinacion-escolar-br` · 2026-12-16 mañana · sesión BR
+- **Qué es:** kit de documentos de gestión escolar (PDDE y prestación de cuentas, plan de gestión 2027, actas, oficios, declaraciones, guiones para conversaciones con familias); «107 documentos por R$ 37»; formato (Word/PDF/Canva) y entrega no legibles por API.
+- **Por qué es ganador:** BR cohorte 7+ de ≥11 / 84 activos (piso: el top-50 por API es todo <7 d; los viejos salen por cortes de page_id) · un solo page_id · ≥4 fechas de creación, ads de ~12 d a <2 d → operador vivo · marca de página, no persona · ola de ≥6 clones del molde en <5 d (Aprender Brincando 80 docs R$ 19,90, Resumoverso +200 docs, Ana Beatriz Ferreira +150 docs, María López, Coordenação em Dia) = molde validado y a punto de saturar.
+- **Qué hacer:** abrir landing y un snapshot en la PC (¿PDF/Word/Canva? ¿precio real? ¿hay cara?). Si es modelable: «kit de N documentos para el primer año de dirección» → US / GB (principal's first-year binder, school admin templates, grant-compliance) y DE / FR / IT / PT con calendario y normativa local; precio piso.
+- **Ads Library por país:** BR https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1367251416473570
+- **Landing:** no verificada desde la nube (sin URL en el copy).
+- **Score:** cohorte ≥11/84 · longevidad ≤12 d por API · escalera n/e · sin marca personal aparente · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube.
+### 🎯 «Guia Visual do PDDE» / prestação de contas — Augusto Santos BR · `kits-coordinacion-escolar-br` · 2026-12-16 mañana · sesión BR
+- **Qué es:** guía visual para rendir cuentas y armar la carpeta del PDDE (fondo federal de escuelas): «Guia Visual do PDDE», «Guia Visual da Prestação de Contas», «O Que Entra na Pasta do PDDE», «Pasta Completa e no Prazo»; formato y precio no legibles por API.
+- **Por qué es ganador:** BR cohorte 7+ de 22 / 28 activos · un solo page_id · ≥5 fechas de creación (ads de ~16 d a ~5 d), 6 nuevos <7 d → operador vivo · un ángulo distinto por ad (errores en la nota, saldo, quién firma, qué no se puede pagar).
+- **Qué hacer:** abrir landing y snapshot en la PC: ¿PDF visual?, precio, ¿es persona con cara (nombre de página = persona, sin cara verificable por API)? Es normativa local: modelable como «guía visual de compliance de fondos escolares» → US (Title I / PTA grant compliance) y, con la norma local, DE / FR / IT / PT.
+- **Ads Library por país:** BR https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1227305180455420
+- **Landing:** no verificada desde la nube (sin URL en el copy).
+- **Score:** cohorte 22/28 · longevidad ~16 d por API · escalera n/e · marca personal no verificable (nombre propio) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube.
+- **Señales del día BR (2026-12-16 mañana, B kits-coordinacion-escolar-br):** Na Sala da Prô 108550775468031 39/51 sigue vivo (ya tarjeta 12-07) · Ju.Alfabetização 1028480757004933 46/46 pero ningún ad creado desde 03-08 (kit 267 modelos + SAEB; posible zombi) · Ana Beatriz Ferreira 1029009086962264 1/34 (multi-nicho, todo <7 d) · Aprender Brincando 12/12, Resumoverso 10/10, María López ≥15, Fernanda Gama 9/9: clones de hoy, 0 cohorte · Coordenação em Dia 1400073156518188 cohorte 0 (regeneró) · Mundo Educar y Eureka: painéis/kits decorativos, no medidos · re-medir clones ~12-23
 ### 🎯 «87-89 Prompts de IA para Advogados» por especialidad — Mateus Brito Costa BR · `guias-prompts-ia-br` · 2026-12-15 tarde · sesión BR
 - **Qué es:** packs de prompts ChatGPT/IA por especialidad jurídica («89 Prompts para Advogados de Família e Sucessões», «89 Criminalistas», «84 Previdenciários», «87 Prompts do ChatGPT para Advogados»); precio y formato de entrega no legibles por API (BRL).
 - **Por qué es ganador:** BR cohorte 7+ de 15 / 38 activos (13 del producto de abogados + 2 lead magnet «Fotos Profissionais com IA») · un solo page_id · ≥10 fechas de creación (05-24 → 12-15), 24 ads <30 d → operador vivo · ads más viejos del producto ~82 d por API, snapshot no verificado desde la nube · un SKU nuevo por especialidad (molde fácil de replicar por oficio).
