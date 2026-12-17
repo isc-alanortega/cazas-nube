@@ -215,3 +215,5 @@
 ## [2026-12-16] caza-auto | ES B perforar ejercicios-resueltos-programacion-es (tarde) → 1 candidato a bandeja
 
 ## [2026-12-17] caza-auto | EN A huella → 2 candidatos a bandeja
+
+## [2026-12-17] caza-auto | EU B perforar guias-electricistas-rtiebt-pt → 1 candidato a bandeja

@@ -440,6 +440,20 @@ EN 2026-11-24 (tarde): nada que pase la vara; se barrió printable planner, inst
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «Guía Práctica de Automatismos Eléctricos» (guía de cuadros, relés y contactores para electricistas) — Fernando Moreira PT · Marco Martini IT · Laurent Moreau FR · `guias-electricistas-rtiebt-pt` · 2026-12-17 · sesión EU
+- **Qué es:** guía digital (formato y precio sin confirmar; ads en USD) de automatismos eléctricos para electricistas, el mismo molde con título traducido literal en 3 idiomas («Guia Prático de Automatismos Elétricos» / «Guida Pratica agli Automatismi Elettrici» / «Guide Pratique des Automatismes Électriques»); páginas con nombre de oficio + persona distinto en cada país (¿marca personal? sin cara por API, parecen personas de fábrica: verificar en la PC).
+- **Por qué es ganador:** cada página pasa sola la vara: IT **≥43/64** activos (50 devueltos = piso; 6 fechas de creación, ad más viejo ≈36 d, 11-11) · FR **≥43/54** (≥6 fechas, ≈34 d) · PT **≥37/75** (3 fechas: 12-05, 12-15, 12-17; ≈12 d; el lote del 12-05 es de ≈37 ads en el mismo minuto) · escalonamiento IT/FR (nov) → PT (dic) = operador que sigue abriendo países · DE cero con 4 consultas nativas (ALL).
+- **Qué hacer:** modelar la guía de automatismos (arranque de motores, contactores, esquemas «fil par fil») como PDF barato · destino **DE** (hueco, 0 ads) y luego US/GB; fuente IT/FR/PT · ángulo «el automatismo dibujado cable por cable».
+- **Ads Library:** PT https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=PT&view_all_page_id=1428554523669084 · IT https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&view_all_page_id=1425632727293151 · FR https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=FR&view_all_page_id=1373053642568175
+- **Landing:** embudo no verificado desde la nube (sin URL en el copy): verificar en la PC precio, formato y si hay cara antes de decidir.
+- Score 3/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API).
+
+**Señales del día EU (2026-12-17, B perforar guias-electricistas-rtiebt-pt):**
+- Digital Guides PT 1364466800085331 (ya tarjeta 12-09, RTIEBT): «RTIEBT guia» cohorte ≥24/50 piso (antes 11/42) y SKU nuevo SCIE (seguridad contra incendios; lote 12-10 en el límite de 7 d), re-medir 12-18/19.
+- Guide Digitali IT 1426641303864879: clon IT del molde («La CEI 64-8, smontata e a colori»), ≈36 ads de 12-10 a 12-16, cohorte 0, re-medir 12-18/19 · Fenix Library FR 1455853117614278 (1281 activos): IRVE, CAP pâtissier, extincteurs, QGIS, PPL, todo <5 d.
+- Cablé Conforme FR 1377030735503943 (NF C 15-100, EUR) 2/6 · Nova Mind IT 1372898352562817 (Manuale Elettricista, cartongesso 9,90 €) ≈6 con 7+ d · Robert 2.0 / Tableau Studio FR parecen software (5 y 8 ads) · Visueller Bauatlas DE 9 ads de 12-14 · Home Current Hacks DE cementerio.
+
 ### 🎯 «200 Mappe Concettuali di Infermieristica» (mapas conceptuales de enfermería) — Martina Rossi IT · `mappe-infermieristica-it` · 2026-12-16 tarde · sesión EU
 - **Qué es:** pack de mapas conceptuales de enfermería para estudiantes/concursos (título «200 Mappe Concettuali di Infermieristica»); formato (PDF) y precio sin confirmar (ads en USD).
 - **Por qué es ganador:** IT cohorte 7+ **≥50/66 activos** (piso: 50 devueltos, todos 7+ d; 38 mencionan «mappe» en el copy), 3 lotes de creación (≈41 d, ≈19 d, ≈15 d) y ads de los últimos 30 d → operador vivo; mismo molde que Mappe per Concorsi (BRL) y la red «La Mappa X 2027» (USD) en IT. Página con nombre de persona pero sin cara visible por API (¿marca personal?). Longevidad por API, snapshot no verificado desde la nube.
