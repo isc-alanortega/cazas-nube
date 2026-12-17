@@ -1263,6 +1263,22 @@ BR 2026-11-25: nada que pase la vara; se barrió guia prático pdf, planilha pro
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Packs de práctica Python + SQL («Python + SQL por menos que un combo», «Pack Python y SQL: 6 libros en PDF») — Tienda del Estudiante + Biblioteca Tech ES · `ejercicios-resueltos-programacion-es` · 2026-12-16 · sesión ES
+- **Qué es:** pack digital de práctica para aprender Python y SQL desde cero («Llegá al examen con práctica», «Menos tutoriales, más código», «Python y SQL en 623 páginas», «6 libros en PDF», «Mirá el pack por dentro»); formato libros/PDF (Biblioteca Tech lo dice en el título), precio no legible por API (USD; voseo rioplatense).
+- **Por qué es ganador:** Tienda del Estudiante 1263858686820875 cohorte 7+ de **17 / 21 activos** (≥8 fechas de creación, más viejo ~34,6 d, más nuevo ~1,3 d = operador vivo); Biblioteca Tech 1319949494544843 **10 / 10 activos** (3 fechas, más viejo ~20,5 d, última tanda ~9,6 d; piso justo en la vara); mismo molde y mismos títulos («Llegá al examen con práctica»; VentaLab 1287178354487410 lo corrió en 12-08 y hoy tiene 0 activos) = 2 operadores activos con la misma oferta, no se suman.
+- **Qué hacer:** modelar «pack de práctica Python + SQL (ejercicios + libros PDF) para estudiante/oficina» a precio de entrada · fuente ES → destino US/GB (Python and SQL practice workbook pack), DE (Python & SQL Übungen PDF), FR/IT/PT en lengua local; ángulo: «menos tutoriales, más código», «llegá al examen con práctica» y «que Python haga tu trabajo de Excel/facturas»; ⚠ nicho cercano ya cazado (Estudio Listo «100 ejercicios de lógica», Aprendia SQL), pero con otros operadores y otro ángulo (pack + examen).
+- **Ads Library:** https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1263858686820875 · https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1319949494544843 (país no devuelto por la API)
+- **Landing:** no verificada desde la nube (la API no trae URL); verificar en la PC producto, formato (PDF/libros), precio real y entrega.
+- Score n/4 (escalera n/e) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API).
+
+Señales del día ES (12-16 tarde, B ejercicios-resueltos-programacion-es):
+- Estudio Listo 1302933372914156 (ya con tarjeta 12-07): 36+ ads «100 ejercicios de lógica de programación» + «Kit del Consultor 48 herramientas» en top-50, molde sigue vivo (más viejo ~30 d); sin cambio de oferta.
+- Ebook Studio 468091126396183: clon exacto de «100 ejercicios de lógica de programación», ≥9 ads creados hoy (<1 d), cohorte 0: re-medir ~12-24.
+- Ment. Productos Digitales 103943479118369 (ARS): fábrica de «cuadernillos en PDF» (Full Pack 25 cuadernillos de Informática, Pack Python 6 cuadernillos, Ruta Agentes de IA 6 cuadernillos, Git, CNC, riego, arquitectura), 83 activos pero top-50 todos <2,2 d y solo ~2 ≥7 d: re-medir ~12-24 con search_terms por SKU.
+- Aprendia 1390929764102651 (Aprende Más): «100 ejercicios de SQL paso a paso»/«54 fichas para practicar SQL» sin cohorte nueva en SQL; 147 activos, red de fichas ya señalada; Aprende con Guias Profesionales 1380966491766673: «100 ejercicios de C#»/«54 fichas JavaScript» 2-3 ads, cohorte <10.
+- Academia Digital 236209769580942 («Recíbelos primero y luego pagas!», MXN): 6 ads de ~1,8 d, sin oferta legible, cohorte 0; Oficina Fácil 1411221298747357 («Solo $16.990») 10+ ads <1 d y Excel Master/EducaT Digital ($60 MXN) ola de hoy: cohorte 0.
+
 ES 2026-12-16 mañana: nada que pase la vara; se barrió C operadores (Todo Listo Digital PE 5/11 límite 6,6 d, México en Ruedas 5/12, Perú en Ruedas 5/8, Practica Guides 0/4) y 12 huellas nativas (todo <2 d salvo Arquitectos de Valor CO 2/16, Aventuras Educativas 1/12; Material Con Amor 0/24 y Elevify 0/50+ cruzan 7 d ~12-18).
 
 ES 2026-12-15 tarde: nada que pase la vara; se barrió packs-documentos-tecnicos-pe (Hurtado PE 4/50 tras rotar creativos, Todo Listo Digital PE 0/11 ola S/ 9,90 → re-medir ~12-17, Todo Digital 4/18, Capacita Pro 0/5).
