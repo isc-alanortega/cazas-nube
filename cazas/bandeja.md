@@ -25,6 +25,17 @@ histórico.
 ## Pendientes de revisión
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
+### 🎯 Planos de soldadura/taller y construcción DIY en PDF «Creativo Digital» (30 builds granja y rancho, sauna 30 planos, prensa 20 t, cama plegable, remolques) — Creativo Digital US/GB · `planos-carpinteria-en` · 2026-12-16 tarde · sesión EN
+- **Qué es:** bundles de planos descargables por tema («30 farm & ranch builds, ready to weld», «Build Your Own Sauna — 30 Complete Plans», prensa de taller 20 t, dobladora de tubo, forja, cama Murphy, camper van, remolques); incluye ads en español (USD) para hispanos de US. Marca, no persona; precio no visible.
+- **Por qué es ganador:** cohorte 7+ ≥26 / 182 activos (piso: lo visto con limit 50; 98 activos en GB) · ≥10 fechas de creación (11-18 → 12-16), ad más viejo ~27 d, más nuevo <1 d → operador vivo con ola diaria · USD · un solo page_id · molde multi-SKU «un plano por ad».
+- **Qué hacer:** modelar el molde «biblioteca de planos de soldadura/taller + bundle de 30» para US/GB (destino directo); llevarlo a DE/FR/IT (Schweißpläne, plans de soudure, progetti saldatura) cruzando con `planos-metalisteria-pdf` (EU); ángulo: «construí vos lo que cuesta $3-6 mil» (ahorro + vender lo que fabricás).
+- **Ads Library:** [US](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=1291119130753272&media_type=all) · [GB](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=GB&view_all_page_id=1291119130753272&media_type=all)
+- **Landing:** no disponible por API (sin URL en el copy); verificar en la PC (PDF vs. kit físico, precio, escalera, si la oferta es un bundle único o por SKU).
+- Score n/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API, snapshot no verificado desde la nube).
+
+**Señales del día EN (2026-12-16 tarde, B perforar planos-carpinteria-en):** Xapima WoodWorking Plans 1486638434537840 8/12 (solo 2 fechas de creación: 12-07 y 12-14; no pasa zombi; «100+ projects», bundle USD/GBP) · Walter Smith (shed «$10,000 Shed for $37», 2 páginas 102076182452995 y 111758645166652) 0 cohorte, todo <1,5 d, nombre propio = posible persona · Build Your Own Furniture 1360112167190396 2 ads <1,5 d · Woodworking with jimmy 915880384944308 3 ads (~10 d), Matthew Peech 103404521622928 persona · Creek and Chisel ya con tarjeta (12-10) · Vetoki/DIY Furniture Plans/Teds Woodworking: «16,000 plans» tipo Ted, BRL/INR, ruido · DDS Books Club 662961020235574 lead magnet gratis.
+
 ### 🎯 Patrones crochet novelty en PDF «HookieNest» (Grump Hat, Dino Parade, Nativity, coasters navideños) — HookieNest US/GB · `patrones-crochet-en` · 2026-12-16 mañana · sesión EN
 - **Qué es:** patrones de crochet de temporada/novelty, uno por ad («Crochet the Grump Hat for Your Cat», «Christmas Hat Patterns for Granddogs», «Dino Parade», «Build Your Crochet Nativity»); formato PDF presumible, precio no visible; marca, no persona.
 - **Por qué es ganador:** cohorte 7+ 11 / 15 activos (15 = total completo) · 9 fechas de creación (11-03 a 12-15), ad más viejo ~43 d, más nuevo ~1 d → operador vivo · USD · un solo operador · mismo molde que Crochet Forge (tarjeta 12-14).
