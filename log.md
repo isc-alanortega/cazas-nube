@@ -207,3 +207,5 @@
 ## [2026-12-16] caza-auto | ES C operadores → 0 candidatos a bandeja
 
 ## [2026-12-16] caza-auto | EN B planos-carpinteria-en (tarde) → 1 candidato a bandeja
+
+## [2026-12-16] caza-auto | EU B concursos-docentes-mapas-it (tarde) → 1 candidato a bandeja

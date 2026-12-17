@@ -420,6 +420,19 @@ EN 2026-11-24 (tarde): nada que pase la vara; se barrió printable planner, inst
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «200 Mappe Concettuali di Infermieristica» (mapas conceptuales de enfermería) — Martina Rossi IT · `mappe-infermieristica-it` · 2026-12-16 tarde · sesión EU
+- **Qué es:** pack de mapas conceptuales de enfermería para estudiantes/concursos (título «200 Mappe Concettuali di Infermieristica»); formato (PDF) y precio sin confirmar (ads en USD).
+- **Por qué es ganador:** IT cohorte 7+ **≥50/66 activos** (piso: 50 devueltos, todos 7+ d; 38 mencionan «mappe» en el copy), 3 lotes de creación (≈41 d, ≈19 d, ≈15 d) y ads de los últimos 30 d → operador vivo; mismo molde que Mappe per Concorsi (BRL) y la red «La Mappa X 2027» (USD) en IT. Página con nombre de persona pero sin cara visible por API (¿marca personal?). Longevidad por API, snapshot no verificado desde la nube.
+- **Qué hacer:** modelar «N mappe concettuali por carrera/concurso» · destino DE (Pflege), FR (IFSI/infirmier) y PT (enfermagem), después US/GB · ángulo «ripassa la materia in mappe».
+- **Ads Library:** IT https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&view_all_page_id=782531528270117
+- **Landing:** embudo no verificado desde la nube (sin URL en el copy): verificar en la PC antes de decidir; confirmar PDF vs app y si la oferta de los ads «Ultima occasione»/«SCARICA ORA» es la misma.
+- Score 3/4 · Evidencia: API; snapshot y embudo no verificados desde la nube · Decisión: —
+
+**Señales del día EU (2026-12-16 tarde, B perforar concursos-docentes-mapas-it):**
+- Mappe per Concorsi IT 729140170291003 (ya tarjeta 12-14): 10/47 con 7+ d (ASMEL, Magistrato tributario, SNA) + ola ≈37 ads <3 d (docenti 153 mappe, dirigenti, vice ispettori, infermieri) · Concorsi in Mappe 1474750579036389 (ya tarjeta 12-09): ACTIVE por page_id da 0 y con ALL los 50 más nuevos son <7 d; re-medir.
+- Red «La Mappa <concorso> 2027» (USD): Docenti 0/16, Assistente ASL 0/11, Vice Ispettori Polizia ≈2/11, todo <4 d · Natasha Miller 6/7 (+120 mappe +app, ¿app?) · Bibi Academy 14 ads ≈4 d.
+- FR: Luna di Cromo CRPE (17 € sin abono) 6 ads de un lote ≈15 d · DE y PT: cero con ALL.
+
 ### 🎯 Sesiones de entrenamiento de fútbol listas («650 esercizi da 19,90 €», «Oltre 500 sedute pronte da 9,90 €») — Allenamenti Calcio Pronti IT · `entrenamientos-futbol-it` · 2026-12-16 mañana · sesión EU
 - **Qué es:** biblioteca de sesiones y ejercicios de entrenamiento de fútbol juvenil ya escritos (Piccoli Amici, Esordienti, Juniores; «10 temi, una progressione per ogni età»); precio piso en el título del ad (desde 9,90 € / 19,90 €), formato (PDF) sin confirmar.
 - **Por qué es ganador:** IT cohorte 7+ **21/51 activos**, ≥8 fechas de creación, ad más viejo ~32 d, ads creados 12-15 → operador vivo; mismo texto «Solo oggi da 9,90 €» replicado en decenas de ads (tests de creativo). Página sin cara ni nombre de persona. Longevidad por API, snapshot no verificado desde la nube.
