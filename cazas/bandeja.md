@@ -1299,6 +1299,30 @@ BR 2026-11-25: nada que pase la vara; se barrió guia prático pdf, planilha pro
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Guías/manuales PDF «a S/8» (Habla más lento, Gestión del Tiempo, Domina tus finanzas, Pensar como Abogado) — Apex Latino PE · `guias-pdf-s8-habilidades-pe` (nodo nuevo; hallado por huella) · 2026-12-17 · sesión ES
+- **Qué es:** catálogo de guías/manuales PDF de habilidades (oratoria, tiempo, finanzas, mentalidad, lectura, pensamiento jurídico), un título por producto, a precio piso S/ 8 («Guía digital a S/8», «Manual PDF… Hoy S/8»); formato PDF dicho en el copy, entrega y landing no legibles.
+- **Por qué es ganador:** cohorte 7+ de **≥15 / ≥65 activos** (piso; est. 110) en un solo page_id 764341140091396 · 12 fechas de creación, más viejo ~22 d, más nuevo ~0 d (operador vivo) · página de marca sin persona · solo PEN.
+- **Qué hacer:** modelar «biblioteca de guías PDF de habilidades a precio de entrada (≈ US$ 2-3), un ángulo por producto» · fuente ES (PE) → destino US/GB (soft-skills/productivity PDF guides), DE/FR/IT/PT en lengua local; ángulo: «Habla más lento. Impacta más.», «Domina tus finanzas paso a paso».
+- **Ads Library:** PE https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=PE&view_all_page_id=764341140091396
+- **Landing:** no verificada desde la nube (la API no trae URL); verificar en la PC producto, formato (PDF), precio real y entrega.
+- Score n/4 (escalera n/e) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API).
+
+### 🎯 Guías y manuales prácticos técnicos (tableros eléctricos, motores y variadores, subestaciones, ecografía, geología de mina) — TodoAprende MX · `guias-manuales-tecnicos-multi-es` (nodo nuevo; hallado por huella) · 2026-12-17 · sesión ES
+- **Qué es:** fábrica de guías/manuales «prácticos» por oficio técnico (eléctrico industrial, mantenimiento de transformadores, ecografía, geología de mina); formato probable PDF y precio no legibles por API (MXN).
+- **Por qué es ganador:** cohorte 7+ de **≥51 / ≥57 activos** (piso; est. 209) en un solo page_id 1393907173802691 · 5 fechas de creación (11-21 a 12-16), más viejo ~26 d, más nuevo ~0,8 d (operador vivo) · página de marca sin persona · muchos ads con título vacío.
+- **Qué hacer:** modelar «guía práctica por oficio técnico» empezando por el SKU eléctrico (tableros, motores/variadores) · fuente ES (MX) → destino DE/IT/FR/PT (guías de electricidad/mantenimiento industrial; ver nodo `guias-electricistas-rtiebt-pt`) y US/GB (practical field guides); ⚠ multi-nicho: elegir un SKU y confirmar cuál empuja la cohorte con `search_terms` por título.
+- **Ads Library:** MX https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=MX&view_all_page_id=1393907173802691
+- **Landing:** no verificada desde la nube (la API no trae URL); verificar en la PC producto, formato (PDF), precio real y entrega.
+- Score n/4 (escalera n/e) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API).
+
+Señales del día ES (12-17 mañana, A huella):
+- PlantillasPremium 706886615847222: 23/44, 9 fechas, ~32 d («+750 moldes navideños + 8 bonos», «+500.000 diseños para imprimir»); pasa la vara pero el mecanismo es el objeto (moldes/corte) y el tope de 2 tarjetas ya estaba cubierto; hermana Plantillas Premium 1434763969725651 10/39 (corte láser/STL).
+- Ratio Studio 1227357643798350 (guías de derecho, est. 731 ads) y Aprende Fácil 1242519118946920 (kits multi-nicho, est. 80): lotes <3 d, cohorte 0; re-medir ~12-24.
+- Art & Colors 1031958186676508 11/11 «RECÍBELO GRATIS HOY» (oferta ilegible) y Todo Notes 112236113884583 12/12 en una sola fecha: no pasan gate/zombi.
+- Kit Dinámicas Grupales Pro 1506112812574907 10/10 («Kit del Líder Juvenil», pago contra entrega): roza religión, fuera.
+
 ### 🎯 Packs de práctica Python + SQL («Python + SQL por menos que un combo», «Pack Python y SQL: 6 libros en PDF») — Tienda del Estudiante + Biblioteca Tech ES · `ejercicios-resueltos-programacion-es` · 2026-12-16 · sesión ES
 - **Qué es:** pack digital de práctica para aprender Python y SQL desde cero («Llegá al examen con práctica», «Menos tutoriales, más código», «Python y SQL en 623 páginas», «6 libros en PDF», «Mirá el pack por dentro»); formato libros/PDF (Biblioteca Tech lo dice en el título), precio no legible por API (USD; voseo rioplatense).
 - **Por qué es ganador:** Tienda del Estudiante 1263858686820875 cohorte 7+ de **17 / 21 activos** (≥8 fechas de creación, más viejo ~34,6 d, más nuevo ~1,3 d = operador vivo); Biblioteca Tech 1319949494544843 **10 / 10 activos** (3 fechas, más viejo ~20,5 d, última tanda ~9,6 d; piso justo en la vara); mismo molde y mismos títulos («Llegá al examen con práctica»; VentaLab 1287178354487410 lo corrió en 12-08 y hoy tiene 0 activos) = 2 operadores activos con la misma oferta, no se suman.
