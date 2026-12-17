@@ -217,3 +217,5 @@
 ## [2026-12-17] caza-auto | EN A huella → 2 candidatos a bandeja
 
 ## [2026-12-17] caza-auto | EU B perforar guias-electricistas-rtiebt-pt → 1 candidato a bandeja
+
+## [2026-12-17] caza-auto | BR C operadores señales-br → 0 candidatos a bandeja

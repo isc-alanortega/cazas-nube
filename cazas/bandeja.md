@@ -958,6 +958,8 @@ EU 2026-11-27 tarde (B haccp-restauracion): nada que pase la vara; se barrió HA
 - Crearis Digital (1111358908733137): 173 ads IT / 46 FR lanzados en <3 días, serie «X Illustré»; re-medir en 7 días.
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
+BR 2026-12-17 (mañana, C operadores): nada que pase la vara; se re-midieron 14 page_ids (Coordenação Pronta 0/50 reseteada, Manual do Conserto apagada, Felipe Resumão y Marcelomapas 0/50 piso por ola de 12-16/17, resto ya tarjeta) y 4 huellas (mapas mentais pdf, guia prático pdf, planilha pronta, material digital).
+
 ### 🎯 Apostilas PDF por concurso a R$ 19,90 (PM-SP, TJ-SP, TRT-4, IBGE, Banestes, SES-DF) — Felipe Resumão BR · `apostilas-concurso-municipal-br` · 2026-12-16 tarde · sesión BR
 - **Qué es:** una apostila (PDF) por concurso y cargo, «Apostila Completa PMESP: R$ 19,90» (284 págs, 20 capítulos, redação-modelo, gabarito comentado, TAF), TJ-SP Escrevente/Oficial, TRT-4, IBGE, Banestes, PRF y ola SES-DF por cargo de salud; ángulo «veja por dentro / não é genérica, é da PM-SP».
 - **Por qué es ganador:** BR cohorte 7+ de ≥30 / 35 solo en el corte «PMESP» (≥12 más en «TJ-SP»; la página tiene est. 1.397 activos → piso) · un solo page_id · ≥12 fechas de creación, ads de ~44 d a hoy → operador vivo · un SKU nuevo por concurso/cargo, molde fábrica.
