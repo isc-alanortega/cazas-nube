@@ -25,6 +25,26 @@ histórico.
 ## Pendientes de revisión
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
+### 🎯 Packs mensuales de actividades imprimibles preescolar/SEL «Planning Playtime» — Planning Playtime US/GB · `actividades-preescolar-imprimibles-en` · 2026-12-17 mañana · sesión EN
+- **Qué es:** packs imprimibles «All 12 Months Done for You», «January Activities (Save 80 %)», «SEL Done For You!» para docentes/padres de preescolar; marca (no persona), USD; precio no visible.
+- **Por qué es ganador:** cohorte 7+ 21 / 37 activos (un page_id, sin piso) · 7 fechas de creación distintas · 24 ads creados en los últimos 30 d → operador vivo y escalonando · embudo no verificado.
+- **Qué hacer:** modelar «año completo hecho por mes» + oferta por mes con descuento 80 % para US/GB (destino directo); llevarlo a DE/FR/IT/PT (Kita/maternelle/scuola infanzia, mes a mes); ángulo: «el año listo, vos solo imprimís».
+- **Ads Library:** [US](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=118807798323655&media_type=all) · [GB](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=GB&view_all_page_id=118807798323655&media_type=all)
+- **Landing:** no disponible por API (sin URL en el copy); verificar en la PC (PDF vs. suscripción, precio, escalera).
+- Score n/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API, snapshot no verificado desde la nube).
+
+### 🎯 Patrones de crochet en PDF «The Daily Stitch» (ponchos, chales, cardigans) — The Daily Stitch Crochet Patterns (antes «Ann lune») US/GB · `patrones-crochet-en` · 2026-12-17 mañana · sesión EN
+- **Qué es:** patrones de crochet descargables (chal de encaje, poncho, cardigan con capucha); creativos «Make Your Own…», «Crochet Your Next Favorite Poncho»; sin cara visible por títulos; precio no visible.
+- **Por qué es ganador:** cohorte 7+ 12 / 33 activos (sin piso) · 18 fechas de creación distintas, ads desde ~sep (≈ 3 meses; 26 creados en 30 d) · mismo page_id renombrado → operador sostenido · embudo no verificado. Misma oferta, otro operador con cohorte 7+ 11 / 15: Avelune Crochet Patterns 1340471299145221 («Instant PDF Crochet Pattern», 5 fechas, 7 ads en 30 d).
+- **Qué hacer:** modelar patrón único por ad con ángulo «hacé vos lo que se ve en el reel» (US/GB destino directo); llevarlo a DE/FR/IT/PT (Häkelanleitung/modèle crochet PDF); ya hay tarjetas hermanas (Crochet Forge, HookieNest): decidir si el molde crochet vale un producto.
+- **Ads Library:** [US](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=1169259376275616&media_type=all) · [GB](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=GB&view_all_page_id=1169259376275616&media_type=all) · Avelune [US](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=1340471299145221&media_type=all)
+- **Landing:** no disponible por API; verificar en la PC (precio, si es Etsy/Payhip, escalera). La cuenta factura en VND (moneda de la cuenta, no del mercado).
+- Score n/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API, snapshot no verificado desde la nube).
+
+**Señales del día EN (2026-12-17 mañana, A huella):** Stitch Well 684792994717005 27/50 piso (patrones PDF costura/quilt/bolsos) pero solo 2 fechas de creación → no pasa zombi; re-medir ~12-21 · Doll Closet Studio 1398878209983264 9/18 (patrón muñeca PDF, a 1 de la vara) · Prepia 692616273939733 17/50 piso (exam prep, ¿SaaS?, sin verificar) · Soul Made Press 290857440783698 6/25 (planner witchy/tarot, roza religión: se ignora) · Thaís Alves BR 1171094152763111 5/9 (mapas visuales BRL, fuente) · red «libros ilustrados por oficio» Studio Facile 1272162682644374, Drawnleaf 1324183297455293, Skillsheet Books 1547865888403227 (cientos de ads, ad más viejo 6,7 d; re-medir ~12-19) · Notorio Media 1261298507061288 0/50 piso (Sewing Pattern Vault 723, packs imprimibles multi-SKU, 2 fechas) · Patch Heart, Mary Annette, Olivia Davies (patrones costura/crochet/bolsos) 0 cohorte, <8 d · Payday Pots 0/50 · leads sin medir: Rebecca Collins 1448827048309048, Elizabeth Bilbao 1481260275075784 (plan de entrenamiento), Emily Carter 1415716891635008 (budget planner 2027 $9.99).
+
 ### 🎯 Planos de soldadura/taller y construcción DIY en PDF «Creativo Digital» (30 builds granja y rancho, sauna 30 planos, prensa 20 t, cama plegable, remolques) — Creativo Digital US/GB · `planos-carpinteria-en` · 2026-12-16 tarde · sesión EN
 - **Qué es:** bundles de planos descargables por tema («30 farm & ranch builds, ready to weld», «Build Your Own Sauna — 30 Complete Plans», prensa de taller 20 t, dobladora de tubo, forja, cama Murphy, camper van, remolques); incluye ads en español (USD) para hispanos de US. Marca, no persona; precio no visible.
 - **Por qué es ganador:** cohorte 7+ ≥26 / 182 activos (piso: lo visto con limit 50; 98 activos en GB) · ≥10 fechas de creación (11-18 → 12-16), ad más viejo ~27 d, más nuevo <1 d → operador vivo con ola diaria · USD · un solo page_id · molde multi-SKU «un plano por ad».
