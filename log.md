@@ -231,3 +231,4 @@
 ## [2026-12-18] caza-auto | EU C operadores señales-EU → 1 candidatos a bandeja
 
 ## [2026-12-18] caza-auto | BR A huella → 1 candidato a bandeja
+## [2026-12-18] caza-auto | ES B perforar ejercicios-resueltos-ingenieria-es → 1 candidato a bandeja

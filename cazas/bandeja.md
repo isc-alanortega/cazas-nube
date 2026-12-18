@@ -1364,6 +1364,20 @@ BR 2026-11-25: nada que pase la vara; se barrió guia prático pdf, planilha pro
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «192 guías para resolver circuitos y cálculos» (⭐4.9/5, +300 valoraciones) — Lena Braun ES (9 países) · `ejercicios-resueltos-ingenieria-es` · 2026-12-18 · sesión ES
+- **Qué es:** colección de guías de circuitos eléctricos y cálculos resueltos para estudiante/técnico (SKU de una página que también vende «250 mapas visuales de ingeniería mecánica» y fichas de electrónica); formato probable PDF, precio y entrega no legibles por API (USD).
+- **Por qué es ganador:** cohorte 7+ de **≥29 / 78 activos** (piso: tope de 50 devueltos) en un solo page_id 1369177336283007 · lotes de 12-03, 12-07/08 y 12-09 aún vivos (9,8-14,7 d) y reposición hasta 12-16 (operador vivo, ≥4 fechas) · mismo título repetido ≥29 veces (duplicación) · corre en los 9 países (74-78 activos en cada uno) · antes (12-02/12-08) su cohorte era 0: sobrevivió la ola.
+- **Qué hacer:** modelar «guías de circuitos y cálculos eléctricos con problemas resueltos» (un PDF por tema, prueba social de valoraciones en el título) · fuente ES → destino US/GB (`circuit analysis solved problems pdf` = 0 ACTIVE; ALL sin mirar) y DE/FR/IT/PT en lengua local (`Elektrotechnik Aufgaben Lösungen PDF` DE = 0 ACTIVE); ángulo: «N guías para resolver circuitos y cálculos» + estrellas. ⚠ nombre de persona como página (¿marca personal? sin cara en los títulos) y multi-SKU: confirmar en la PC que el SKU circuitos es el que vende.
+- **Ads Library:** MX https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=MX&view_all_page_id=1369177336283007&search_type=page&media_type=all
+- **Landing:** no verificada desde la nube (la API no trae URL); verificar en la PC producto, formato (PDF o app), precio real, entrega y si hay rostro en el creativo.
+- Score ≥1/4 (duplicación; longevidad ≤14,7 d y volumen <50 no suman; hueco de arbitraje sin confirmar con ALL) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API).
+
+**Señales del día ES (12-18 mañana, B ejercicios-resueltos-ingenieria-es):**
+- Guías Expertas Aprendia 1347816741752269 (ya tarjeta 12-07): 131 activos, los 50 más nuevos <5,4 d (cohorte 0 visible: ola de hoy); red Aprendia sigue regenerando (Aprende Hoy, Aprende Rápido, Aprende Profesional, Guías Técnicas Aprendia: «54 fichas»/«100 ejercicios resueltos» por tema).
+- CMDigital 962417550298160 (USD): 87 activos, todos <7 d, multi-SKU («6 tomos + 5 bonos» agro/hidráulica/GPS, docentes 2027, PLC): re-medir ~12-24 con `search_terms` por SKU.
+- Ingenieros Prácticos 1583692338151950: 3 ads <3 d («OBTÉN LA OFERTA», sin oferta legible); Mentoría Global 957547620766738 «INGENIERÍA TOTAL» ola <1 d (ya señalada).
+
 ### 🎯 Fichas ilustradas «50-54 fichas + 100 ejercicios resueltos» por oficio/carrera (red Aprendia, páginas hermanas) — I learned: personalized guides - aprendia · Aprendia: Guías Oficiales MX · `fichas-red-aprendia-es` · 2026-12-17 · sesión ES
 - **Qué es:** PDFs de «50-54 fichas ilustradas paso a paso» y «100 ejercicios resueltos» por oficio o carrera (letreros luminosos, motores fuera de borda, bodega, mantenimiento, genética forense, reumatología, vía férrea, poda e injerto, plantillas recortables de matemática); un SKU por tema, MXN; precio y entrega no legibles.
 - **Por qué es ganador:** cohorte 7+ de **50/50 (piso; est. 80 activos)** en 1245440148660635 (~61 d, ≥25 fechas, más nuevo ~18 d) y **47/50 (piso; est. 150)** en 1453826204471738 (~50 d, 3 ads de ~2,7 d) · dos page_ids distintos pasan la vara solos · páginas de marca sin persona · misma oferta que `fichas-paso-a-paso-aprendia-es` (tarjeta 12-07): la red es un solo operador con ≥6 fanpages.
