@@ -997,6 +997,15 @@ EU 2026-11-27 tarde (B haccp-restauracion): nada que pase la vara; se barrió HA
 - Crearis Digital (1111358908733137): 173 ads IT / 46 FR lanzados en <3 días, serie «X Illustré»; re-medir en 7 días.
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
+### 🎯 Guías PDF de artesanía «N modelos por R$ 10» (miçangas, macramé, biscuit, topos de bolo, pulseiras) — Universo do Artesanato BR · `artesanato-pdf-br` · 2026-12-18 mañana · sesión BR
+- **Qué es:** serie de guías PDF «50/100 modelos» por manualidad a R$ 10 (100 Flores em Miçangas, 50 Topos de Bolo, 100 Pulseiras, 50 Cortinas/Luminárias em Macramê, 50 Bonequinhas em Biscuit); ángulo «R$ 0,10 por gráfico»; entrega y formato no legibles por API.
+- **Por qué es ganador:** BR cohorte 7+ de 31 / 50 activos (piso; est. 64) · un solo page_id · 4 fechas de creación (12-09 a 12-17), ad más nuevo 12-18 → operador vivo · molde fábrica (un SKU y un lote de ads por manualidad) · nombre de marca, no persona.
+- **Qué hacer:** abrir landing y snapshot en la PC: ¿PDF de patrones/gráficos?, ¿precio real, upsell? Si es modelable: «N patrones/modelos de manualidad en PDF» a precio piso → DE/FR/IT/PT (Perlen, macramé, Tortenaufsätze) y después US/GB (beading/macrame pattern packs).
+- **Ads Library por país:** BR https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1386386524558378
+- **Landing:** no verificada desde la nube (sin URL en el copy).
+- **Score:** cohorte 31/50 piso (cohorte de un lote del 12-09, luego lotes 12-15/16/17) · longevidad ~9 d por API · escalera n/e · sin marca personal aparente · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube.
+- **Señales del día BR (2026-12-18 mañana, A huella):** Te Ensinando Hoje 1029427716910089 17/37 (9 fechas desde 11-25, título único «Clique em SAIBA MAIS», producto no identificable; mirar snapshot en la PC) · Pedagogia Brincante 111537165215433 12/23 (cartas pedagógicas, un lote 12-10/11, semi-persona) · Planner Anti Tdah 1479742695213103 9/30 (7 fechas; ojo borde neurokids) · Central Mecânica 22/44 (curso, ya anotada) · ArqViva Projetos 1398260026704124 0/50 piso (66 est.; proyectos de móveis de gesso; re-medir) · olas <7 d a re-medir ~12-26: Chaveiros de Amigurumi, Marina Educadora (106 modelos coordenação 2027), Nexo de Aula 0/36, Quem Mentiu? (R$37), Currículo Que Passa.
 ### 🎯 «100 Cartões de Enfermagem / Radiologia para consultar em 3 segundos» — Tia Juliana BR · `enfermagem-audio-revisoes-br` · 2026-12-17 tarde · sesión BR
 - **Qué es:** pack de 100 cartões (tarjetas de consulta rápida) de enfermería, con variante «100 Cartões de Radiologia»; ángulo «consultar em 3 segundos» en el puesto de trabajo (no solo concurso); formato y precio no legibles por API.
 - **Por qué es ganador:** BR cohorte 7+ de 39 / 49 activos (n<50, conteo completo) · un solo page_id · 11 fechas de creación, ads de ~40 d (11-07) a hoy → operador vivo · mismo molde en 2 profesiones (enfermería → radiología) = fábrica de SKUs.
