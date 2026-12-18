@@ -1338,6 +1338,20 @@ BR 2026-11-25: nada que pase la vara; se barrió guia prático pdf, planilha pro
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Fichas ilustradas «50-54 fichas + 100 ejercicios resueltos» por oficio/carrera (red Aprendia, páginas hermanas) — I learned: personalized guides - aprendia · Aprendia: Guías Oficiales MX · `fichas-red-aprendia-es` · 2026-12-17 · sesión ES
+- **Qué es:** PDFs de «50-54 fichas ilustradas paso a paso» y «100 ejercicios resueltos» por oficio o carrera (letreros luminosos, motores fuera de borda, bodega, mantenimiento, genética forense, reumatología, vía férrea, poda e injerto, plantillas recortables de matemática); un SKU por tema, MXN; precio y entrega no legibles.
+- **Por qué es ganador:** cohorte 7+ de **50/50 (piso; est. 80 activos)** en 1245440148660635 (~61 d, ≥25 fechas, más nuevo ~18 d) y **47/50 (piso; est. 150)** en 1453826204471738 (~50 d, 3 ads de ~2,7 d) · dos page_ids distintos pasan la vara solos · páginas de marca sin persona · misma oferta que `fichas-paso-a-paso-aprendia-es` (tarjeta 12-07): la red es un solo operador con ≥6 fanpages.
+- **Qué hacer:** modelar «biblioteca de fichas visuales por oficio, un SKU por tema, 50 fichas + 100 ejercicios resueltos» · fuente ES (MX) → destino US/GB (trade/skills visual cheat-sheet packs), DE/FR/IT/PT en lengua local; ángulo: «N fichas para explorar X», «del síntoma/diseño al diagnóstico».
+- **Ads Library:** MX https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=MX&view_all_page_id=1245440148660635 · MX https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=MX&view_all_page_id=1453826204471738
+- **Landing:** no verificada desde la nube (la API no trae URL); verificar en la PC formato, precio y entrega, y si es el mismo operador de Guías Paso a Paso Aprendia.
+- Score 3/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API, snapshot no verificado desde la nube).
+
+**Señales del día ES (tarde):**
+- Aprende Fácil 1242519118946920 (USD; Guía de Iluminación Escénica MX/CO, NSR-10, Kit Contable Práctico, Endoscopia, Enfermería UCI, Trámites Migratorios): 87 activos, 0/50 en cohorte (ola ~3 d); re-medir ~12-24.
+- Guias profesionales Aprendia 1322875314251329: 457 activos, todo <1 d; Aprende con Guias Profesionales sigue regenerando a diario (0 cohorte).
+- Caja del Terapeuta / Maestría del Terapeuta (+250 herramientas, +500 cartas sistémicas, BRL/USD): ola <1 d, 0 cohorte; Brújula Semio (150 mapas Semiología $17.990) 0/4.
+
 ### 🎯 Guías/manuales PDF «a S/8» (Habla más lento, Gestión del Tiempo, Domina tus finanzas, Pensar como Abogado) — Apex Latino PE · `guias-pdf-s8-habilidades-pe` (nodo nuevo; hallado por huella) · 2026-12-17 · sesión ES
 - **Qué es:** catálogo de guías/manuales PDF de habilidades (oratoria, tiempo, finanzas, mentalidad, lectura, pensamiento jurídico), un título por producto, a precio piso S/ 8 («Guía digital a S/8», «Manual PDF… Hoy S/8»); formato PDF dicho en el copy, entrega y landing no legibles.
 - **Por qué es ganador:** cohorte 7+ de **≥15 / ≥65 activos** (piso; est. 110) en un solo page_id 764341140091396 · 12 fechas de creación, más viejo ~22 d, más nuevo ~0 d (operador vivo) · página de marca sin persona · solo PEN.
