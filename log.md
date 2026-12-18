@@ -227,3 +227,4 @@
 
 ## [2026-12-17] caza-auto | BR B perforar enfermagem-audio-revisoes-br (tarde) → 2 candidatos a bandeja
 ## [2026-12-17] caza-auto | ES B fichas-red-aprendia-es (tarde) → 1 candidato a bandeja
+## [2026-12-18] caza-auto | EN B perforar fichas-psicopatologia-pdf → 0 candidatos a bandeja
