@@ -451,6 +451,22 @@ EN 2026-11-24 (tarde): nada que pase la vara; se barrió printable planner, inst
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «Obtenir le kit 🖨️» (kit imprimible de terapia creativa para psicólogos) — Psy.creativetherapy FR · `kits-sesiones-profesionales-pdf` · 2026-12-18 · sesión EU
+- **Qué es:** kit imprimible de material de terapia creativa para psicólogos/terapeutas (CTA «Obtenir le kit 🖨️», variante EN «Get Instant Access» en la misma página); 13 ads activos con el mismo texto; precio, formato exacto y contenido sin confirmar (ads en USD).
+- **Por qué es ganador:** FR cohorte 7+ **10/13 activos** (9 del lote de 11-26 ≈ 22 d + 1 de 12-11; ads nuevos 12-11, 12-12 y 12-15 → operador vivo; 3 fechas de creación) · hermana IT «Psi Terapia Creativa It» 1435074049690324 con 4/12 (molde copiado, no pasa) · vara cumplida por el mínimo y con un solo lote de creativo: cohorte frágil · nombre de marca sin cara por API.
+- **Qué hacer:** modelar el kit imprimible por herramienta/técnica para psicólogos como PDF barato · destino **DE**, **PT** y **IT** (hueco; IT apenas arrancó) y luego US/GB · fuente FR · ángulo «material listo para la sesión del lunes».
+- **Ads Library:** FR https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=FR&view_all_page_id=1419550437915304
+- **Landing:** embudo no verificado desde la nube (sin URL en el copy): verificar en la PC precio, formato (PDF) y contenido del kit antes de decidir.
+- Score 2/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API).
+
+**Señales del día EU (2026-12-18, C operadores re-medición):**
+- Klarbedacht DE 1441807579016268: 9/25 (los 16 ads nuevos son del 12-16, <3 d), una por debajo de la vara; el lote entra en cohorte ~12-23, re-medir 12-23/24 · La Cartella di Famiglia IT 1457693240759237: 7 ads <1 d, re-medir ~12-24.
+- Grafetta 1519501427902439 (multi-SKU ilustrados «+ 2 livros»): PT 9/33 (Licença de Utilização + Herança, lotes de 12-06 y 12-09), FR 5/10 (copropriété, lote 12-04); lotes de 12-14/15 (Quando Morre um Familiar, Casamento Civil, Arrendar, Registo Predial, Usufruto) entran en cohorte ~12-22 → PT debería pasar de 10, re-medir 12-22/23.
+- Digital Guides PT 1364466800085331 (ya tarjeta 12-09): ≥22/50 piso (de ≥24); Guide Digitali IT 1426641303864879 (clon IT): 5/23, 13 ads de 12-13 entran ~12-20 → re-medir 12-20/21.
+- MedicinaPractica 1379914801873289 (ECG FR/DE): ACTIVE 0 en FR/DE/IT/PT hoy (ALL 59: 19 con 7+ d) → apagada, cementerio · Dean Huxley PT 1455217380999871 ACTIVE 0 (kit contable, cementerio) · Sophia Patterns DE 107597895153082 5 ads (crochet, cohorte <10; ads de 11-27) · Furgo Libre IT 1405313469331346 2 activos.
+- Lucas Ferreyra 1483490744846599 FR/DE (patrones mascotas): 10 ads, todos <3 d, re-medir ~12-23.
+
 ### 🎯 «103 cartamodelli per cani e gatti» (patrones PDF imprimibles de ropa para perros y gatos) — Marcela's Custom Patterns IT · `patrones-mascotas-fr` · 2026-12-17 tarde · sesión EU
 - **Qué es:** pack de patrones de costura imprimibles (PDF, tallas XXS-5XL, «Stampa. Taglia. Cuci. Regala.») para ropa de perro y gato; el título del ad dice «103 cartamodelli per cani e gatti» y el CTA «SCARICA ORA» (descarga); precio y checkout sin confirmar (ads en USD).
 - **Por qué es ganador:** IT cohorte 7+ **24/40 activos** (5 fechas de creación distintas: ≈21 d, ≈16 d, ≈13 d, ≈9 d y ≈7 d; ads de los últimos 30 d → operador vivo) · el molde está clonado en DE («103 Schnittmuster für Hund & Katze» — Das Haustiermode-Business, Pfotenschnitt), FR (Vergessenes Wissen «Patrons par mesures, pas par race», Chloé Mercier «Kit Couture Boules de Poils +100 patrons») y PT (Camila Medeiros), pero esos clones hoy están apagados o <7 d → IT es el único con cohorte ≥10 · Página con nombre de persona sin cara visible por API (¿marca personal? mirar en la PC).
