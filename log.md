@@ -222,3 +222,5 @@
 ## [2026-12-17] caza-auto | ES A huella → 2 candidatos a bandeja
 
 ## [2026-12-17] caza-auto | EN B notas-clinicas-plantillas-en (tarde) → 1 candidato a bandeja
+
+## [2026-12-17] caza-auto | EU B patrones-mascotas-fr (tarde) → 1 candidatos a bandeja

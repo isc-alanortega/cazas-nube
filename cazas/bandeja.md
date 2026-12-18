@@ -450,6 +450,18 @@ EN 2026-11-24 (tarde): nada que pase la vara; se barrió printable planner, inst
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «103 cartamodelli per cani e gatti» (patrones PDF imprimibles de ropa para perros y gatos) — Marcela's Custom Patterns IT · `patrones-mascotas-fr` · 2026-12-17 tarde · sesión EU
+- **Qué es:** pack de patrones de costura imprimibles (PDF, tallas XXS-5XL, «Stampa. Taglia. Cuci. Regala.») para ropa de perro y gato; el título del ad dice «103 cartamodelli per cani e gatti» y el CTA «SCARICA ORA» (descarga); precio y checkout sin confirmar (ads en USD).
+- **Por qué es ganador:** IT cohorte 7+ **24/40 activos** (5 fechas de creación distintas: ≈21 d, ≈16 d, ≈13 d, ≈9 d y ≈7 d; ads de los últimos 30 d → operador vivo) · el molde está clonado en DE («103 Schnittmuster für Hund & Katze» — Das Haustiermode-Business, Pfotenschnitt), FR (Vergessenes Wissen «Patrons par mesures, pas par race», Chloé Mercier «Kit Couture Boules de Poils +100 patrons») y PT (Camila Medeiros), pero esos clones hoy están apagados o <7 d → IT es el único con cohorte ≥10 · Página con nombre de persona sin cara visible por API (¿marca personal? mirar en la PC).
+- **Qué hacer:** modelar el pack «N patrones por medidas, no por raza» como PDF barato · destino **DE** y **FR** (clones propios sin cohorte sostenida: hueco) y luego US/GB; fuente IT · ángulo «imprimí el viernes, se lo ponés el domingo».
+- **Ads Library:** IT https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&view_all_page_id=820219877845515
+- **Landing:** embudo no verificado desde la nube (sin URL en el copy): verificar en la PC precio, formato PDF y si hay cara antes de decidir.
+- Score 3/4 · Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API) · Decisión: —
+
+**Señales del día EU (2026-12-17 tarde, B perforar patrones-mascotas-fr):**
+- Das Haustiermode-Business DE 1535677056285745 y Pfotenschnitt DE 1567687659755436 / 1339803962559625: 0 activos hoy (con ALL: ≈25 y ≈12 ads de 12-02 a 12-12 del mismo molde «103 Schnittmuster»), cementerio · Vergessenes Wissen FR 1384428914763775 ACTIVE 0 (10 ads 7+ d en ALL, apagados).
+- Lucas Ferreyra 1483490744846599 FR/DE: clon vivo del molde, ≥7 ads de 12-15 (<2 d), re-medir ~12-23 · Chloé Mercier FR 1451348058071557 7 ads ≈4 d, Evolução Plena IT 1547639911757297 5 ads ≈5,5 d, Cartamodelli Pet Italia IT 1452339207970549 4 ads ≈14 d (ACTIVE 0), Camila Medeiros PT BRL 3 ads, Monika Fischer DE 1547459235111438 2 ads, Hunde-Schnittmuster DE 1522158864307540 1 ad: re-medir ~12-23.
+
 ### 🎯 «Guía Práctica de Automatismos Eléctricos» (guía de cuadros, relés y contactores para electricistas) — Fernando Moreira PT · Marco Martini IT · Laurent Moreau FR · `guias-electricistas-rtiebt-pt` · 2026-12-17 · sesión EU
 - **Qué es:** guía digital (formato y precio sin confirmar; ads en USD) de automatismos eléctricos para electricistas, el mismo molde con título traducido literal en 3 idiomas («Guia Prático de Automatismos Elétricos» / «Guida Pratica agli Automatismi Elettrici» / «Guide Pratique des Automatismes Électriques»); páginas con nombre de oficio + persona distinto en cada país (¿marca personal? sin cara por API, parecen personas de fábrica: verificar en la PC).
 - **Por qué es ganador:** cada página pasa sola la vara: IT **≥43/64** activos (50 devueltos = piso; 6 fechas de creación, ad más viejo ≈36 d, 11-11) · FR **≥43/54** (≥6 fechas, ≈34 d) · PT **≥37/75** (3 fechas: 12-05, 12-15, 12-17; ≈12 d; el lote del 12-05 es de ≈37 ads en el mismo minuto) · escalonamiento IT/FR (nov) → PT (dic) = operador que sigue abriendo países · DE cero con 4 consultas nativas (ALL).
