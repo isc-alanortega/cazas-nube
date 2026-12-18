@@ -980,6 +980,23 @@ EU 2026-11-27 tarde (B haccp-restauracion): nada que pase la vara; se barrió HA
 - Crearis Digital (1111358908733137): 173 ads IT / 46 FR lanzados en <3 días, serie «X Illustré»; re-medir en 7 días.
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
+### 🎯 «100 Cartões de Enfermagem / Radiologia para consultar em 3 segundos» — Tia Juliana BR · `enfermagem-audio-revisoes-br` · 2026-12-17 tarde · sesión BR
+- **Qué es:** pack de 100 cartões (tarjetas de consulta rápida) de enfermería, con variante «100 Cartões de Radiologia»; ángulo «consultar em 3 segundos» en el puesto de trabajo (no solo concurso); formato y precio no legibles por API.
+- **Por qué es ganador:** BR cohorte 7+ de 39 / 49 activos (n<50, conteo completo) · un solo page_id · 11 fechas de creación, ads de ~40 d (11-07) a hoy → operador vivo · mismo molde en 2 profesiones (enfermería → radiología) = fábrica de SKUs.
+- **Qué hacer:** abrir landing y snapshot en la PC: ¿PDF o app?, precio, ¿cara/persona detrás de «Tia Juliana»? Si es modelable: «N tarjetas de consulta rápida por profesión» → DE (Pflege-Karten), FR (fiches infirmier), IT (schede infermiere), PT (cartões enfermagem) y después US/GB (nursing quick-reference cards); precio piso.
+- **Ads Library por país:** BR https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1332936713226815
+- **Landing:** no verificada desde la nube (sin URL en el copy).
+- **Score:** cohorte 39/49 · longevidad ~40 d por API · escalera n/e · marca personal posible (nombre de página = apodo persona; cara no verificable) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube.
+### 🎯 Legislación HU Brasil (Ebserh) en cómic + material Coren-SP — Bizu de Enfermagem BR · `enfermagem-audio-revisoes-br` · 2026-12-17 tarde · sesión BR
+- **Qué es:** material de estudio de enfermería en formato visual: «Legislação HU Brasil (Ebserh) em Quadrinhos» (30 ads desde 11-19) y, desde 12-16, «Material do Coren-SP / Fiscal / ART ou CRT / Revisão e treino juntos» con 4 bonus; entrega y precio no legibles por API.
+- **Por qué es ganador:** BR cohorte 7+ de 30 / 50 activos (piso: total est. 110; hay ads fuera del top-50) · un solo page_id · ≥2 fechas de lote (11-19 y 12-16) con ads nuevos en <2 d → operador vivo, aunque la cohorte es un solo lote de 11-19 · nombre de página de marca, no persona.
+- **Qué hacer:** abrir landing y snapshot en la PC: ¿PDF/cómic?, ¿precio?, ¿el lote de 11-19 sigue entregando? Si es modelable: «legislación/normativa del oficio en cómic + banco de práctica» → IT/PT/FR/DE por normativa local (p. ej. leyes del personal sanitario); precio piso.
+- **Ads Library por país:** BR https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1261808887018652
+- **Landing:** no verificada desde la nube (sin URL en el copy).
+- **Score:** cohorte 30/50 piso (un lote) · longevidad ~28 d por API · escalera n/e · sin marca personal aparente · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube.
+- **Señales del día BR (2026-12-17 tarde, B enfermagem-audio-revisoes-br):** Dani Valois 101020712290472 45/50 piso (título único «Dani Valois», sin oferta legible, nombre de persona; no va) · Nutri concursada 103886651029790 13/17 (lote del 09-15, concurso nutri, posible curso; re-medir) · Mariana Oliveira 1213558991848516 6/6 (+100 mapas mentais de nutrição, <10) · Carlos Santos 268341876371967 8/8 (+400 Cards de Fisioterapia + simulador; sin ads nuevos desde 12-06) · Nathalia 1418081114725361 5/7 (fisio, reseñas ⭐) · Alessandra Almeida 30/43 y Maria 14/14 ya tarjeta · ola <7 d (re-medir ~12-24): TESTE «350 Mapas Mentais de Enfermagem R$ 17,90» 3/25, Farmacologia para Enfermagem 0/12 (USD), Bula Traduzida 0/25, Luciana Franco «Guia Visual de Fármacos» 1/8, Mariana Sousa «150 Mapas Visuais» 0/9, Resumos de Enfermagem 1 0/7, Atlas de Bolso do ECG 0/8, Enfermagem na Prática 0/5, NutriMapas 0/7.
 BR 2026-12-17 (mañana, C operadores): nada que pase la vara; se re-midieron 14 page_ids (Coordenação Pronta 0/50 reseteada, Manual do Conserto apagada, Felipe Resumão y Marcelomapas 0/50 piso por ola de 12-16/17, resto ya tarjeta) y 4 huellas (mapas mentais pdf, guia prático pdf, planilha pronta, material digital).
 
 ### 🎯 Apostilas PDF por concurso a R$ 19,90 (PM-SP, TJ-SP, TRT-4, IBGE, Banestes, SES-DF) — Felipe Resumão BR · `apostilas-concurso-municipal-br` · 2026-12-16 tarde · sesión BR
