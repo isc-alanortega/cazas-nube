@@ -256,6 +256,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-12-19 mañana | BR | B perforar (sáb; virgen BR todos <7 d → superficial BR libre más viejo: mapas-visuais-mecanica-br, último toque 12-03) | mapas-visuais-mecanica-br | en curso | en curso | — |
 | 2026-12-19 mañana | EU | A huella (sáb) | — | en curso | en curso | — |
 | 2026-12-19 mañana | EN | C operadores (sáb; tablas Operadores y agenda vacías → re-medición por page_id de señales EN vencidas) | señales EN | 8 page_ids US+GB ACTIVE | 1 tarjeta: learndigital.shop 1053888401135256 11/50 piso (Visual Atlas™/Practice Ready™, cohorte recién cruzó 7 d, re-medir ~12-23); Digital Solutions 0/18, Download Studio 0/50, Labdigital 4/50, Clinical Documentation Kit 9/11 (2 fechas); informe RAW/cazas-auto/2026-12-19-en-C-operadores.md | — |
 | 2026-12-18 tarde | ES | B perforar (tarde; virgen ES libre ≥7 d más viejo: oficios-mapas-visuales-es, último toque 12-02) | oficios-mapas-visuales-es | 5 consultas ×9 países ACTIVE (manual de motos pdf, guía visual aire acondicionado, reparación de celulares paso a paso, soldadura con dibujos=0, +cortes Serie Oficios mapas visuales/Durlock/cámaras) + 4 page_ids | 0 tarjetas: Serie Oficios ≥16 por cortes (ya tarjeta); Aula Visual Pro 0/30, Coflis 0/50, Biblioteca Digital Pro 0/5 (olas <3 d); informe RAW/cazas-auto/2026-12-18-es-B-oficios-mapas-visuales-es-tarde.md | superficial (re-medir olas ~12-25) |
