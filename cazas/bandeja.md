@@ -1402,6 +1402,12 @@ BR 2026-11-25: nada que pase la vara; se barrió guia prático pdf, planilha pro
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+ES 2026-12-18 tarde: nada que pase la vara; se barrió oficios-mapas-visuales-es (motos, aire acondicionado, celulares, soldadura, Durlock, cámaras; Serie Oficios por cortes).
+Señales del día ES (tarde):
+- Serie Oficios 1334674903071850 (ya tiene tarjeta 12-02): cohorte visible por cortes ≥16 (Durlock 9/9, cámaras 6/7, motos 1; ad más viejo ~14 d); top-50 sin corte es todo <6 d (ola 12-16/18 de ~40 SKUs «desde cero»); ~137 activos.
+- Aula Visual Pro 1488851590978168 (BRL, «Manual Visual de Mecánica de Motos», 72 láminas + 3 bonos): ≥30 ads todos creados 12-17, cohorte 0/30; re-medir ~12-25.
+- Coflis 1515621184963720 (MXN; electricidad, minisplit, plomería, teclado, «plano» por oficio) ≥50 ads <2 d: cohorte 0; Biblioteca Digital Pro 1303694159489291 (PEN, «+120 fichas para diagnosticar celulares») 5 ads <3 d; Mundo Mecánico Moto 1523421694193153, Manuel Javier (mapas inyección) y Paso a Paso (motos eléctricas) <7 d.
+
 ### 🎯 «192 guías para resolver circuitos y cálculos» (⭐4.9/5, +300 valoraciones) — Lena Braun ES (9 países) · `ejercicios-resueltos-ingenieria-es` · 2026-12-18 · sesión ES
 - **Qué es:** colección de guías de circuitos eléctricos y cálculos resueltos para estudiante/técnico (SKU de una página que también vende «250 mapas visuales de ingeniería mecánica» y fichas de electrónica); formato probable PDF, precio y entrega no legibles por API (USD).
 - **Por qué es ganador:** cohorte 7+ de **≥29 / 78 activos** (piso: tope de 50 devueltos) en un solo page_id 1369177336283007 · lotes de 12-03, 12-07/08 y 12-09 aún vivos (9,8-14,7 d) y reposición hasta 12-16 (operador vivo, ≥4 fechas) · mismo título repetido ≥29 veces (duplicación) · corre en los 9 países (74-78 activos en cada uno) · antes (12-02/12-08) su cohorte era 0: sobrevivió la ola.
