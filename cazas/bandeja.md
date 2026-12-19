@@ -466,6 +466,29 @@ EN 2026-11-24 (tarde): nada que pase la vara; se barrió printable planner, inst
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «Sfoglia le pagine del libro» (libros ilustrados de ~84 pág. + 462 domande, un tema por SKU) — PrepMaster Digital Italia IT · `fichas-dibujadas-it` · 2026-12-18 tarde · sesión EU
+- **Qué es:** fábrica de libros/PDF ilustrados «N pagine, un argomento alla volta» (84 pagine, «462 domande per ripassare») sobre decenas de temas: acustica, topografia, tecnica delle costruzioni, Excel, WordPress, montaggio video, pensioni, import/export, contabilità, leadership, preparación Bocconi; ads en USD, sin precio en el copy.
+- **Por qué es ganador:** IT cohorte 7+ **≥17 de 50 visibles (piso; 1.958 activos)** · creados del 12-04 al 12-11, ≥5 fechas, mismos ads corriendo 8-15 d · operador vivo: ~50 ads nuevos del 12-17/18 · sin cara ni nombre de persona en los títulos · DE/FR/PT = 0 (hueco).
+- **Qué hacer:** modelar «libro ilustrado de 84 páginas + banco de preguntas» por oficio/examen no saturado · destino **IT** (ya corre), llevar a **DE, FR y PT** (sin competidor directo detectado) y luego US/GB · fuente IT · ángulo «sfoglia le pagine vere» (preview de páginas reales) + una pregunta-problema por ad.
+- **Ads Library:** IT https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&view_all_page_id=1388312337700229
+- **Landing:** embudo no verificado desde la nube (sin URL en el copy): verificar en la PC precio, formato (PDF/libro) y si es marca en red con Kapidea/Studio Facile/Pixel Academy.
+- Score 3/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API).
+
+### 🎯 «Scarica ora +200 strumenti pratici» (packs de proyectos/herramientas, bricolaje y acuariofilia) — Marco Rinaldi IT · `fichas-dibujadas-it` · 2026-12-18 tarde · sesión EU
+- **Qué es:** packs digitales «+200 strumenti pratici» / «400+ Schede di Acquariofilia» / «350 Progetti per la Campagna» / «200 Progetti con Tubi in PVC» (bricolaje, campo, acuario); precio y formato sin confirmar (USD).
+- **Por qué es ganador:** IT cohorte 7+ **50/50 visibles (piso; 153 activos)**, un solo lote de ~46 ads del 12-01 (≈18 d) + lotes del 11-16 y 11-06 → 3 fechas · 12-01 dentro de 30 d (operador vivo) · en DE/FR/PT ≥10 de 99 activos (misma página) · **riesgo:** nombre de página = persona (marca personal posible; sin cara por API) y casi todo un solo creativo repetido.
+- **Qué hacer:** modelar packs de proyectos DIY/hobby como PDF barato · destino IT/DE/FR/PT (verificar primero que no hay cara) y luego US/GB · fuente IT.
+- **Ads Library:** IT https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&view_all_page_id=1438754135979298
+- **Landing:** embudo no verificado desde la nube: verificar en la PC precio, formato y marca personal antes de decidir.
+- Score 2/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API).
+
+**Señales del día EU (2026-12-18 tarde, B perforar fichas-dibujadas-it):**
+- Kapidea IT 1520707171119936 (ya tarjeta 12-03): ≥10 ads de 12-07/09 y 12-12 (OSS, ECG) vivos · Pixel Academy IT 1391770477350786 (clon del molde, SolidWorks/schizzo/analisi dati) 5-7 ads de 12-09/12-11, <10 · Studio Facile IT 1232011766670582 ya tarjeta, ads del 12-14/15.
+- Red nueva <7 d en IT («+ 2 libri in regalo»): Drawnfield 1638671179331929 (flipper, modellismo, 4x4; ≥10 ads de 12-17), Skills Illustrated 1492143260638583 (≥8, 12-17), Ready Resources 1440348585824077 (≥5), Punto Motore 1438105522730453, Il Mio Frutteto 1583304954864927 (3 ads), Fenix Library IT 1455853117614278, Nouvero Digital 1435892852944570; re-medir ~12-24/25.
+- Guide Digitali IT 1426641303864879 y Digital Guides IT 1364466800085331 (CEI 64-8): ya señal.
+
 ### 🎯 «Obtenir le kit 🖨️» (kit imprimible de terapia creativa para psicólogos) — Psy.creativetherapy FR · `kits-sesiones-profesionales-pdf` · 2026-12-18 · sesión EU
 - **Qué es:** kit imprimible de material de terapia creativa para psicólogos/terapeutas (CTA «Obtenir le kit 🖨️», variante EN «Get Instant Access» en la misma página); 13 ads activos con el mismo texto; precio, formato exacto y contenido sin confirmar (ads en USD).
 - **Por qué es ganador:** FR cohorte 7+ **10/13 activos** (9 del lote de 11-26 ≈ 22 d + 1 de 12-11; ads nuevos 12-11, 12-12 y 12-15 → operador vivo; 3 fechas de creación) · hermana IT «Psi Terapia Creativa It» 1435074049690324 con 4/12 (molde copiado, no pasa) · vara cumplida por el mínimo y con un solo lote de creativo: cohorte frágil · nombre de marca sin cara por API.
