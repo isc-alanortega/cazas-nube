@@ -232,3 +232,4 @@
 
 ## [2026-12-18] caza-auto | BR A huella → 1 candidato a bandeja
 ## [2026-12-18] caza-auto | ES B perforar ejercicios-resueltos-ingenieria-es → 1 candidato a bandeja
+## [2026-12-18] caza-auto | EN B perforar mahjong-guias-en (tarde) → 1 candidato a bandeja

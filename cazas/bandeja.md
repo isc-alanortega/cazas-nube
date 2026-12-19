@@ -25,6 +25,21 @@ histórico.
 ## Pendientes de revisión
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
+### 🎯 Curso + guía de manos de American Mahjong (tarjeta NMJL 2026, «2027 Card Update Included») — American MAH JONGG US · `mahjong-guias-en` · 2026-12-18 tarde · sesión EN
+- **Qué es:** «American Mahjong Course + 2026 Hands Guide»: curso/guía para leer la tarjeta NMJL y elegir manos, con actualización de la tarjeta 2027 incluida. Precio y formato (PDF vs. videos) no verificados; la hermana Themahjongacademy vende un curso similar a €33,90 (tachado €69,90, Shopify, checkout directo).
+- **Por qué es ganador:** cohorte 7+ US **26/43** activos de un solo page_id · ≥12 fechas de creación, más viejo ~17 d de entrega, ads nuevos hace <1 d (operador vivo) · página de marca sin cara · GB 0 · oferta corrida por una red de ≥4 páginas con el mismo molde (Mahj Mastery ya tarjeta 12-03; Jessica Williams US+GB 35/43 con el copy «Mock Charlestons»; Table Talk 7/25).
+- **Qué hacer:** modelar el curso/guía; destino sugerido DE/FR/IT con el juego de mesa local (Rommé, Mahjong chino, Belote, Scopa), ángulo «leé la tarjeta, elegí la mano» + actualización anual.
+- **Ads Library:** US https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=1022736447594735
+- **Landing:** no verificada desde la nube (sin URL en la API): verificar en la PC antes de decidir.
+- Score 3/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API, snapshot no verificado desde la nube.
+
+**Señales del día EN:**
+- Jessica Williams 1242607588939621 US+GB 35/43: mismo copy y oferta de Mahj Mastery («Mock Charlestons. Hand Drills. Pivot Training.»); nombre de persona, ¿marca personal? (no tarjeta: oferta ya cazada).
+- Mahj Mastery 837048226150851 US+GB pasó de 18/50 a ≥50/56 piso (misma oferta, tarjeta 12-03; «85 Rack Drills 30 % off»).
+- Mah Jongg Table Talk 1049297461593362 7/25 (bundle «Full Kit» −30 % Navidad); no pasa 10.
+- Themahjongacademy 1564891766696537 0/5 (<3 d), curso €33,90 verificado por WebFetch; re-medir ~12-26.
+- Rummikub, bridge: 0 ACTIVE; pickleball 0 cohorte; canasta trae ruido.
 EN 2026-12-18 mañana: nada que pase la vara; se barrió fichas-psicopatologia-pdf (CBT worksheets, DBT cheat sheets, psychology study guide, EMDR, counseling bundle, flashcards, therapist handouts + 4 page_ids). Señal: Digital Solutions 897633353430466 33 activos, cohorte 5 (ola de ~34 d «Clinical Psychology Reference Library»; 25 ads nuevos <4 d: Neurorehabilitation Library, Surgical Instrumentation Megapack; re-medir ~12-26); Calm Day Therapy 1363216806880762 «6,500+ Therapy Worksheets» 0/6 (<3 d); Lectura Viva 1432295806628980 «70+ child CBT worksheets» 0/~12 (<3 d); Marcos Galarza 1340366772497300 «220 DSM-5-TR diagnoses» 0/8 (<1 d, ¿persona?).
 ### 🎯 Planes de sesión listos para practicantes (PDF multi-nicho) «The Ascent Club» — The Ascent Club US/GB · `planes-sesion-practicantes-en` · 2026-12-17 tarde · sesión EN
 - **Qué es:** fábrica de packs PDF imprimibles «N sesiones ya planeadas» por oficio (72 sesiones de hipnoterapia/coaching, 120 prácticas de field hockey, 108 clases de perros, 120 mapas de consulta para asesoras de lactancia, 114 session cards, defect cards de inspección/soldadura, «Pay Once. Keep Every Session Plan»); marca, no persona; variantes en alemán; precio no visible. Ojo: parte de los SKU son espirituales (reiki/cacao/respiración): no es el producto a modelar.
