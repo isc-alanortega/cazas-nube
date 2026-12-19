@@ -476,6 +476,31 @@ EN 2026-11-24 (tarde): nada que pase la vara; se barrió printable planner, inst
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «120 Emotionale Mindmaps» (mapas mentales emocionales para terapeutas) — Visueller Therapie-Atlas DE · `kits-sesiones-profesionales-pdf` · 2026-12-19 · sesión EU
+- **Qué es:** PDF de 120 mapas mentales visuales para psicólogos/terapeutas, un ángulo por ad («Wenn Ihre Klientin Alte Wut mit sich trägt», «…Angst vor Nähe hat», «…sich selbst sabotiert»); precio no visible.
+- **Por qué es ganador:** DE cohorte 7+ **44/50 visibles (piso; ~100 activos)** · creados del 11-22 al 12-14, ~12 fechas distintas, mismos ads corriendo hasta 27 d · operador vivo (ads del 12-14) · nombre de página de marca de producto, sin persona · un solo creativo «120 Emotionale Mindmaps» + 5 hooks por problema de la clienta.
+- **Qué hacer:** modelar «N mapas mentales por problema del paciente» para profesionales (terapeutas, coaches, logopedas) · destino **DE** (ya corre), llevar a **FR, IT y PT** (no vi competidor directo) y luego US/GB · fuente DE · ángulo «Wenn Ihre Klientin …» (una frase-situación por ad).
+- **Ads Library:** DE https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=DE&view_all_page_id=1489239604267149
+- **Landing:** embudo no verificado desde la nube (sin URL en el copy): verificar en la PC precio, formato PDF y licencia/profesional de salud.
+- Score 3/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API).
+
+### 🎯 «Déco de fête prête à imprimer» (printables de decoración de fiesta) — DECO MAGIC KIT FR · `printables-fiesta-fr` · 2026-12-19 · sesión EU
+- **Qué es:** kit digital de decoración de fiesta para imprimir en casa; precio y formato sin confirmar (USD).
+- **Por qué es ganador:** FR cohorte 7+ **20/26 activos** · 3 lotes de creación (12-04, 12-09, 12-15), los de 12-04 llevan 15 d · operador vivo (6 ads del 12-15) · **riesgo:** un solo creativo repetido en los 26 ads; sin título de producto ni precio.
+- **Qué hacer:** modelar kits imprimibles de fiesta (cumpleaños/baby shower/Navidad) como PDF barato · destino **FR**, llevar a DE/IT/PT y luego US/GB · fuente FR · verificar primero que el mecanismo es el archivo imprimible, no el objeto.
+- **Ads Library:** FR https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=FR&view_all_page_id=1007374302448850
+- **Landing:** embudo no verificado desde la nube: verificar en la PC precio, qué trae el kit y si es marca en red.
+- Score 2/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API).
+
+**Señales del día EU (2026-12-19, A huella):**
+- Creative Psychology FR 1438579576008391 12/50 piso (kit imprimible psicología; hermana de Psy.creativetherapy, ya tarjeta) · Sketchwise Books IT 1533033793216190 20/50 piso (molde Drawnfield/PrepMaster, libros ilustrados de oficios).
+- Ya en bandeja, re-confirmados: OT Toolkit DE 38/50 piso (mezcla ergoterapia pediátrica: ojo al nicho excluido neurokids), Esprit Académique FR 50/50 piso, Atelier Bouclette FR 25/50, La Biblioteca del Taglio Laser IT 16/22, Fluente com Legenda PT 49/50.
+- Nuevos sin tarjeta: Il Mondo dei Sapere IT 1485529844644375 14/50 piso (modelos de papel para geografía, mecanismo físico) · Mondo della Maglia IT 1187847911086753 10/21 (Bibbia del Lavoro a Maglia, cuenta BRL, landing bibliotecadacostura.com; posible marca en red) · Ethan Miller IT 23/28 y Mauro Colombo IT 18/24 (nombre de persona, cara sin verificar).
+- Olas <7 d a re-medir ~12-26: Clear Guides, Orbi Pages, Smarter Guides HQ (PT/IT/FR), TK Toolkit PT, Skills Illustrated FR, Elevify FR, The Learning Shelf IT.
+
+
 ### 🎯 «Sfoglia le pagine del libro» (libros ilustrados de ~84 pág. + 462 domande, un tema por SKU) — PrepMaster Digital Italia IT · `fichas-dibujadas-it` · 2026-12-18 tarde · sesión EU
 - **Qué es:** fábrica de libros/PDF ilustrados «N pagine, un argomento alla volta» (84 pagine, «462 domande per ripassare») sobre decenas de temas: acustica, topografia, tecnica delle costruzioni, Excel, WordPress, montaggio video, pensioni, import/export, contabilità, leadership, preparación Bocconi; ads en USD, sin precio en el copy.
 - **Por qué es ganador:** IT cohorte 7+ **≥17 de 50 visibles (piso; 1.958 activos)** · creados del 12-04 al 12-11, ≥5 fechas, mismos ads corriendo 8-15 d · operador vivo: ~50 ads nuevos del 12-17/18 · sin cara ni nombre de persona en los títulos · DE/FR/PT = 0 (hueco).

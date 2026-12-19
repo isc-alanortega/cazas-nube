@@ -237,3 +237,4 @@
 ## [2026-12-18] caza-auto | BR B perforar fichas-ilustradas-oficios-br (tarde) → 0 candidatos a bandeja
 ## [2026-12-18] caza-auto | ES B perforar oficios-mapas-visuales-es (tarde) → 0 candidatos a bandeja
 ## [2026-12-19] caza-auto | EN C operadores señales EN → 1 candidatos a bandeja
+## [2026-12-19] caza-auto | EU A huella — → 2 candidatos a bandeja

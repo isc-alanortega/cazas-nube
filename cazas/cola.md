@@ -35,6 +35,8 @@ los nichos que emergen.
 
 | Nodo | Padre | Mercados | Estado | Cobertura | Próxima acción |
 |---|---|---|---|---|---|
+| mapas-mentales-terapeutas-de | kits-sesiones-profesionales-pdf | EU (DE→FR/IT/PT; fuente→US/GB) | virgen | 2026-12-19 EU: Visueller Therapie-Atlas DE 1489239604267149 44/50 piso (120 Emotionale Mindmaps; tarjeta) | verificar landing/PDF en la PC; re-medir ~12-26; medir FR/IT/PT («cartes mentales thérapeute», «mappe mentali psicoterapia») y otros profesionales; apareció por huella el 2026-12-19 |
+| printables-fiesta-fr | — | EU (FR→DE/IT/PT) | virgen | 2026-12-19 EU: DECO MAGIC KIT FR 1007374302448850 20/26 (un solo creativo; tarjeta) | verificar mecanismo/landing en la PC; medir DE/IT/PT («Partydeko zum Ausdrucken», «decorazioni feste da stampare»); apareció por huella el 2026-12-19 |
 | religion | — | todas | 🔴 | — | **EXCLUIDO por el dueño en la instalación: no se busca, no se perfora, no se agrega como hijo** |
 | neurokids | — | todas | 🔴 | — | **EXCLUIDO por el dueño en la instalación: no se busca, no se perfora, no se agrega como hijo** |
 | recetarios | — | todas | 🔴 | — | **EXCLUIDO por el dueño en la instalación: no se busca, no se perfora, no se agrega como hijo** |
@@ -128,6 +130,7 @@ los nichos que emergen.
 ---
 
 ## Trampas de keyword (no se repiten)
+- «PDF Sofort Download», «Vorlagen Paket», «Anleitung Schritt für Schritt» (DE, 2026-12-19): viajes, tarot, SaaS/B2B, autos incautados; «Wochenplaner Vorlage»/«Muster Vorlage Excel» = 0. «accès immédiat PDF», «mini-formation vidéo», «télécharger maintenant guide» (FR), «accesso immediato», «foglio Excel modello», «scarica subito guida», «kit completo digitale» (IT), «acesso imediato», «modelos prontos», «descarregar agora guia» (PT): short-dramas, apps IA, coaching, SaaS, físicos. Sí rinden «mappe mentali»/«cartes mentales»/«Mindmaps», «pack de fiches», «schede pratiche», «Schnittmuster PDF».
 - `resistencia materiales` (ES, 2026-12-18): 7.815 resultados de muebles/retail/obra; `ejercicios resueltos circuitos` (94) lo domina Lena Braun (≈40 de los 50 primeros): cortar con `page_ids` + `search_terms` de título («192 guías»); sí rinden `ejercicios resueltos estática/mecánica/cálculo` para ver la red Aprendia.
 | `enfermagem UTI`, `técnico enfermagem apostila` (BR, 2026-12-17) | 494 / 103 resultados: cursos técnicos, faculdades, hospitales, fabricantes; solo Raphael Marinho (persona) y apostilas EBSERH | `cartões enfermagem` y `farmacologia mapas` rinden (Tia Juliana, Bizu de Enfermagem, ola farmacología <7 d); medir con `page_ids` |
 
@@ -257,7 +260,7 @@ la completa al terminar.
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
 | 2026-12-19 mañana | BR | B perforar (sáb; virgen BR todos <7 d → superficial BR libre más viejo: mapas-visuais-mecanica-br, último toque 12-03) | mapas-visuais-mecanica-br | en curso | en curso | — |
-| 2026-12-19 mañana | EU | A huella (sáb) | — | en curso | en curso | — |
+| 2026-12-19 mañana | EU | A huella (sáb) | — | ~49 consultas nativas DE/FR/IT/PT ACTIVE (mapas/fichas/pack/guía/cuaderno/Schnittmuster…) + ~40 page_ids | 2 tarjetas: Visueller Therapie-Atlas DE 44/50 piso; DECO MAGIC KIT FR 20/26; informe RAW/cazas-auto/2026-12-19-eu-A-huella.md | 2 nodos nuevos virgen |
 | 2026-12-19 mañana | EN | C operadores (sáb; tablas Operadores y agenda vacías → re-medición por page_id de señales EN vencidas) | señales EN | 8 page_ids US+GB ACTIVE | 1 tarjeta: learndigital.shop 1053888401135256 11/50 piso (Visual Atlas™/Practice Ready™, cohorte recién cruzó 7 d, re-medir ~12-23); Digital Solutions 0/18, Download Studio 0/50, Labdigital 4/50, Clinical Documentation Kit 9/11 (2 fechas); informe RAW/cazas-auto/2026-12-19-en-C-operadores.md | — |
 | 2026-12-18 tarde | ES | B perforar (tarde; virgen ES libre ≥7 d más viejo: oficios-mapas-visuales-es, último toque 12-02) | oficios-mapas-visuales-es | 5 consultas ×9 países ACTIVE (manual de motos pdf, guía visual aire acondicionado, reparación de celulares paso a paso, soldadura con dibujos=0, +cortes Serie Oficios mapas visuales/Durlock/cámaras) + 4 page_ids | 0 tarjetas: Serie Oficios ≥16 por cortes (ya tarjeta); Aula Visual Pro 0/30, Coflis 0/50, Biblioteca Digital Pro 0/5 (olas <3 d); informe RAW/cazas-auto/2026-12-18-es-B-oficios-mapas-visuales-es-tarde.md | superficial (re-medir olas ~12-25) |
 | 2026-12-18 tarde | BR | B perforar (tarde; virgen BR todos <7 d → superficial BR libre más viejo: fichas-ilustradas-oficios-br, último toque 12-04) | fichas-ilustradas-oficios-br | 8 consultas BR ACTIVE (manual eletricista, esquemas elétricos, hidráulica, soldador, motos, pedreiro, refrigeração, encanador) + 4 page_ids | 0 tarjetas: Obra Descomplicada 1028442997012826 0/42 (todo creado 12-18) y Elétrica na Prática 1529464510243694 0/26 (más viejo ~4 d); Miqueias Eletricista 4 ads | superficial; re-medir Obra Descomplicada y Elétrica na Prática ~12-26 |
