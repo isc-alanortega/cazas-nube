@@ -1439,6 +1439,20 @@ BR 2026-11-25: nada que pase la vara; se barrió guia prático pdf, planilha pro
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «Pack de Mantenimiento Industrial» con IA (informes de falla, MTBF, AMEF, cronogramas, cuadros de mando) — Ingeniero Industrial con IA ES · `ia-ingenieria-industrial-es` · 2026-12-19 · sesión ES
+- **Qué es:** pack digital de prompts/plantillas con IA para ingenieros de mantenimiento y de obra (informe de falla, MTBF, AMEF, preventivos, cronograma/curva S, cuadro de mando, justificación de repuestos); ángulo «la IA arma el borrador, la firma es tuya»; USD; formato (PDF/Notion/Excel), precio y entrega no legibles por API.
+- **Por qué es ganador:** cohorte 7+ de **12 / ≥50 activos** (piso: la API devuelve 50 de 56; los más viejos quedan al final) en un solo page_id 1390987664108473 · ads creados 12-05 a 12-11 aún vivos (8-14 d, ≥8 fechas) y reposición hasta 12-17 (operador vivo) · mismo «Pack de Mantenimiento Industrial» repetido y creativos nuevos cada semana · página de marca (sin persona en los títulos).
+- **Qué hacer:** modelar «prompt pack de IA para ingenieros de mantenimiento/proyecto (informes, indicadores, cronogramas)» · fuente ES → destino US/GB (`AI prompts maintenance engineers pack` = 0 ACTIVE) y DE (`KI Prompts Instandhaltung Ingenieure` = 0 ACTIVE); ALL sin mirar; ángulo: «tu informe de falla listo para revisar y firmar».
+- **Ads Library:** MX https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=MX&view_all_page_id=1390987664108473&search_type=page&media_type=all
+- **Landing:** no verificada desde la nube (la API no trae URL); verificar en la PC producto, formato, precio, entrega y si hay rostro en el creativo.
+- Score ≥1/4 (longevidad ≤14 d; hueco US/GB/DE sin confirmar con ALL) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API).
+
+**Señales del día ES (sáb 12-19, C agenda):**
+- Re-medición: Aula Visual Pro 1488851590978168 0/38 (todos creados 12-17); Aprende Fácil 1242519118946920 0/50 (más viejo 12-16; ola CONAGUA/RAS/Contabilidad transporte <3 d); CMDigital 962417550298160 0/50 (más viejo 12-15); Material Con Amor 612562065281224 0/3 (funnel «Enviar Mensaje», 6 d); Elevify 1173579039169074 4/50 (cursos kinesiología/yoga, ~26 d; ola <5 d «4 bonos de regalo»): no pasa.
+- Apex Latino 764341140091396 (tarjeta 12-17 ≥15): hoy 4/50 en cohorte (los S/8 PDF rotaron: «Configura tu Sistema Mental» 12-14, «Un micro-cambio» 12-12); se enfrió, re-medir ~12-26.
+- Mind Digital Studio 100484571813019 («Sistema RRHH +120 herramientas», «Coaching Ilustrado 52 semanas», USD): ≥50 ads creados 12-16/18, cohorte 0; Recursos Topografia 938409722690052 (+600 manuales, $9 USD acceso inmediato) 3 ads de 12-18: re-medir ~12-26.
+
 ES 2026-12-18 tarde: nada que pase la vara; se barrió oficios-mapas-visuales-es (motos, aire acondicionado, celulares, soldadura, Durlock, cámaras; Serie Oficios por cortes).
 Señales del día ES (tarde):
 - Serie Oficios 1334674903071850 (ya tiene tarjeta 12-02): cohorte visible por cortes ≥16 (Durlock 9/9, cámaras 6/7, motos 1; ad más viejo ~14 d); top-50 sin corte es todo <6 d (ola 12-16/18 de ~40 SKUs «desde cero»); ~137 activos.

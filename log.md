@@ -239,3 +239,4 @@
 ## [2026-12-19] caza-auto | EN C operadores señales EN → 1 candidatos a bandeja
 ## [2026-12-19] caza-auto | EU A huella — → 2 candidatos a bandeja
 ## [2026-12-19] caza-auto | BR B mapas-visuais-mecanica-br → 0 candidatos a bandeja
+## [2026-12-19] caza-auto | ES C agenda → 1 candidato a bandeja
