@@ -25,6 +25,7 @@ histórico.
 ## Pendientes de revisión
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
+EN 2026-12-20: nada que pase la vara; domingo = lint de la cola (sin búsquedas).
 ### 🎯 «3 guides in one kit» por oficio (kits de guías de referencia multi-oficio) — Magistium US · `guias-precios-oficios-en` · 2026-12-19 tarde · sesión EN
 - **Qué es:** fábrica de kits «3 <oficio> guides in one kit» con ganchos de dato técnico («Fuse blew? Don't fit a bigger one», «Power loss after refueling? Check fuel», «Dry pipe still holds water»): enfermería líder, mecánica naútica, edición de video, protección contra incendios, redes, ciberseguridad, inmobiliario, electricidad, pintura. Marca (no persona), moneda MXN; precio y formato (PDF vs. otro) no verificados.
 - **Por qué es ganador:** cohorte 7+ US **≥50 / 247** activos de un solo page_id (los 50 devueltos, los más nuevos, tienen 7,3 a 11 d; los otros ~197 son más viejos → cohorte real probable ≈247) · ≥6 fechas de creación distintas (12-08 → 12-13), 10+ SKUs/oficios · GB 0 · **borde:** no se crearon ads nuevos en los últimos 7 d y los activos bajaron de 356 (12-07) a 247: ola que se está apagando; re-medir ~12-23 (si sigue ≥150 es operador sostenido; si cae, era churn).
