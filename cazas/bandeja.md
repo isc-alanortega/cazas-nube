@@ -486,6 +486,24 @@ EN 2026-11-24 (tarde): nada que pase la vara; se barrió printable planner, inst
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «Über 50 Mindmaps für den Mathematikunterricht» (mapas mentales de matemática para docentes) — Emily Carter DE · `material-docentes-pdf` · 2026-12-19 tarde · sesión EU
+- **Qué es:** PDF de «más de 50 mapas mentales» de matemática para profesores, un solo título de producto en los 12 ads; precio no visible (ads en BRL = operador brasileño que localiza el molde al alemán).
+- **Por qué es ganador:** DE cohorte 7+ **12/12 activos** (los 12 ads de la página) · 3 lotes de creación (~10-03 ×4, 11-30 ×4, 12-04 ×4); el más viejo ~80 d y los últimos de hace 15 d · mismo título repetido en todos · **riesgo:** «Emily Carter» es nombre de persona (parece persona inventada: nombre genérico, título de producto), y el último lote es de hace 15 d (operador sin ads nuevos desde el 12-04).
+- **Qué hacer:** modelar «N mapas mentales por asignatura» para docentes (matemática, lengua, ciencias) · destino **DE** (ya corre), llevar a **FR, IT y PT** (no vi competidor directo con este molde en 5 consultas) y luego US/GB · fuente DE (molde BR «mapas mentais») · ángulo «Über 50 Mindmaps für [asignatura]».
+- **Ads Library:** DE https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=DE&view_all_page_id=106344135811110
+- **Landing:** embudo no verificado desde la nube (sin URL en el copy): verificar en la PC precio, PDF vs. app y si hay cara de persona (marca personal).
+- Score 3/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API).
+
+**Señales del día EU (2026-12-19 tarde, B perforar `material-docentes-pdf`):**
+- Cláudia Prado PT 1212577381948476: «Acesso vitalício, a partir de 5,90 €» 9/17 de cohorte (5 fechas de creación, 12-14 el último lote); un lote de 8 cruza los 7 d el ~12-21 → re-medir ~12-22; rubro y entregable no visibles (¿biblioteca PDF?).
+- SPM Finanzlehrer DE 104881135128422: 20/21 de cohorte pero es lead-gen de asesoría financiera para docentes (Beamte/Riester/MacBook gratis) = servicio; no va.
+- Student Hub PT 149393508263601: 12+ ads viejos pero «sessão experimental grátis / diagnóstico» = explicaciones, servicio; no va.
+- Lehr.plan DE 1373445049175675: 20 ads «Jetzt Teilnehmen!» creados el mismo día (11-27, una sola fecha) = no pasa filtro zombi y suena a webinar.
+- EDT Labs FR 1377084598812432: 16 ads «Vos cours de maths déjà prêts» creados 12-05/12-08 (≥7 d) en búsqueda genérica; ya es tarjeta del 11-25, solo sostiene.
+- Hélène Garnier FR 1492428667283347 «TOUTES LES MATHS EN 120 CARTES»: ~17 ads pero todos <3 d (12-17/12-19); re-medir ~12-26.
+- Lighter Life PT 1397305323465071 (guía 67 págs. + prompts IA para docentes, USD): ~5 ads de ~32 d; <10, re-medir.
+
 ### 🎯 «120 Emotionale Mindmaps» (mapas mentales emocionales para terapeutas) — Visueller Therapie-Atlas DE · `kits-sesiones-profesionales-pdf` · 2026-12-19 · sesión EU
 - **Qué es:** PDF de 120 mapas mentales visuales para psicólogos/terapeutas, un ángulo por ad («Wenn Ihre Klientin Alte Wut mit sich trägt», «…Angst vor Nähe hat», «…sich selbst sabotiert»); precio no visible.
 - **Por qué es ganador:** DE cohorte 7+ **44/50 visibles (piso; ~100 activos)** · creados del 11-22 al 12-14, ~12 fechas distintas, mismos ads corriendo hasta 27 d · operador vivo (ads del 12-14) · nombre de página de marca de producto, sin persona · un solo creativo «120 Emotionale Mindmaps» + 5 hooks por problema de la clienta.
