@@ -1478,6 +1478,12 @@ BR 2026-11-25: nada que pase la vara; se barrió guia prático pdf, planilha pro
 - Score ≥1/4 (longevidad ≤14 d; hueco US/GB/DE sin confirmar con ALL) · Decisión: —
 - Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API).
 
+ES 2026-12-19 tarde: nada que pase la vara; se barrió mapas-derecho-co-es (civil, penal, constitucional, laboral, tributario, cuadros sinópticos).
+Señales del día ES (tarde 12-19):
+- Mapas del Derecho 1404914672699239 19/42 y Derecho en Mapas 1356269490904663 23/41 (más viejo ~30 d; ramas CGP, CPACA, Administrativo, Disciplinario, Penal, Laboral): misma oferta de la tarjeta 12-08, sigue viva y creciendo; sin tarjeta nueva.
+- Conocimiento para todos 1355659674303835 (COP, «¡Oferta por tiempo limitado!»): 12/33 activos, ~17 d; el copy menciona derecho civil/penal pero la API no trae oferta ni URL: verificar en la PC, re-medir ~12-26.
+- Ola de oposiciones España: Mapa a Mapa 363042203561604 (BRL, «el programa en 300/350 mapas»: Guardia Civil 2027, Auxiliar del Estado, Tramitación Procesal, Agentes de Hacienda) ≥50 ads todos del 12-18, cohorte 0; Maestro del Temario 1434001323126723 y Educa Centro 364472476740464 <7 d: re-medir ~12-26.
+
 **Señales del día ES (sáb 12-19, C agenda):**
 - Re-medición: Aula Visual Pro 1488851590978168 0/38 (todos creados 12-17); Aprende Fácil 1242519118946920 0/50 (más viejo 12-16; ola CONAGUA/RAS/Contabilidad transporte <3 d); CMDigital 962417550298160 0/50 (más viejo 12-15); Material Con Amor 612562065281224 0/3 (funnel «Enviar Mensaje», 6 d); Elevify 1173579039169074 4/50 (cursos kinesiología/yoga, ~26 d; ola <5 d «4 bonos de regalo»): no pasa.
 - Apex Latino 764341140091396 (tarjeta 12-17 ≥15): hoy 4/50 en cohorte (los S/8 PDF rotaron: «Configura tu Sistema Mental» 12-14, «Un micro-cambio» 12-12); se enfrió, re-medir ~12-26.
