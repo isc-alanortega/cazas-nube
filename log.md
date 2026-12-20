@@ -242,3 +242,4 @@
 ## [2026-12-19] caza-auto | ES C agenda → 1 candidato a bandeja
 ## [2026-12-19] caza-auto | EN B guias-precios-oficios-en (tarde) → 1 candidatos a bandeja
 ## [2026-12-19] caza-auto | EU B perforar material-docentes-pdf (tarde) → 1 candidato a bandeja
+## [2026-12-19] caza-auto | BR B planillas-listas-br (tarde) → 0 candidatos a bandeja
