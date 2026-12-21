@@ -251,3 +251,4 @@
 ## [2026-12-20] caza-auto | EU lint de la cola (tarde, sin cambios sobre la mañana) → 0 candidatos a bandeja
 ## [2026-12-20] caza-auto | BR lint de la cola (tarde, sin cambios sobre la mañana) → 0 candidatos a bandeja
 ## [2026-12-20] caza-auto | ES lint de la cola (tarde, sin cambios sobre la mañana) → 0 candidatos a bandeja
+## [2026-12-21] caza-auto | EN A huella → 0 candidatos a bandeja

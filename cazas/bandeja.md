@@ -25,6 +25,9 @@ histórico.
 ## Pendientes de revisión
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
+
+EN 2026-12-21: nada que pase la vara; se barrió payhip, gumroad, instant download pdf, cheat sheet bundle, blueprint pdf, etsy digital download (US+GB).
+- Señales del día EN: Stark Exam Prep US 1320551981152367 cheat sheet inmobiliario $64.99 cohorte 1/≥50 (re-medir ~12-24); HeroeDigitals US 1258628903995580 211 ads «Playbooks» creados en <24 h, cohorte 0 (re-medir ~12-24); Let's Knit US 247464808452936 428 ads patrón de suéter en <8 h, cohorte 0 (re-medir ~12-24).
 EN 2026-12-20: nada que pase la vara; domingo = lint de la cola (sin búsquedas).
 ### 🎯 «3 guides in one kit» por oficio (kits de guías de referencia multi-oficio) — Magistium US · `guias-precios-oficios-en` · 2026-12-19 tarde · sesión EN
 - **Qué es:** fábrica de kits «3 <oficio> guides in one kit» con ganchos de dato técnico («Fuse blew? Don't fit a bigger one», «Power loss after refueling? Check fuel», «Dry pipe still holds water»): enfermería líder, mecánica naútica, edición de video, protección contra incendios, redes, ciberseguridad, inmobiliario, electricidad, pintura. Marca (no persona), moneda MXN; precio y formato (PDF vs. otro) no verificados.
