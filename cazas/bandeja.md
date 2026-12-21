@@ -487,6 +487,22 @@ EN 2026-11-24 (tarde): nada que pase la vara; se barrió printable planner, inst
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «210 Schede Visive per Professionisti delle Chiavi Auto» (fichas visuales PDF de llaves de auto) — Centro Chiavi Auto Italia IT · `fichas-chiavi-auto-it` · 2026-12-21 · sesión EU
+- **Qué es:** pack de 210 fichas visuales (una por llave/modelo/procedimiento) para cerrajeros y técnicos de llaves de auto; un solo título de producto en los 116 ads; precio no visible (cuenta en BRL = operador brasileño que localiza el molde «N fichas visuales por oficio»).
+- **Por qué es ganador:** IT cohorte 7+ **≥50/116 activos** (piso por tope API; los 50 visibles son todos 7+ d) · ≥5 fechas de creación (12-04 a 12-09; ~35 ads del 12-07 y ~25 del 12-09) · el más viejo visible ~17 d · pasa filtro zombi por API · **sin competidor en DE/PT** (4 consultas nativas + ALL = 0) · hermana FR «Centre Clés Auto France» 142 activos, un solo lote del 12-10 (señal, no cuenta) · **riesgo:** ventana corta (~17 d), molde saturable.
+- **Qué hacer:** modelar «210 fichas visuales para profesionales de llaves de auto» (marcas, transponders, programación, corte) · destino **DE y PT** (hueco) y **FR** (ya clonado por la hermana, entrar con ángulo propio) · luego US/GB · fuente IT · ángulo «una ficha por modelo, para el taller».
+- **Ads Library:** IT https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&view_all_page_id=1509949865532130 · FR (señal) https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=FR&view_all_page_id=1399069106612936
+- **Landing:** embudo no verificado desde la nube (sin URL en el copy): verificar en la PC precio, PDF vs. app/membresía y si hay cara de persona.
+- Score 3/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API).
+
+**Señales del día EU (2026-12-21, B perforar `fichas-obd2-mecanica`):**
+- Diagnóstico Certo PT 1298250496706583 (ya tarjeta 12-14): cohorte PT **24/30** (antes 15/50), ≥15 fechas, el más viejo ~36 d; mismo catálogo OBD2/diésel/caja corre en DE/FR/IT; molde vivo.
+- Bianca 1246199001909377 (ya tarjeta 11-25, BRL): FR 18/29 · IT 12/13 · DE 5/7 · PT 0; catálogo multi-SKU ampliado (OBD2, diésel, ECU, soldadura de consolas, Fusion 360/FreeCAD/Blender, Arduino/ESP32); olas nuevas <7 d. Clon del molde de Diagnóstico Certo.
+- Meccanica Pratica IT 1418603651347372: «120 schede codici guasto OBD2 da 5,90 € + IVA» 5 ads de un lote de 4,6 d; re-medir ~12-28.
+- Centre Clés Auto France FR 1399069106612936: 142 activos, todos creados el mismo día (~12-10): falla el filtro de ≥3 fechas; re-medir ~12-28.
+- Smart Hub 1330239040182426 («250 fichas de códigos de falla OBD2», 4 ads <1 d) y DTC Express 1482153034984481 (OBD2 6,7 d; «Guide PAC Express» FR <3 d): clones del molde OBD2, sin cohorte.
+
 ### 🎯 «Über 50 Mindmaps für den Mathematikunterricht» (mapas mentales de matemática para docentes) — Emily Carter DE · `material-docentes-pdf` · 2026-12-19 tarde · sesión EU
 - **Qué es:** PDF de «más de 50 mapas mentales» de matemática para profesores, un solo título de producto en los 12 ads; precio no visible (ads en BRL = operador brasileño que localiza el molde al alemán).
 - **Por qué es ganador:** DE cohorte 7+ **12/12 activos** (los 12 ads de la página) · 3 lotes de creación (~10-03 ×4, 11-30 ×4, 12-04 ×4); el más viejo ~80 d y los últimos de hace 15 d · mismo título repetido en todos · **riesgo:** «Emily Carter» es nombre de persona (parece persona inventada: nombre genérico, título de producto), y el último lote es de hace 15 d (operador sin ads nuevos desde el 12-04).
