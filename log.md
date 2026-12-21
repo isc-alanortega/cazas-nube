@@ -252,3 +252,4 @@
 ## [2026-12-20] caza-auto | BR lint de la cola (tarde, sin cambios sobre la mañana) → 0 candidatos a bandeja
 ## [2026-12-20] caza-auto | ES lint de la cola (tarde, sin cambios sobre la mañana) → 0 candidatos a bandeja
 ## [2026-12-21] caza-auto | EU B perforar fichas-obd2-mecanica → 1 candidato a bandeja
+## [2026-12-21] caza-auto | BR C operadores señales-br → 0 candidatos a bandeja
