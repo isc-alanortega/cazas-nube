@@ -1489,6 +1489,32 @@ BR 2026-11-25: nada que pase la vara; se barrió guia prático pdf, planilha pro
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Pack de 25 agendas 2027 imprimibles con reventa (más curso/club) — Agendas Imprimibles MX · `agendas-imprimibles-es` (nodo nuevo; hallado por huella) · 2026-12-21 · sesión ES
+- **Qué es:** pack de 25 agendas/planners 2027 en PDF para imprimir («paga 24, llévate 130 en valor», «70 diseños para ofrecer», «una agenda para cada clienta»): se vende para usar y para revender; segundo SKU «Curso por 29.99 USD» y «Club Imprimible»; precio del pack y entrega no legibles por API (MXN).
+- **Por qué es ganador:** cohorte 7+ de **18 / 31 activos** (completo, no topa en 50) en un solo page_id 637552659437337 · creados 08-24 → 12-19 (≥8 fechas) y reposición 12-19 (operador vivo) · mismo molde repetido («25 agendas 2027», «El precio por agenda te va a sorprender») en tandas desde agosto · canal gratis de WhatsApp como captación · página de marca, sin persona en los títulos.
+- **Qué hacer:** modelar «pack de planners/agendas imprimibles con licencia de reventa» y su captación por canal WhatsApp · fuente ES → destino US/GB/DE/FR/IT/PT sin medir (`printable planner bundle`, `Kalender-Vorlagen PDF` por barrer, ALL sin mirar) · ángulo: «arma y vende tus propias agendas sin saber diseño».
+- **Ads Library:** MX https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=MX&view_all_page_id=637552659437337
+- **Landing:** no verificada desde la nube (la API no trae URL); verificar en la PC producto, precio, formato y si hay rostro en el creativo.
+- Score ≥2/4 (longevidad ≥110 d en el ad más viejo, ≥8 fechas; hueco destino sin confirmar) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API).
+
+### 🎯 Mini-cursos «desde cero» a S/ 9.90 por oficio y habilidad (megapacks) — NuBook PE · `minicursos-s10-pe-es` (nodo nuevo; hallado por huella) · 2026-12-21 · sesión ES
+- **Qué es:** factoría de mini-cursos a S/ 9.90 («Inscríbete hoy», «Accede al Megapack por S/ 9.90») con un tema por oleada: RRHH, almacenes/Kardex, floristería, soldadura, guitarra, quechua, sublimación, oratoria, mecánica automotriz/OBD2, CCTV, locución, gasfitería, electricidad, fotografía con celular, Claude AI, aire acondicionado, energía solar; formato (grabado vs. en vivo), entrega y landing no legibles por API (PEN).
+- **Por qué es ganador:** cohorte 7+ de **36 / 47 activos** (completo) en un solo page_id 573628059172304 · creados 10-24 → 12-21 (≥11 fechas) y reposición hoy (operador vivo) · pero **≤3 ads por tema**: la cohorte es de la fábrica, no de una oferta · precio ancla único S/ 9.90 en todos los temas · página de marca, sin persona en los títulos.
+- **Qué hacer:** modelar la mecánica «mini-curso grabado de bajo ticket por oficio, un tema por oleada de ads» · fuente ES (PE) → destino sin medir (US/GB/DE/FR/IT/PT; temas con más tracción: soldadura, mecánica/OBD2, electricidad, CCTV) · ⚠ verificar antes que «Inscríbete» no sea curso en vivo (se excluye) · ángulo: «aprende X desde cero por el precio de un café».
+- **Ads Library:** PE https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=PE&view_all_page_id=573628059172304
+- **Landing:** no verificada desde la nube (la API no trae URL); verificar en la PC si es grabado, plataforma, precio real y entrega.
+- Score ≥1/4 (oferta múltiple, formato sin verificar; hueco destino sin confirmar) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API).
+
+Señales del día ES (lun 12-21, A huella):
+- Ya con tarjeta, re-medidos: C-Ingeniería 837918803252851 PE 20/36 (manuales/Excel S/ 40-49; ahora con membresía 2027 y curso 12-22); TodoAprende 1393907173802691 MX 44/50 piso (est. 190); Estudiando+ 244436822091978 ≥12/50; Contabilidad Fácil Colombia 1485870234602161 7/12.
+- Diseñando Eventos 104933269211198 (USD, AR por voseo): 19/39, ≥11 fechas, kits imprimibles distintos cada semana (adviento, vuelta a clases, packaging de mates); sin oferta única → re-medir ~12-28.
+- Aula pro 1435516656305972 AR: 14/27 (packs Medicina 2027, SQL, Power BI, estadística, masaje; 6 fechas en cohorte); multi-SKU.
+- La Ciencia con Exemio 1082946798229524 15/31 y Exemio Ciencias 976249932237752 8/27: «Oferta especial» sin producto legible (no se suman); verificar en la PC.
+- Oficios del Futuro 462042323652161 AR: 12/12, 9 fechas, cierre WhatsApp (curso/megapack Excel), precio no dicho; Estudio Faro 1218325424707714 11/31 pero 3 fechas (lote); Taller en Mano 1437524082775086 USD 11/43 (15 talleres para empresas: ¿servicio o kit?); Daniel Vende PDF's 1001894859681772 11/11 en 2 días, solo «Chatea con nosotros» (¿persona?).
+- Ola «S/ 10» PE de 12-20/21 (Lanzamientos Digitales 4/9, Pro 2/27, Learn & Build Library 4/19): cohorte 0-4 cada una, re-medir ~12-28; Aprendia Guías Expertas y Guías Paso a Paso, CMDigital 0/50 (est. 84): cohorte desconocida por tope de 50.
+
 ### 🎯 «Pack de Mantenimiento Industrial» con IA (informes de falla, MTBF, AMEF, cronogramas, cuadros de mando) — Ingeniero Industrial con IA ES · `ia-ingenieria-industrial-es` · 2026-12-19 · sesión ES
 - **Qué es:** pack digital de prompts/plantillas con IA para ingenieros de mantenimiento y de obra (informe de falla, MTBF, AMEF, preventivos, cronograma/curva S, cuadro de mando, justificación de repuestos); ángulo «la IA arma el borrador, la firma es tuya»; USD; formato (PDF/Notion/Excel), precio y entrega no legibles por API.
 - **Por qué es ganador:** cohorte 7+ de **12 / ≥50 activos** (piso: la API devuelve 50 de 56; los más viejos quedan al final) en un solo page_id 1390987664108473 · ads creados 12-05 a 12-11 aún vivos (8-14 d, ≥8 fechas) y reposición hasta 12-17 (operador vivo) · mismo «Pack de Mantenimiento Industrial» repetido y creativos nuevos cada semana · página de marca (sin persona en los títulos).
