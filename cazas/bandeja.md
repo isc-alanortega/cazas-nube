@@ -523,6 +523,22 @@ EN 2026-11-24 (tarde): nada que pase la vara; se barrió printable planner, inst
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «Pflege Ausbildung» (material de estudio para el examen de Pflegeausbildung: 130 temas, examen escrito/oral/práctico, casos con solución) — Pflege Ausbildung DE · `operadores-eu` (re-medición, C) · 2026-12-22 · sesión EU
+- **Qué es:** «Lernbegleiter für die Pflegeausbildung»: 130 temas individuales, preparación de la Zwischenprüfung y del examen escrito/oral/práctico, «Fallbeispiele & Lösungen», «Expertenstandards in der Pflege»; ángulo «weniger Lernstress, mehr Sicherheit»; precio y formato (PDF vs. app/plataforma) no visibles (ads en EUR).
+- **Por qué es ganador:** DE cohorte 7+ **23/23 activos** · 3 fechas de creación (2026-07-12, 11-26 y 21 ads del 12-05 ≈17 d) · hay un ad de los últimos 30 d → pasa filtro zombi por API · ~12 títulos de copy distintos (rotación) · el 12-16 se había medido 39/39 (dejó 16 ads por el camino, núcleo sostenido).
+- **Qué hacer:** si la landing es PDF/guía barata: modelar «Lernbegleiter» de enfermería por examen y casos con solución · destino **DE** (ya vende ahí) y **FR/IT** (hueco: enfermería sin infoproducto con cohorte) · fuente DE; cruzar con `enfermeria-farmacologia-pdf` (molde ES).
+- **Ads Library:** DE https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=DE&view_all_page_id=111313235043678
+- **Landing:** embudo no verificado desde la nube (sin URL en el copy): verificar en la PC si es PDF, app o membresía, el precio y si hay cara de persona.
+- Score 3/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API).
+
+**Señales del día EU (2026-12-22, C operadores re-medición):**
+- Klarbedacht DE 1441807579016268: 9/27 (lote de 16 ads del 12-16 ~18:00 UTC entra a la cohorte el 12-23 tarde) → re-medir la corrida de la tarde / mañana 12-23; debería pasar de 10.
+- Grafetta PT 1519501427902439: 9/14 (lotes de 12-14/15 ya apagados; lote Árvore Genealógica ×5 del 12-19 entra ~12-26) · Psy.creativetherapy FR 1419550437915304 (ya tarjeta 12-18): 9/12, a 1 de la vara.
+- Guide Digitali IT 1426641303864879: 0/31 (CEI 64-8, lote nuevo 12-16 → 12-20; entra ~12-23/27) · La Cartella di Famiglia IT 1457693240759237: 0/18 (12-17 → 12-21; entra ~12-24).
+- Elevify IT/FR 1173579039169074: 0/50 piso (est. 137) fábrica multi-SKU «· 4 bonos» (colorimetría, velas, sublimación, micropigmentación, pastelería, gym) todos <6,9 d; re-medir 12-24.
+- Diagnóstico Certo PT 1298250496706583 (ya tarjeta 12-14): 24 activos, núcleo ≥21 con 7+ d, sigue vivo · Fred's Bauanleitungen DE: 7 ads, <10 · Lucas Ferreyra 1483490744846599: ACTIVE 0 en FR/DE/IT/PT (ALL 57), multi-nicho con nombre de persona, no se sigue.
+
 ### 🎯 «Workshops Prontos a Usar» (workshops y dinámicas de grupo listos para facilitadores) — Ready-to-Run Workshops PT · `kits-dinamicas-grupo-it` · 2026-12-21 tarde · sesión EU
 - **Qué es:** kit de workshops/sesiones y dinámicas de grupo ya escritos para quien dirige grupos (primera sesión sin ronda de presentaciones, sesión sobre bullying, workshop de empresa en 10 min, reunión de padres, preguntas de discusión); ángulo «la palestra se olvida, la dinámica queda»; precio y formato no visibles (cuenta en USD, copy en PT-PT).
 - **Por qué es ganador:** PT cohorte 7+ **25/25 activos** (no hay tope de API) · 4 fechas de creación (12-03, 12-04, 12-05, 12-10) · el más viejo ~19 d, el más nuevo ~11,6 d · pasa filtro zombi por API · ~15 ángulos de copy distintos (rotación activa) · **IT/FR/DE = 0** para esta página.
