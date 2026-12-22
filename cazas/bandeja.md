@@ -1144,6 +1144,8 @@ EU 2026-11-27 tarde (B haccp-restauracion): nada que pase la vara; se barrió HA
 - Crearis Digital (1111358908733137): 173 ads IT / 46 FR lanzados en <3 días, serie «X Illustré»; re-medir en 7 días.
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
+BR 2026-12-21 tarde (B mapas-visuais-br): nada que pase la vara; se barrió mapas visuais, mapas ilustrados pdf, guia visual pdf, biblioteca visual, esquemas ilustrados, mapas mentais para imprimir (6 consultas + 8 page_ids; todo con ads <7 d).
+
 BR 2026-12-21 (C operadores): nada que pase la vara; se re-midieron 14 page_ids BR (señales 12-15…12-19).
 - **Señales del día BR (2026-12-21 mañana, C operadores):** Felipe Almeida 161708517028980 15/50 piso (289 est., 6 fechas, título vacío, USD, nombre de persona; oferta no identificable por API: verificar snapshot en la PC) · Pedagogia Brincante 111537165215433 21/23 (un solo lote 12-10→12-13, «Cartas do Coração», semi-persona; producto/embudo no verificados; re-medir ~12-28) · Te Ensinando Hoje 1029427716910089 18/50 piso solo con ALL, hoy 0 activos · Nutri concursada 13/13 zombi (último ad 09-19) · Despezzas 32/50 app, no PDF · Guia Digital Prático 39/48 (ya tarjeta) · bajo la vara: Diagnóstico Automotivo 6/10, Manutenção Ilustrada 5/15, Pack para Empreendedores 5/18, Concurseiro Policial 6/9, Carlos Santos 8/8 · olas <4 d a re-medir ~12-28: ArqViva Projetos 0/50 piso (proyectos móveis, USD), Impulso Digital 0/8 (Kit Férias R$ 9,90).
 
