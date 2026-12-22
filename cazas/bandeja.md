@@ -25,6 +25,19 @@ histórico.
 ## Pendientes de revisión
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
+### 🎯 «700/800 Canva posts» por nicho profesional (packs de plantillas Canva para clínicas y coaches) — Viral Content Design US/GB · `mockups-plantillas-diseno-en` · 2026-12-21 tarde · sesión EN
+- **Qué es:** packs de «700 Canva Posts for Dental Clinics», «800 Mental Health Templates in Canva» (también en español), «700 Canva Posts for Fitness Coaches», travel content: calendario de posts editables en Canva, un pack por nicho profesional. Precio no visible en la API (verificar en la PC).
+- **Por qué es ganador:** cohorte 7+ US+GB **≥39 / 62** activos de un solo page_id (los 50 devueltos son un piso; 39 con 7+ d) · 6 fechas de creación (2026-11-20 → 12-21), 40 creados en los últimos 30 d (operador vivo) · página sin persona, multi-nicho · oferta legible en el título (entregable digital).
+- **Qué hacer:** modelar «pack de N posts Canva por oficio»; destino US/GB directo y llevarlo a DE/FR/IT/PT con oficios locales (Zahnarztpraxis, Physiotherapeut, Coach). Ángulo: número grande + nicho en el titular. Verificar precio y escalera en la PC.
+- **Ads Library:** [US](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=101868528855890&search_type=page&media_type=all) · [GB](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=GB&view_all_page_id=101868528855890&search_type=page&media_type=all)
+- **Landing:** no disponible por API (sin URL en el copy); verificar en la PC (formato, precio, upsells).
+- Score 1/4 (volumen 50+ no confirmado; hueco de arbitraje sin medir) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API (más viejo 2026-11-20 ≈ 31 d).
+
+**Señales del día EN (2026-12-21 tarde, B perforar mockups-plantillas-diseno-en):**
+- Akoya Assets 1291905627328525 re-medido US+GB: 35/38 (7 fechas, 19 creados en 30 d; ya tiene tarjeta del 12-14).
+- Low Light 686214054565138: 44/46 («Win $5K–$20K projects with a single pitch», 35 ads, 4 fechas); oferta ilegible y posible curso/persona; sin tarjeta, verificar en la PC.
+- Spreadsheetables 110233751896223 0/61 (lote <4 d, «6 free goal planners you can sell» = lead magnet PLR); Dental Brand Studio 810706939061042 0/50 (<2 d); Create Your Digital Dream 8/14 (reventa PLR); Wealth Ascension 6/16 (184 templates $3, ads <12 d); Avenoire Studio 5/5 (solo 2 fechas).
 EN 2026-12-20: nada que pase la vara; domingo = lint de la cola (sin búsquedas).
 ### 🎯 «3 guides in one kit» por oficio (kits de guías de referencia multi-oficio) — Magistium US · `guias-precios-oficios-en` · 2026-12-19 tarde · sesión EN
 - **Qué es:** fábrica de kits «3 <oficio> guides in one kit» con ganchos de dato técnico («Fuse blew? Don't fit a bigger one», «Power loss after refueling? Check fuel», «Dry pipe still holds water»): enfermería líder, mecánica naútica, edición de video, protección contra incendios, redes, ciberseguridad, inmobiliario, electricidad, pintura. Marca (no persona), moneda MXN; precio y formato (PDF vs. otro) no verificados.

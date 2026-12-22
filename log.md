@@ -256,3 +256,4 @@
 ## [2026-12-21] caza-auto | ES A huella → 2 candidatos a bandeja
 
 ## [2026-12-21] caza-auto | EU B perforar kits-dinamicas-grupo-it (tarde) → 1 candidato a bandeja
+## [2026-12-21] caza-auto | EN B perforar mockups-plantillas-diseno-en (tarde) → 1 candidato a bandeja
