@@ -258,3 +258,4 @@
 ## [2026-12-21] caza-auto | EU B perforar kits-dinamicas-grupo-it (tarde) → 1 candidato a bandeja
 ## [2026-12-21] caza-auto | EN B perforar mockups-plantillas-diseno-en (tarde) → 1 candidato a bandeja
 ## [2026-12-21] caza-auto | BR B mapas-visuais-br (tarde) → 0 candidatos a bandeja
+## [2026-12-21] caza-auto | ES B perforar mapas-plc-automatizacion-es (tarde) → 1 candidato a bandeja

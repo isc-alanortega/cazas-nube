@@ -1520,6 +1520,21 @@ BR 2026-11-25: nada que pase la vara; se barrió guia prático pdf, planilha pro
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Pack/curso «67 Skills Eléctricas» + software de potencia (ETAP, DIgSILENT) a S/ 9.90 – US$ 12 — Especialidad Para Profesionales PE · `skills-electricas-pe-es` (hijo de `mapas-plc-automatizacion-es`; hallado perforando) · 2026-12-21 tarde · sesión ES
+- **Qué es:** oferta de capacitación eléctrica de bajo ticket: «67 Skills Eléctricas | US$ 12 (luego US$ 20)», «ETAP + DIgSILENT PowerFactory», «Domina el mercado eléctrico: regulación y despacho económico», «Acceder al curso completo»; precios en soles («S/9.90», «S/10») y descuentos 80-90 %; formato (grabado vs. en vivo), plataforma y entrega no legibles por API.
+- **Por qué es ganador:** cohorte 7+ de **10 / 15 activos** (ALL = 15) en un solo page_id 425525520653204 · creados 05-02 → 12-07 (≥9 fechas) y reposición 12-18 y 12-21 (operador vivo) · mismo gancho de descuento relanzado desde mayo · página de marca genérica, sin persona en los títulos.
+- **Qué hacer:** observar y verificar en la PC antes de modelar · si es grabado: «pack de skills/tutoriales por especialidad de ingeniería a precio de impulso con tachado (US$ 12 → 20)» · fuente ES (PE) → destino sin medir (US/GB/DE/FR/IT/PT; keywords por barrer: `power systems analysis course`, `ETAP tutorial`) · ⚠ la cohorte justo toca la vara (10) y el producto no está confirmado.
+- **Ads Library:** PE https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=PE&view_all_page_id=425525520653204
+- **Landing:** no verificada desde la nube (la API no trae URL ni copy); verificar en la PC producto, formato (excluir si es en vivo/mentoría), precio real y si cierra por WhatsApp/Messenger.
+- Score ≥1/4 (cohorte en el mínimo, producto sin verificar; hueco destino sin confirmar) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API).
+
+Señales del día ES (lun 12-21 tarde, B mapas-plc-automatizacion-es):
+- Mapaclpladder 1253942927808210 (ya con tarjeta 12-08): sigue vivo, 14 ads en estas consultas con reposiciones 12-12 y 12-19.
+- Red de clones «250 mapas de …» <7 d (12-19): Idea Hub 1448790401653768 (PLC y Ladder, 4 ads) y Pure Project 1338093386051963 (variadores de frecuencia, 4 ads); Mapas Visuales Español 1523982440797857 (PE, «Sistema visual de automatización industrial», 0/7 en cohorte) y Manuel Javier 1454607767744115 (instalaciones eléctricas, 3 ads) → re-medir ~12-28.
+- Energía Maestra 1122467570947166: 10/18 en cohorte pero creativo «5/5» sin producto legible por API; no pasa el gate; verificar en la PC si interesa.
+- CMDigital 962417550298160: ≥50/70 activos, todos <8 d, multi-SKU docente/oficios (tomos + bonos, planillas): ola nueva, re-medir ~12-28.
+
 ### 🎯 Pack de 25 agendas 2027 imprimibles con reventa (más curso/club) — Agendas Imprimibles MX · `agendas-imprimibles-es` (nodo nuevo; hallado por huella) · 2026-12-21 · sesión ES
 - **Qué es:** pack de 25 agendas/planners 2027 en PDF para imprimir («paga 24, llévate 130 en valor», «70 diseños para ofrecer», «una agenda para cada clienta»): se vende para usar y para revender; segundo SKU «Curso por 29.99 USD» y «Club Imprimible»; precio del pack y entrega no legibles por API (MXN).
 - **Por qué es ganador:** cohorte 7+ de **18 / 31 activos** (completo, no topa en 50) en un solo page_id 637552659437337 · creados 08-24 → 12-19 (≥8 fechas) y reposición 12-19 (operador vivo) · mismo molde repetido («25 agendas 2027», «El precio por agenda te va a sorprender») en tandas desde agosto · canal gratis de WhatsApp como captación · página de marca, sin persona en los títulos.
