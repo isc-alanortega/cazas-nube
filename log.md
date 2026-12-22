@@ -262,3 +262,5 @@
 ## [2026-12-22] caza-auto | EN B perforar patrones-crochet-en → 2 candidatos a bandeja
 ## [2026-12-22] caza-auto | EU C operadores → 1 candidato a bandeja
 ## [2026-12-22] caza-auto | BR A huella → 2 candidatos a bandeja
+
+## [2026-12-22] caza-auto | ES B apuntes-salud-multisku-es → 2 candidatos a bandeja

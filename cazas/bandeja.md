@@ -1579,6 +1579,31 @@ BR 2026-11-25: nada que pase la vara; se barrió guia prático pdf, planilha pro
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «Anestesia en Orden» — plan de estudio por tomos para anestesia — Education Center + Brújula Anestesia (país no devuelto por la API) · `guias-anestesia-es` (nodo nuevo; hallado perforando) · 2026-12-22 · sesión ES
+- **Qué es:** serie de material de estudio de anestesia («Anestesia en Orden», «seis tomos en orden», «plan de estudio de 15 minutos por día», «Para la tecnicatura en Anestesia»); formato (PDF/tomos vs app) y precio no legibles por API; USD.
+- **Por qué es ganador:** cohorte 7+ de **33 / 50 activos** (piso, est. 66) en Education Center 1513019235218054 · 9 fechas de creación, más viejo ~16,5 d, más nuevo ~0,9 d · segunda página con la misma oferta: Brújula Anestesia 1391549697385538 15/35 (4 fechas, ~20,6 d) · páginas de marca sin persona en los títulos.
+- **Qué hacer:** observar y verificar en la PC antes de modelar (¿PDF por tomos o app/curso?) · si es PDF: «guía de estudio por tomos para residentes/técnicos de anestesia» · fuente ES (copy rioplatense) → destino sin medir (US/GB `anesthesia study guide`, DE/FR/IT/PT por barrer).
+- **Ads Library:** https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1513019235218054 · https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1391549697385538 (país no devuelto por la API)
+- **Landing:** no verificada desde la nube; verificar en la PC producto, formato, precio y si cierra por WhatsApp.
+- Score ≥2/4 (cohorte holgada; oferta sin verificar) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API).
+
+### 🎯 Guía de osteopatía equina (59 páginas + 2 cuadernos) — FemBooks (país no devuelto por la API) · `guias-osteopatia-equina-es` (nodo nuevo; hallado perforando) · 2026-12-22 · sesión ES
+- **Qué es:** guía de osteopatía/masaje para caballos en ES («Osteopatía equina · 59 páginas», «Ábrelo por la página 41», «Osteopatía equina + 2 cuadernos», «Tu primer año de osteopatía equina»); precio no legible (USD); formato PDF presumible por «páginas».
+- **Por qué es ganador:** cohorte 7+ de **≥26 / 50 activos** (piso; est. 122 con «equina») en un solo page_id 1428908536975654 · creados 12-13, 12-14, 12-15 y 12-16 (4 fechas), más viejo ~8,8 d (⚠ ola joven: re-medir) · página de marca sin persona; mismo operador corre multi-SKU veterinaria/masaje canino en EN · hermana nueva Mundo de Guías 1196281483568131 «118 páginas en PDF» (BRL, 1 ad).
+- **Qué hacer:** modelar «guía visual de un oficio animal (osteopatía equina) con cuadernos de bonus» · fuente ES → destino US/GB (FemBooks ya corre en EN: comparar) y DE/FR (`Pferd Osteopathie PDF`, `ostéopathie équine`) sin medir · verificar vigencia en ~12-26 (¿cruzan 14 d?).
+- **Ads Library:** https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1428908536975654 (país no devuelto por la API)
+- **Landing:** no verificada desde la nube; verificar en la PC formato, precio y entrega.
+- Score ≥2/4 (cohorte holgada pero ola de ~9 d) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API).
+
+Señales del día ES (mar 12-22 mañana, B apuntes-salud-multisku-es):
+- Nube Digital Latam 113171692103867: 9/50 piso (7 fechas, ~17,5 d; título solo estrellas, oferta ilegible); a 1 de la vara; re-medir ~12-24.
+- Atlas Visual de Ecografía 1473431252521778: 6/22 (+157 fichas lado a lado, ~15,7 d); re-medir ~12-26.
+- Top Bolivia Digital 571777549357257 (ya con tarjeta 12-10): sigue activo con reposición «Resumen Bioquímica»/«Resúmenes Odonto» el 12-21.
+- Nexo Académico 1499391136590239 («350 páginas por $3»): 0/11, ~3,8 d; Paola Smith 606723502518840 «72 láminas + 3 bonos» <3 d; re-medir ~12-26.
+- Eonline 1358423434015114 «consigue tu kit» 0/13 (más viejo 6,3 d, cruza 7 d hoy); Mapas Pro 1446827051840114 (WA) 0/13 <4 d; ola «Toda tu carrera de Medicina en un cuaderno» (Esencia Nabiyana PE; app, ya conocida).
+
 ### 🎯 Pack/curso «67 Skills Eléctricas» + software de potencia (ETAP, DIgSILENT) a S/ 9.90 – US$ 12 — Especialidad Para Profesionales PE · `skills-electricas-pe-es` (hijo de `mapas-plc-automatizacion-es`; hallado perforando) · 2026-12-21 tarde · sesión ES
 - **Qué es:** oferta de capacitación eléctrica de bajo ticket: «67 Skills Eléctricas | US$ 12 (luego US$ 20)», «ETAP + DIgSILENT PowerFactory», «Domina el mercado eléctrico: regulación y despacho económico», «Acceder al curso completo»; precios en soles («S/9.90», «S/10») y descuentos 80-90 %; formato (grabado vs. en vivo), plataforma y entrega no legibles por API.
 - **Por qué es ganador:** cohorte 7+ de **10 / 15 activos** (ALL = 15) en un solo page_id 425525520653204 · creados 05-02 → 12-07 (≥9 fechas) y reposición 12-18 y 12-21 (operador vivo) · mismo gancho de descuento relanzado desde mayo · página de marca genérica, sin persona en los títulos.
