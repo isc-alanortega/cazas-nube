@@ -1183,6 +1183,26 @@ EU 2026-11-27 tarde (B haccp-restauracion): nada que pase la vara; se barrió HA
 - Crearis Digital (1111358908733137): 173 ads IT / 46 FR lanzados en <3 días, serie «X Illustré»; re-medir en 7 días.
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
+### 🎯 Mapas visuais «96 mapas da lei da ANPD (LGPD)» — Murilo Tavares BR · `mapas-visuais-br` (hijo nuevo: lei-lgpd) · 2026-12-22 mañana · sesión BR
+- **Qué es:** pack PDF de mapas visuales/mentales de la LGPD («96 mapas visuais da lei da ANPD»; segundo SKU «60 mapas + 200 comunicados»); precio y entrega no legibles por API.
+- **Por qué es ganador:** BR cohorte 7+ de 11 / 21 activos · un solo page_id · 8 fechas de creación (12-02 a 12-22), ad más nuevo hoy → operador vivo · el mismo ad «96 mapas…» corre desde ~12-02 (20 d) · 2 SKUs.
+- **Qué hacer:** abrir snapshot y landing en la PC: ¿cara del vendedor (marca personal)?, ¿precio?, ¿PDF? Si limpio: «mapas visuales de RGPD/DSGVO» → DE/FR/IT/PT (regulación GDPR para pymes/DPO), luego US/GB (GDPR/CCPA visual guides).
+- **Ads Library por país:** BR https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1446583968539711
+- **Landing:** no verificada desde la nube (sin URL en el copy).
+- Score n/4 sin evaluar · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Riesgo: nombre de página = persona.
+
+### 🎯 PDFs ilustrados de bajo ticket multi-tema (MTC R$ 3,90 · prescrição de dieta R$ 3,90 · 38 NRs R$ 11,99 · costura) — MZ Materiais / Fernanda Ribeiro BR · `planillas-listas-br` (señal nueva) · 2026-12-22 mañana · sesión BR
+- **Qué es:** fábrica de PDFs ilustrados baratos: «50 Páginas Ilustradas da MTC» y «Atlas dos 12 Órgãos» R$ 3,90 (nuevos 12-22), «40 páginas visuais de Prescrição de Dieta» R$ 3,90, «As 38 NRs» R$ 11,99, guía de costura sin overloque.
+- **Por qué es ganador:** BR cohorte 7+ de 15 / 20 activos · un solo page_id · 4+ fechas (11-25 a 12-22) · ads de 25 d (NRs) a hoy (MTC) → operador vivo · ≥2 temas con precio ≤ R$ 12.
+- **Qué hacer:** ojo: el page_name cambió de Fernanda Ribeiro a MZ Materiais (cuenta reconvertida) y ninguna oferta suelta llega a 10 (nutrición 7). Verificar en la PC que el producto sea PDF real. Modelable: «atlas/mapas visuales de nutrición» a precio piso → US/GB/DE/FR (dietitian prescription visual guides); MTC solo si hay mercado; NRs no viaja (norma BR).
+- **Ads Library por país:** BR https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=844848748719291
+- **Landing:** no verificada desde la nube (sin URL en el copy).
+- Score n/4 sin evaluar · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube.
+
+- **Señales del día BR (2026-12-22 mañana, A huella):** Coordenação em Dia 1400073156518188 13/26 sigue vivo (ya tarjeta) · Planilhas Premium 112495725159611 7/12 (planillas editáveis; re-medir ~12-29) · Fórum Telecom 103866618404991 2/30 (cursos «5 Cursos R$ 97», lote 12-21; curso, no PDF) · lotes nuevos <7 d a re-medir ~12-29: Amei Cetim 106116018009037 0/10 (toucas R$ 67), Escola Pequena em Dia 132379866626002 0/11 (cobrança escolar), Biblioteca do Crescimento 1528850963638798 0/12, Guia Prático do Dia a Dia 1599006486631307 0/12 (gotejo R$ 27) · huella `mapas mentais`: CapiResumo, Christina Clark, Inglês Perfeito com Legenda, Doutor Mapas todos <7 d.
+
 BR 2026-12-21 tarde (B mapas-visuais-br): nada que pase la vara; se barrió mapas visuais, mapas ilustrados pdf, guia visual pdf, biblioteca visual, esquemas ilustrados, mapas mentais para imprimir (6 consultas + 8 page_ids; todo con ads <7 d).
 
 BR 2026-12-21 (C operadores): nada que pase la vara; se re-midieron 14 page_ids BR (señales 12-15…12-19).
