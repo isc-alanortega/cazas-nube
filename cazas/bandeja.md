@@ -25,6 +25,29 @@ histórico.
 ## Pendientes de revisión
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
+### 🎯 Bundles PDF de patrones de crochet («3,000+ patterns $22.90», «1200+ granny squares») — The Crochet Nook US/GB · `patrones-crochet-en` · 2026-12-22 · sesión EN
+- **Qué es:** packs PDF de patrones de crochet por categoría (3,000+ patrones $22.90, 500+ bolsos, 1200+ granny squares, 5000+ amigurumi, 135 llaveros; versiones en 4-5 idiomas). Entrega instantánea.
+- **Por qué es ganador:** cohorte 7+ **46 / 50** activos de un solo page_id (50 = piso, US y GB) · muchas fechas de creación (12-01 → 12-17), 4 ads de ~5 d (operador vivo) · ad más viejo ~40 d · oferta legible en el título · sin persona.
+- **Qué hacer:** modelar el «mega bundle por categoría» con precio ancla bajo; destino US/GB directo y llevarlo a DE/FR/IT/PT (Häkelanleitungen, modèles crochet, schemi uncinetto). Ángulo: número enorme + precio en el titular. Ojo: puede ser reventa de patrones; verificar procedencia en la PC.
+- **Ads Library:** [US](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=534358449768435&search_type=page&media_type=all) · [GB](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=GB&view_all_page_id=534358449768435&search_type=page&media_type=all)
+- **Landing:** no disponible por API (sin URL en el copy); verificar en la PC (precio real, upsells, licencia).
+- Score 2/4 (volumen sólido; embudo y arbitraje sin medir) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API (más viejo del lote ~18 d, un ad suelto ~40 d).
+
+### 🎯 Patrones PDF de crochet «90% Off» pieza por pieza — Cozy Crochet US/GB · `patrones-crochet-en` · 2026-12-22 · sesión EN
+- **Qué es:** un patrón PDF de crochet por anuncio (bolsos, cardigan, mantas de bebé, llaveros, mega bundle) con ancla «90% Off». Precio no visible en la API.
+- **Por qué es ganador:** cohorte 7+ **21 / 23** activos de un solo page_id (no es piso; mismos ads en US y GB) · olas desde 2026-05 (ad más viejo ~150 d) y 2 ads de 12-19 (operador vivo) · sin persona.
+- **Qué hacer:** modelar «patrón nuevo cada semana con descuento ancla» y bundle como cierre; destino US/GB y moldes DE/FR/IT/PT. Verificar precio, catálogo y si es tienda propia o Etsy.
+- **Ads Library:** [US](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=729470303593432&search_type=page&media_type=all) · [GB](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=GB&view_all_page_id=729470303593432&search_type=page&media_type=all)
+- **Landing:** no disponible por API; verificar en la PC.
+- Score 1/4 (ancla de precio sin verificar; ads suelen ser 1 por patrón) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API.
+
+**Señales del día EN (2026-12-22, B perforar patrones-crochet-en):**
+- Emily Carter 102512831965369: ≥5/50 piso, mezcla recetas (excluido) + crochet «Buy 1 Get 2 Free $19.90»; persona; sin tarjeta.
+- The Knitter's Treasure Chest 1289737737563235 («5,200 knitting patterns», ~40 ads): 0/50 piso, todos ≤4,3 d (lote 12-18); re-medir ~12-26.
+- Crocheversestore 1430149753520577 0/14 (packs $2.99–$8.99, <5 d); Mary Annette 373508112511222 0/50 (persona, <5 d); Crochet Area 101686945350984 («440+ patterns $9.99») y Crochins 964526366752162 (30-40 patrones PDF) <2 d; re-medir ~12-26.
+
 ### 🎯 «700/800 Canva posts» por nicho profesional (packs de plantillas Canva para clínicas y coaches) — Viral Content Design US/GB · `mockups-plantillas-diseno-en` · 2026-12-21 tarde · sesión EN
 - **Qué es:** packs de «700 Canva Posts for Dental Clinics», «800 Mental Health Templates in Canva» (también en español), «700 Canva Posts for Fitness Coaches», travel content: calendario de posts editables en Canva, un pack por nicho profesional. Precio no visible en la API (verificar en la PC).
 - **Por qué es ganador:** cohorte 7+ US+GB **≥39 / 62** activos de un solo page_id (los 50 devueltos son un piso; 39 con 7+ d) · 6 fechas de creación (2026-11-20 → 12-21), 40 creados en los últimos 30 d (operador vivo) · página sin persona, multi-nicho · oferta legible en el título (entregable digital).
