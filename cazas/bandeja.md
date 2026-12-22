@@ -487,6 +487,22 @@ EN 2026-11-24 (tarde): nada que pase la vara; se barrió printable planner, inst
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «Workshops Prontos a Usar» (workshops y dinámicas de grupo listos para facilitadores) — Ready-to-Run Workshops PT · `kits-dinamicas-grupo-it` · 2026-12-21 tarde · sesión EU
+- **Qué es:** kit de workshops/sesiones y dinámicas de grupo ya escritos para quien dirige grupos (primera sesión sin ronda de presentaciones, sesión sobre bullying, workshop de empresa en 10 min, reunión de padres, preguntas de discusión); ángulo «la palestra se olvida, la dinámica queda»; precio y formato no visibles (cuenta en USD, copy en PT-PT).
+- **Por qué es ganador:** PT cohorte 7+ **25/25 activos** (no hay tope de API) · 4 fechas de creación (12-03, 12-04, 12-05, 12-10) · el más viejo ~19 d, el más nuevo ~11,6 d · pasa filtro zombi por API · ~15 ángulos de copy distintos (rotación activa) · **IT/FR/DE = 0** para esta página.
+- **Qué hacer:** modelar «workshops/dinámicas prontas para facilitadores de grupo» con el ángulo «sesión ya hecha, sin improvisar» · destino **DE, FR e IT** (hueco: «Gruppenspiele», «dynamiques groupe», «dinamiche gruppo» sin infoproducto en ACTIVE; solo Laboratori Pronti IT, ya apagado el 12-02) · luego US/GB · fuente PT.
+- **Ads Library:** PT https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=PT&view_all_page_id=1529873870200514
+- **Landing:** embudo no verificado desde la nube (sin URL en el copy): verificar en la PC precio, PDF vs. membresía/curso en vivo, y si hay cara de persona.
+- Score 3/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API).
+
+**Señales del día EU (2026-12-21 tarde, B perforar `kits-dinamicas-grupo-it`):**
+- Laboratori Pronti IT 1382771494909214 (ya tarjeta 12-02): ACTIVE 0, ALL 446; último ad creado 12-02 (~19 d) → apagada (cementerio); el molde sigue en PT.
+- Lumen Akasha 476060365588167: misma fábrica de copy («Stop winging your workshops», «80 group activities», «Arrêtez d'improviser vos ateliers»); ≥50 activos piso en FR/IT/DE/PT, SKU de dinámicas ≈14 ads de 10-12 d en ES/EN/FR; multi-SKU esotérico (Akasha, Flores de Bach, biodescodificación, Chi Kung) → borde religión, no va como tarjeta.
+- Mind and Soul IT 1257520857450703 («Il kit per le tue sedute», ~11 ads, 2,5-5 d) y Leonardo Visconti PT 1393881437145655 («250 dinâmicas de primeiros socorros prontas», persona; 1 d): <7 d, re-medir ~12-28.
+- Vision Digital PT 1203386012859628 («48 dinâmicas com diagrama», <2 d) e Ikigai Lab 937374792795819 (6 ads «+60 dinámicas retiros holísticos» de ~41 d + 6 de hoy): sin cohorte.
+- ProfessionalHub PT 1326720760533367: ACTIVE 0 (la ola de clones del 12-01 se apagó).
+
 ### 🎯 «210 Schede Visive per Professionisti delle Chiavi Auto» (fichas visuales PDF de llaves de auto) — Centro Chiavi Auto Italia IT · `fichas-chiavi-auto-it` · 2026-12-21 · sesión EU
 - **Qué es:** pack de 210 fichas visuales (una por llave/modelo/procedimiento) para cerrajeros y técnicos de llaves de auto; un solo título de producto en los 116 ads; precio no visible (cuenta en BRL = operador brasileño que localiza el molde «N fichas visuales por oficio»).
 - **Por qué es ganador:** IT cohorte 7+ **≥50/116 activos** (piso por tope API; los 50 visibles son todos 7+ d) · ≥5 fechas de creación (12-04 a 12-09; ~35 ads del 12-07 y ~25 del 12-09) · el más viejo visible ~17 d · pasa filtro zombi por API · **sin competidor en DE/PT** (4 consultas nativas + ALL = 0) · hermana FR «Centre Clés Auto France» 142 activos, un solo lote del 12-10 (señal, no cuenta) · **riesgo:** ventana corta (~17 d), molde saturable.

@@ -254,3 +254,5 @@
 ## [2026-12-21] caza-auto | EU B perforar fichas-obd2-mecanica → 1 candidato a bandeja
 ## [2026-12-21] caza-auto | BR C operadores señales-br → 0 candidatos a bandeja
 ## [2026-12-21] caza-auto | ES A huella → 2 candidatos a bandeja
+
+## [2026-12-21] caza-auto | EU B perforar kits-dinamicas-grupo-it (tarde) → 1 candidato a bandeja
