@@ -25,6 +25,17 @@ histórico.
 ## Pendientes de revisión
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
+### 🎯 Práctica de exámenes de certificación (ATI TEAS, Phlebotomy CPT, ASWB, CNA, BCBA, EMT/NREMT, FAA 107) — Prepia US/GB · `exam-prep-certificaciones-en` · 2026-12-23 mañana · sesión EN
+- **Qué es:** material de práctica por examen de certificación (enfermería, flebotomía, trabajo social, conducta, emergencias, dron). Un SKU por examen, 3 variantes de título por SKU. **Formato no determinado: puede ser app/banco de preguntas por suscripción, no PDF.**
+- **Por qué es ganador:** cohorte 7+ **24 / 50** activos de un solo page_id (50 = piso; est. 234) · 4 fechas de creación, 50 ads <30 d (operador vivo) · ad más viejo ~14 d · marca sin persona.
+- **Qué hacer:** si es PDF/banco descargable, modelar «un examen = un pack de práctica» a precio bajo; destino US/GB y moldes locales DE/FR/IT/PT (exámenes de Pflege, concursos). Si es SaaS, tirar.
+- **Ads Library:** [US](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=692616273939733&search_type=page&media_type=all) · [GB](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=GB&view_all_page_id=692616273939733&search_type=page&media_type=all)
+- **Landing:** no disponible por API (sin URL en el copy); verificar en la PC (PDF vs app, precio).
+- Score 2/4 (volumen y fechas; longevidad corta, embudo y tipo sin verificar) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API (más viejo ~14 d; ya señal 12-17).
+
+**Señales del día EN (2026-12-23 mañana, C re-medición por page_id):** Construction Made Simple 1471876469333115 US 9/12 (4 fechas, ~23 d; a 1 de la vara; re-medir ~12-26) · Doll Closet Studio 1398878209983264 9/33 (patrón PDF muñeca 18", 4 fechas, ~15 d; a 1 de la vara; re-medir ~12-26) · Clinical Documentation Kit 1500449439816931 9/14 (5 fechas, ~21 d; a 1 de la vara) · SigmaSmart.en 5/12 (130 gym exercises, 156 Pilates classes) · Studio Facile 1272162682644374 0 activos (ALL 12/50 piso, apagada hace ~4 d) · Download Studio 1344017652136102 cohorte 2/50 (multi-SKU en ráfagas, ya señal) · Smarter Guides HQ 0/50 (todo <3 d; lotes diarios, ~1256 est.) · Fenix Library 0/50 (todo creado hoy; ya tarjeta 12-22) · Drawnleaf 1324183297455293, Skillsheet Books 1547865888403227, learndigital.shop, Notorio Media, Rebecca Collins, Elizabeth Bilbao: 0/50 piso, todo <6 d, lotes de «N Illustrated + 2 bonus books»/currículos (re-medir ~12-28) · Stitch Well 0/50 (<4 d) · Emily Carter 0/17 (oferta mezclada, $19.99 AI bundle).
+
 ### 🎯 Guías «drawn · 59 pages» por tema (Route 66 trip plan, Ham Extra + 2 bonus books) — Fenix Library US · `guias-visuales-oficios-multi-sku` · 2026-12-22 tarde · sesión EN
 - **Qué es:** guías ilustradas de ~56-59 páginas por tema de nicho (plan de viaje Route 66; examen de radioaficionado «Ham Extra Visual Explainer + 2 bonus books»; HVAC, RV power, NFPA 70B, septic). Formato y precio no visibles por API.
 - **Por qué es ganador:** Route 66 **12 / 12** activos US con 7+ días (ad más viejo ~25 d, 3 fechas de creación) · Ham Extra **≥15 / 67** US 7+ d (piso de 50 vistos; lote de ~11 d) · multi-SKU con lotes nuevos hoy (operador vivo) · marca sin persona.
