@@ -25,6 +25,26 @@ histórico.
 ## Pendientes de revisión
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
+### 🎯 Guías «drawn · 59 pages» por tema (Route 66 trip plan, Ham Extra + 2 bonus books) — Fenix Library US · `guias-visuales-oficios-multi-sku` · 2026-12-22 tarde · sesión EN
+- **Qué es:** guías ilustradas de ~56-59 páginas por tema de nicho (plan de viaje Route 66; examen de radioaficionado «Ham Extra Visual Explainer + 2 bonus books»; HVAC, RV power, NFPA 70B, septic). Formato y precio no visibles por API.
+- **Por qué es ganador:** Route 66 **12 / 12** activos US con 7+ días (ad más viejo ~25 d, 3 fechas de creación) · Ham Extra **≥15 / 67** US 7+ d (piso de 50 vistos; lote de ~11 d) · multi-SKU con lotes nuevos hoy (operador vivo) · marca sin persona.
+- **Qué hacer:** modelar «un tema = una guía dibujada de ~58 págs + 2 bonos»; destino US/GB directo (GB hoy 0 en estos SKUs: hueco) y llevar el molde a DE/FR/IT/PT (exámenes locales, rutas/viajes por país). Ángulo: «explained in 56 pages» + bonos.
+- **Ads Library:** [US](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=1455853117614278&search_type=page&media_type=all) · [GB](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=GB&view_all_page_id=1455853117614278&search_type=page&media_type=all)
+- **Landing:** no disponible por API (sin URL en el copy); verificar en la PC (precio, formato PDF vs app, bonos).
+- Score 3/4 (longevidad y volumen; embudo sin verificar) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API (Route 66 ~25 d; Ham Extra 15 ads ~11 d).
+
+### 🎯 Guías «Flyer ID & A2 CofC / UK Drone Rules» y «Read Your Hive» — Smarter Guides HQ GB+US · `guias-visuales-oficios-multi-sku` · 2026-12-22 tarde · sesión EN
+- **Qué es:** red de guías «field guide, drawn» por regulación/oficio con un SKU nuevo cada pocos días (drone UK, apicultura, BS 7671, H&S at Work, ETF, hematología…). Precio no visible por API.
+- **Por qué es ganador:** UK Drone Rules **15 / 28** activos GB 7+ d (14 por delivery) · Read Your Hive **17 / 17** US 7+ d (12 por delivery) · 1.193 ads activos en total · una sola página.
+- **Qué hacer:** modelar «guía por norma local + 15 ads por SKU»; destino GB (UK Drone/BS 7671) y US; luego DE/FR/IT/PT con la norma nacional. Ojo: lotes creados en ráfaga de ~40 s, ad más viejo visto ~16 d; **longevidad corta, red de olas** — re-medir ~12-26 antes de decidir.
+- **Ads Library:** [GB](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=GB&view_all_page_id=1459644813890377&search_type=page&media_type=all) · [US](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=1459644813890377&search_type=page&media_type=all)
+- **Landing:** no disponible por API; verificar en la PC.
+- Score 2/4 (volumen sólido; longevidad corta, embudo sin verificar) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API (lotes de ~7,4-7,7 d).
+
+**Señales del día EN (2026-12-22 tarde, B perforar guias-visuales-oficios-multi-sku):** By Made Simple 1335135919689466 41 activos todos <1 d (regenerados; cohorte 0; ya tarjeta 12-01) · Stockman's Eye 1441934369008955 0 activos (ALL 115, último ~21 d: apagado) · Smarter Guides HQ Drone Rules US 25 ads cruzan 7 d hoy (re-medir ~12-24) · Fenix GB 0 en Route 66 y Ham Extra (hueco GB) · `chicken keeping guide pdf`, `electrician visual guide` = 0; `farrier guide pdf` = 1 ad de suplementos.
+
 ### 🎯 Bundles PDF de patrones de crochet («3,000+ patterns $22.90», «1200+ granny squares») — The Crochet Nook US/GB · `patrones-crochet-en` · 2026-12-22 · sesión EN
 - **Qué es:** packs PDF de patrones de crochet por categoría (3,000+ patrones $22.90, 500+ bolsos, 1200+ granny squares, 5000+ amigurumi, 135 llaveros; versiones en 4-5 idiomas). Entrega instantánea.
 - **Por qué es ganador:** cohorte 7+ **46 / 50** activos de un solo page_id (50 = piso, US y GB) · muchas fechas de creación (12-01 → 12-17), 4 ads de ~5 d (operador vivo) · ad más viejo ~40 d · oferta legible en el título · sin persona.
