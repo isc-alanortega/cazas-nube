@@ -274,6 +274,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-12-22 tarde | EU | B perforar (tarde; virgen EU todos <7 d → superficial EU libre más viejo: kit-documentos-consultorio-pt, último toque 12-02) | kit-documentos-consultorio-pt | en curso | en curso | en curso |
 | 2026-12-22 tarde | EN | B perforar (tarde; virgen EN todos <7 d → superficial EN libre más viejo: guias-visuales-oficios-multi-sku, último toque 12-01) | guias-visuales-oficios-multi-sku | en curso | en curso | en curso |
 | 2026-12-22 mañana | ES | B perforar (mar; virgen ES libre ≥7 d más viejo: apuntes-salud-multisku-es, último toque 12-10) | apuntes-salud-multisku-es | 5 consultas nativas ×9 países ACTIVE (apuntes anatomía, resúmenes bioquímica/odontología, apuntes fisiología, láminas anatomía pdf) + `equina` y `guía equina caballos pdf` + 12 page_ids (subagente) | 2 tarjetas: Education Center + Brújula Anestesia 33/50 piso (Anestesia en Orden) · FemBooks equina ≥26/50 piso; señales Nube Digital Latam 9/50, Atlas Ecografía 6/22 | profundo (hijos guias-anestesia-es, guias-osteopatia-equina-es) |
 | 2026-12-22 mañana | BR | A huella (mar) | — | 4 huellas (guia prático pdf, planilha pronta, acesso vitalício, mapas mentais) + ~22 page_ids (subagente) | 2 tarjetas: Murilo Tavares BR 11/21 (mapas LGPD/ANPD) · MZ Materiais BR 15/20 (PDFs R$ 3,90 multi-tema); señales Coordenação em Dia 13/26, Planilhas Premium 7/12 | sin nodo; huellas anchas = ruido (top-50 todo <48 h) |
