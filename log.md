@@ -264,3 +264,4 @@
 ## [2026-12-22] caza-auto | BR A huella → 2 candidatos a bandeja
 
 ## [2026-12-22] caza-auto | ES B apuntes-salud-multisku-es → 2 candidatos a bandeja
+## [2026-12-22] caza-auto | EU B perforar kit-documentos-consultorio-pt (tarde) → 0 candidatos a bandeja

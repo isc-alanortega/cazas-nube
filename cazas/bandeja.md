@@ -522,6 +522,7 @@ EN 2026-11-24 (tarde): nada que pase la vara; se barrió printable planner, inst
 - Planuppro (101376582798836) 10 ads y Charles Whitmore (1367971366405651) 7 ads: bundles digitales de <2 días, sin cohorte.
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
+EU 2026-12-22 tarde: nada que pase la vara; se barrió kits de documentos de consultorio (nutri/fisio/psico) en PT, IT, FR, DE; Kit de Documentos do Consultório PT quedó apagado (ACTIVE 0, ALL 83).
 
 ### 🎯 «Pflege Ausbildung» (material de estudio para el examen de Pflegeausbildung: 130 temas, examen escrito/oral/práctico, casos con solución) — Pflege Ausbildung DE · `operadores-eu` (re-medición, C) · 2026-12-22 · sesión EU
 - **Qué es:** «Lernbegleiter für die Pflegeausbildung»: 130 temas individuales, preparación de la Zwischenprüfung y del examen escrito/oral/práctico, «Fallbeispiele & Lösungen», «Expertenstandards in der Pflege»; ángulo «weniger Lernstress, mehr Sicherheit»; precio y formato (PDF vs. app/plataforma) no visibles (ads en EUR).
