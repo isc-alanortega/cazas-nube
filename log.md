@@ -269,3 +269,5 @@
 ## [2026-12-22] caza-auto | EN B perforar guias-visuales-oficios-multi-sku (tarde) → 2 candidatos a bandeja
 
 ## [2026-12-22] caza-auto | BR B perforar mapas-ingles-br (tarde) → 0 candidatos a bandeja
+
+## [2026-12-22] caza-auto | ES B perforar guias-viaje-casa-rodante-es (tarde) → 0 candidatos a bandeja

@@ -1604,6 +1604,13 @@ BR 2026-11-25: nada que pase la vara; se barrió guia prático pdf, planilha pro
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+ES 2026-12-22 tarde: nada que pase la vara; se barrió casa rodante/autocaravana/campings/motorhome/camper/overlanding/rutas moto/escapadas/itinerarios ×9 países (`guias-viaje-casa-rodante-es`).
+
+**Señales del día ES (2026-12-22 tarde):**
+- Pasaporte Argentina (1397444063445248) AR: re-medición de la tarjeta del 12-14, ahora 11/17 (antes 15/37); sigue sobre 10 pero con arsenal más chico; formato PDF/app aún sin verificar.
+- Clones del molde, todos bajo la vara: Rutas Argentinas (1426520770555457) AR 0/13 (~6,8 d), España en Ruta (1521367051055454) ES 1/7, México en Ruedas 0/4, Vivir Viajando Turismo (1247266355129544) AR 0/8 (<5 d, «Descarga tu PDF + bono»); re-medir ~2026-12-29.
+- NōK Guide (1269148266283747) CL 4/4 en un solo lote (~12 d, $14.990 CLP, 166 págs + 5 bonus); Meu MotorHome 9/9 posible zombi (ads de ~53 d, ninguno de los últimos 30).
+
 ### 🎯 «Anestesia en Orden» — plan de estudio por tomos para anestesia — Education Center + Brújula Anestesia (país no devuelto por la API) · `guias-anestesia-es` (nodo nuevo; hallado perforando) · 2026-12-22 · sesión ES
 - **Qué es:** serie de material de estudio de anestesia («Anestesia en Orden», «seis tomos en orden», «plan de estudio de 15 minutos por día», «Para la tecnicatura en Anestesia»); formato (PDF/tomos vs app) y precio no legibles por API; USD.
 - **Por qué es ganador:** cohorte 7+ de **33 / 50 activos** (piso, est. 66) en Education Center 1513019235218054 · 9 fechas de creación, más viejo ~16,5 d, más nuevo ~0,9 d · segunda página con la misma oferta: Brújula Anestesia 1391549697385538 15/35 (4 fechas, ~20,6 d) · páginas de marca sin persona en los títulos.
