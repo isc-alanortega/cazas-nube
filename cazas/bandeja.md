@@ -1620,6 +1620,15 @@ BR 2026-11-25: nada que pase la vara; se barrió guia prático pdf, planilha pro
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+ES 2026-12-23 mañana: nada que pase la vara; se re-midieron 19 page_ids de señales/tarjetas ES (modo C).
+
+**Señales del día ES (2026-12-23 mañana, C operadores):**
+- Anestesia en Orden sigue creciendo (ya con tarjeta 12-22): Education Center 1513019235218054 28/50 piso (9 fechas) y Brújula Anestesia 1391549697385538 25/35 (antes 15/35).
+- Ya con tarjeta, estables: Agendas Imprimibles 18/31, NuBook 42/50 piso, Pasaporte Argentina 11/29, Especialidad Para Profesionales PE 10/14 (en el mínimo).
+- FemBooks 1428908536975654 (osteopatía equina, tarjeta 12-22): los 50 visibles de 1483 son nosework/sociocomunitaria <3 d, cohorte vista 0; la oferta equina salió de la ventana de la API → verificar en la PC.
+- Atlas Visual de Ecografía y Pure Project: ACTIVE 0 (apagados). Idea Hub 0/4, Mapas Visuales Español 0/9, CMDigital 0/50 de 85: sin cohorte.
+- Oferta ilegible o multi-SKU con cohorte ≥10 (no pasan gate): Nube Digital Latam 113171692103867 23/52 (solo estrellas), Energía Maestra 10/18 (solo «5/5»), La Ciencia con Exemio 12/33 («Oferta Especial»), Diseñando Eventos 15/28, Aula pro 14/27, Taller en Mano/Aula Lista 18/47 (2 fechas, ¿servicio?).
+
 ES 2026-12-22 tarde: nada que pase la vara; se barrió casa rodante/autocaravana/campings/motorhome/camper/overlanding/rutas moto/escapadas/itinerarios ×9 países (`guias-viaje-casa-rodante-es`).
 
 **Señales del día ES (2026-12-22 tarde):**

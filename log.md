@@ -276,3 +276,5 @@
 ## [2026-12-23] caza-auto | EN C operadores (re-medición) → 1 candidato a bandeja
 
 ## [2026-12-23] caza-auto | BR B gestion-escolar-pdde-br → 0 candidatos a bandeja
+
+## [2026-12-23] caza-auto | ES C operadores → 0 candidatos a bandeja
