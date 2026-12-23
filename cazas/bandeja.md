@@ -1216,6 +1216,10 @@ EU 2026-11-27 tarde (B haccp-restauracion): nada que pase la vara; se barrió HA
 - Crearis Digital (1111358908733137): 173 ads IT / 46 FR lanzados en <3 días, serie «X Illustré»; re-medir en 7 días.
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
+BR 2026-12-23 (mañana, B gestion-escolar-pdde-br): nada que pase la vara; se barrió PDDE prestação de contas, PPP modelo, conselho escolar, regimento, plano de gestão 2027, kit coordenadora creche (13 consultas + 10 page_ids).
+
+Señales del día BR (mañana 12-23): Missão Inspirar 415148285022996 4/44 (≈40 ads «Comece 2027 com a equipe engajada» nacidos 12-16, cruzan 7 d hoy; producto no legible; re-medir en la tarde 12-23) · Augusto Santos 28/32 (Guia Visual PDDE, ya tarjeta, creció) · Na Sala da Prô ≥32/58 (ya tarjeta; SKU nuevo Combo PPP 2027) · Coordenação Pronta 1/50 visibles (ola regenerada; ya tarjeta) · Resumoverso 0/22 («+220 documentos prontos para a direção 2027», USD, ad más viejo ~6 d; re-medir ~12-26) · Rota da Aprovação 0/9 (Guia de Despesas PDDE 2027, <2 d; re-medir ~12-30) · Editora Lumina 0/6 (R$ 19,90, <3 d) · Inclusão na Prática 0/50 piso (fábrica multi-profesión, <2 d).
+
 BR 2026-12-22 (tarde, B mapas-ingles-br): nada que pase la vara; se barrió mapas mentais inglês, apostila inglês pdf, mapas espanhol, inglês colorindo, inglês para viagem, vocabulário inglês, inglês iniciantes (7 consultas + 3 page_ids).
 
 Señales del día BR (tarde): Fluente com Legenda 837003542818622 27/50 piso (copy vacío, USD, ya señalado como app/método dudoso; embudo no verificable) · ola «+300 mapas mentais de inglês» de ≥6 páginas hermanas nacida 12-21/22 (Foco Total, Inglês Perfeito com Legenda, Ateliê Imprimível R$ 24,90, Facilita o dia, Inglês Visual), re-medir ~12-29 · Escola de Idiomas 6/13 (cursos Espanhol/Italiano, USD).
