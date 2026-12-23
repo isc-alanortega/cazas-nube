@@ -542,6 +542,7 @@ EN 2026-11-24 (tarde): nada que pase la vara; se barrió printable planner, inst
 - Planuppro (101376582798836) 10 ads y Charles Whitmore (1367971366405651) 7 ads: bundles digitales de <2 días, sin cohorte.
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
+EU 2026-12-23 mañana: nada que pase la vara; se barrió A huella (Checkliste/Handbuch/Vorlagen DE, fiches/modèles FR, guida/schede/modelli IT, guia/fichas/planeador PT). Señales: Klarbedacht DE 9/25 (entra a 10 hoy ~18:00 UTC → re-medir tarde/mañana); Guia Prático do Dia a Dia PT 0/13 (kit 22 documentos 17,90 €, entra ~12-28); Nick Chad DE 2/~20 (nombre de persona).
 EU 2026-12-22 tarde: nada que pase la vara; se barrió kits de documentos de consultorio (nutri/fisio/psico) en PT, IT, FR, DE; Kit de Documentos do Consultório PT quedó apagado (ACTIVE 0, ALL 83).
 
 ### 🎯 «Pflege Ausbildung» (material de estudio para el examen de Pflegeausbildung: 130 temas, examen escrito/oral/práctico, casos con solución) — Pflege Ausbildung DE · `operadores-eu` (re-medición, C) · 2026-12-22 · sesión EU

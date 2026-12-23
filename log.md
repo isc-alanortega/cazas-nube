@@ -271,3 +271,4 @@
 ## [2026-12-22] caza-auto | BR B perforar mapas-ingles-br (tarde) → 0 candidatos a bandeja
 
 ## [2026-12-22] caza-auto | ES B perforar guias-viaje-casa-rodante-es (tarde) → 0 candidatos a bandeja
+## [2026-12-23] caza-auto | EU A huella → 0 candidatos a bandeja
