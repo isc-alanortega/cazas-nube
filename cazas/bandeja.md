@@ -1204,6 +1204,10 @@ EU 2026-11-27 tarde (B haccp-restauracion): nada que pase la vara; se barrió HA
 - Crearis Digital (1111358908733137): 173 ads IT / 46 FR lanzados en <3 días, serie «X Illustré»; re-medir en 7 días.
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
+BR 2026-12-22 (tarde, B mapas-ingles-br): nada que pase la vara; se barrió mapas mentais inglês, apostila inglês pdf, mapas espanhol, inglês colorindo, inglês para viagem, vocabulário inglês, inglês iniciantes (7 consultas + 3 page_ids).
+
+Señales del día BR (tarde): Fluente com Legenda 837003542818622 27/50 piso (copy vacío, USD, ya señalado como app/método dudoso; embudo no verificable) · ola «+300 mapas mentais de inglês» de ≥6 páginas hermanas nacida 12-21/22 (Foco Total, Inglês Perfeito com Legenda, Ateliê Imprimível R$ 24,90, Facilita o dia, Inglês Visual), re-medir ~12-29 · Escola de Idiomas 6/13 (cursos Espanhol/Italiano, USD).
+
 ### 🎯 Mapas visuais «96 mapas da lei da ANPD (LGPD)» — Murilo Tavares BR · `mapas-visuais-br` (hijo nuevo: lei-lgpd) · 2026-12-22 mañana · sesión BR
 - **Qué es:** pack PDF de mapas visuales/mentales de la LGPD («96 mapas visuais da lei da ANPD»; segundo SKU «60 mapas + 200 comunicados»); precio y entrega no legibles por API.
 - **Por qué es ganador:** BR cohorte 7+ de 11 / 21 activos · un solo page_id · 8 fechas de creación (12-02 a 12-22), ad más nuevo hoy → operador vivo · el mismo ad «96 mapas…» corre desde ~12-02 (20 d) · 2 SKUs.
