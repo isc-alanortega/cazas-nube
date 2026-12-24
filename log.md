@@ -286,3 +286,5 @@
 ## [2026-12-23] caza-auto | ES B fichas-paso-a-paso-aprendia-es (tarde) → 0 candidatos a bandeja
 ## [2026-12-24] caza-auto | EN A huella → 1 candidato a bandeja
 ## [2026-12-24] caza-auto | EU B lernkarten-examen-de → 1 candidato a bandeja
+
+## [2026-12-24] caza-auto | BR C operadores señales-br → 0 candidatos a bandeja

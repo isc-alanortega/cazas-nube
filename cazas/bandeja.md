@@ -1275,6 +1275,10 @@ EU 2026-11-27 tarde (B haccp-restauracion): nada que pase la vara; se barrió HA
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+BR 2026-12-24 (mañana, C operadores): nada que pase la vara; se re-midieron 16 page_ids BR (Missão Inspirar, Clubinho da Família, Aulas para Professores, Coordenação em Dia, Resumoverso, Lição Kids, Murilo Tavares y otras).
+
+Señales del día BR (mañana 12-24): Aulas para Professores 105485752297791 11/16, 3 fechas, «aulas prontas / vitalício acaba 31/12», plataforma, embudo no verificado; re-medir ~12-31 · Clubinho da Família 27/30, copy solo «Saiba mais», último ad 12-04, oferta ilegible · Missão Inspirar 32/32 pero 2 fechas y oferta ilegible · Coordenação em Dia 15/22 (ya tarjeta, sigue vivo) · Guia Digital Prático 14/14 con ad más nuevo 11-05: posible zombi (ya tarjeta) · Resumoverso 3/19 · Pedagogia Brincante ACTIVE 0 · Libras Fácil com Renata Domingues 213564588777666 («36 aulas, acesso vitalício R$47») sin medir.
+
 ### 🎯 Apostilas de matemática 1º-6º ano para imprimir — Lição Kids BR · `kits-profesores-br` · 2026-12-23 tarde · sesión BR
 - **Qué es:** apostilas PDF de matemática 1º al 6º ano (272 páginas + gabarito + bonos); precio no legible (embudo por comentario «Comenta: eu quero»).
 - **Por qué es ganador:** BR cohorte 7+ de ≥24 / 50 piso (54 activos) · un solo page_id · 11 fechas de creación (11-17 a 12-15), ad más nuevo 12-22 → operador vivo · pasa filtro de zombis por API.
