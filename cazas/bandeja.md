@@ -553,6 +553,19 @@ EN 2026-11-24 (tarde): nada que pase la vara; se barrió printable planner, inst
 - Planuppro (101376582798836) 10 ads y Charles Whitmore (1367971366405651) 7 ads: bundles digitales de <2 días, sin cohorte.
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
+
+### 🎯 Sesiones de fútbol «Solo oggi a €10!» — Allenamento di Calcio IT · `entrenamientos-futbol-it` · 2026-12-23 tarde · sesión EU
+- **Qué es:** biblioteca de entrenamientos de fútbol listos (mismo molde que MyMhodo «720 allenamenti già pronti» y Allenamenti Calcio Pronti), oferta de un día a 10 €; formato (PDF) sin confirmar. La página factura en BRL: operador brasileño que corre la misma plantilla en IT, FR («Entraînements de Football») y DE («Fußball Trainingswelt») con títulos «Solo oggi / Seulement aujourd'hui / Nur heute» a 9,90-14,90.
+- **Por qué es ganador:** IT cohorte 7+ **11/11 activos** (ad más viejo 08-15, ~130 d; 15 más ya apagados, 26 en ALL), ≥8 fechas de creación, último ad creado 12-16 (operador vivo). Sin cara ni nombre de persona. Longevidad por API, snapshot no verificado desde la nube.
+- **Qué hacer:** modelar «allenamenti pronti por categoría» (ya hay 3 operadores IT en el nodo) · destino DE/FR/PT y US/GB · ojo: FR 35/35 y DE ~40/40 con la misma plantilla pero último ad creado 09-25 (posible zombi, no pasa).
+- **Ads Library:** IT https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&view_all_page_id=1170911806114677
+- **Landing:** embudo no verificado desde la nube (sin URL en el copy): verificar en la PC antes de decidir.
+- Score 2/4 · Evidencia: API; snapshot y embudo no verificados desde la nube · Decisión: —
+
+**Señales del día EU (2026-12-23 tarde, B entrenamientos-futbol-it):**
+- Entraînements de Football FR 1246158188579242: 35/35 activos, ~20 fechas, pero último ad creado 2026-09-25 → posible zombi (misma plantilla en USD); Fußball Trainingswelt DE 1210458748823475 ~40/40, último ad 09-25, igual.
+- MyMhodo IT 842989022221976: 4/8 (720 allenamenti, 12-16 y 12-21), re-medir ~12-30 (probable cruce de vara). Arrêt Flash FR 109679642085724: guías gratis para educadores (lead magnet, fuera). PT: Magister «treino pronto» 2 ads (¿app?); PT/DE/FR con keywords de PDF = 0.
+
 EU 2026-12-23 mañana: nada que pase la vara; se barrió A huella (Checkliste/Handbuch/Vorlagen DE, fiches/modèles FR, guida/schede/modelli IT, guia/fichas/planeador PT). Señales: Klarbedacht DE 9/25 (entra a 10 hoy ~18:00 UTC → re-medir tarde/mañana); Guia Prático do Dia a Dia PT 0/13 (kit 22 documentos 17,90 €, entra ~12-28); Nick Chad DE 2/~20 (nombre de persona).
 EU 2026-12-22 tarde: nada que pase la vara; se barrió kits de documentos de consultorio (nutri/fisio/psico) en PT, IT, FR, DE; Kit de Documentos do Consultório PT quedó apagado (ACTIVE 0, ALL 83).
 
