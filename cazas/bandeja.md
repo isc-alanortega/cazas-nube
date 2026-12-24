@@ -1249,6 +1249,17 @@ EU 2026-11-27 tarde (B haccp-restauracion): nada que pase la vara; se barrió HA
 - Crearis Digital (1111358908733137): 173 ads IT / 46 FR lanzados en <3 días, serie «X Illustré»; re-medir en 7 días.
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
+
+### 🎯 Apostilas de matemática 1º-6º ano para imprimir — Lição Kids BR · `kits-profesores-br` · 2026-12-23 tarde · sesión BR
+- **Qué es:** apostilas PDF de matemática 1º al 6º ano (272 páginas + gabarito + bonos); precio no legible (embudo por comentario «Comenta: eu quero»).
+- **Por qué es ganador:** BR cohorte 7+ de ≥24 / 50 piso (54 activos) · un solo page_id · 11 fechas de creación (11-17 a 12-15), ad más nuevo 12-22 → operador vivo · pasa filtro de zombis por API.
+- **Qué hacer:** modelar «apostilas de matemática por curso con gabarito» para DE/FR/IT/PT (Mathe-Arbeitsblätter, cahiers de maths, quaderni di matematica por curso con corrección); US/GB como «math workbooks grade 1-6». Embudo comentario→DM: verificar en la PC si es WhatsApp/Messenger y el precio.
+- **Ads Library:** BR https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=715156778343037
+- **Landing:** no verificada desde la nube (sin URL en el copy; embudo por comentario).
+- Score n/4 sin evaluar · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Riesgo: nombre de página = marca, no persona.
+
+Señales del día BR (tarde 12-23, kits-profesores-br): Clubinho da Família 109302152055510 32/32, 8 fechas, último ad 12-15, copy solo «Saiba mais», oferta ilegible (ver snapshot en la PC) · Aulas para Professores 11/16 solo 2 fechas («acesso vitalício», plataforma) · Sara Fialho ≥37/69 marca personal · Mariane da Silva ≥50/73 y Materiais Pedagógicos 22/22 (ya tarjetas) · ola <7 d de kits alfabetização/planners 2027 R$ 9,90-37 (Eureka Recursos Didáticos 29, Atividades de Ensino 7, Letras que Brincam 7, Mariane Assis Dias 974 ads lote 12-21), re-medir ~12-30.
 BR 2026-12-23 (mañana, B gestion-escolar-pdde-br): nada que pase la vara; se barrió PDDE prestação de contas, PPP modelo, conselho escolar, regimento, plano de gestão 2027, kit coordenadora creche (13 consultas + 10 page_ids).
 
 Señales del día BR (mañana 12-23): Missão Inspirar 415148285022996 4/44 (≈40 ads «Comece 2027 com a equipe engajada» nacidos 12-16, cruzan 7 d hoy; producto no legible; re-medir en la tarde 12-23) · Augusto Santos 28/32 (Guia Visual PDDE, ya tarjeta, creció) · Na Sala da Prô ≥32/58 (ya tarjeta; SKU nuevo Combo PPP 2027) · Coordenação Pronta 1/50 visibles (ola regenerada; ya tarjeta) · Resumoverso 0/22 («+220 documentos prontos para a direção 2027», USD, ad más viejo ~6 d; re-medir ~12-26) · Rota da Aprovação 0/9 (Guia de Despesas PDDE 2027, <2 d; re-medir ~12-30) · Editora Lumina 0/6 (R$ 19,90, <3 d) · Inclusão na Prática 0/50 piso (fábrica multi-profesión, <2 d).

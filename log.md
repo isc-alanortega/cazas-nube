@@ -281,3 +281,5 @@
 
 ## [2026-12-23] caza-auto | EU B entrenamientos-futbol-it (tarde) → 1 candidato a bandeja
 ## [2026-12-23] caza-auto | EN B planos-carpinteria-en → 2 candidatos a bandeja
+
+## [2026-12-23] caza-auto | BR B kits-profesores-br (tarde) → 1 candidato a bandeja
