@@ -25,6 +25,26 @@ histórico.
 ## Pendientes de revisión
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
+### 🎯 Biblioteca de planos ejecutables «1,200+ Ready-to-Build Metal Plans · $27» (soldadura, remolques, carport, portones, ahumadores) — The Weekend Fabricator US · `planos-carpinteria-en` · 2026-12-23 tarde · sesión EN
+- **Qué es:** biblioteca PDF de planos para construir en metal/taller (remolques, carport 12x20, portón de finca, corrales, ahumadores, parrillas) con medidas y lista de corte; «What $27 gets you», «A gift he'll actually build». Hermana de molde: The Weekend Carpenter (1,000+ planos de madera, $27; ver señales).
+- **Por qué es ganador:** estimado **921** ads activos; cohorte 7+ **≥17 / 50** visibles en cortes por keyword (piso; en la búsqueda por page_id el tope de 50 son lotes <5 d) · ≥12 fechas de creación, ad más viejo ~85 d (start ~oct), lotes nuevos cada pocos días (operador vivo) · marca sin persona · US (GB sin medir).
+- **Qué hacer:** modelar «biblioteca de N planos por oficio a ~$27» con ángulo regalo/«no guessing»; destino US/GB directo y moldes DE/FR/IT/PT (Metallbau-Pläne, plans soudure). Cruzar con `planos-metalisteria-pdf` (EU).
+- **Ads Library:** [US](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=964653193405481&search_type=page&media_type=all) · [GB](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=GB&view_all_page_id=964653193405481&search_type=page&media_type=all)
+- **Landing:** no disponible por API (sin URL en el copy); verificar en la PC (PDF vs plataforma, precio $27, cara).
+- Score 3/4 (volumen y longevidad; embudo sin verificar) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API (más viejo ~85 d).
+
+### 🎯 Planos de reparación «Factory Manual for Your Exact Car» + «Over 650 Woodworking Plans» — FactoryManual.com US · `planos-carpinteria-en` · 2026-12-23 tarde · sesión EN
+- **Qué es:** manuales de servicio/diagramas de cableado/torque por vehículo exacto, entrega por email («A Gift That Arrives by Email», códigos 20 % OPEN20), más venta cruzada de 650 planos de carpintería. Parece PDF de manuales de fábrica; **riesgo de derechos (manuales OEM) a revisar antes de modelar**.
+- **Por qué es ganador:** cohorte 7+ **21 / 34** activos (estimado 34; ≥10 fechas de creación; ad más viejo ~157 d, desde jul) · ads nuevos <1 d (operador vivo) · marca sin persona · US.
+- **Qué hacer:** probar el ángulo «tu auto exacto» como pack de fichas por modelo (molde de `fichas-obd2-mecanica`, hoy en EU) para US/GB; destino también DE/FR/IT/PT por modelos locales. Verificar licencias antes de cualquier ficha.
+- **Ads Library:** [US](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=616706274859861&search_type=page&media_type=all) · [GB](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=GB&view_all_page_id=616706274859861&search_type=page&media_type=all)
+- **Landing:** no disponible por API (sin URL en el copy); verificar en la PC (qué entrega, precio, fuente de los manuales).
+- Score 3/4 (longevidad y cohorte; embudo y derechos sin verificar) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API (más viejo ~157 d).
+
+**Señales del día EN (2026-12-23 tarde, B perforar planos-carpinteria-en):** The Weekend Carpenter 1412460901954801 US 36/50 piso (1,000+ planos de madera $27, «3 garage builds, not buys»; ≥15 fechas, ~43 d; hermana de molde de Weekend Fabricator; pasa la vara pero cupo de 2 tarjetas; re-medir ~12-26; al decidir, tratarla como segunda fanpage del mismo operador) · BeProactive 1491271057671048 («500 best-selling woodworking projects») 4/50 (lotes 12-17 y 12-22, también en noruego; re-medir ~12-28) · WoodPlans 1434753116383602 0/12 (<3 d) · Easy Wood Projects 1508088802387882 0/15 (todo <1 d) · Arte Aqui 210963658766367 «1,500 Homestead Building Plans from $9» 0/6 (<2 d; página en BRL, posible clon de red) · Thomas Reed 1552780827912784 «60 Shop Jig Plans» 0/13 al corte de 7 d (start ~12-17; re-medir ~12-24) · Maker Packs 1476313592240119 «Metric Maker's Vault: 120 build plans» 0/1 (<1 d) · Funny Farm Fabrications (chicken coop plans, 1 ad) · `tiny house plans pdf` y `pergola deck plans download` = 0 de planos (ruido); GB `DIY furniture plans instant download` sin operador GB propio.
+
 ### 🎯 Práctica de exámenes de certificación (ATI TEAS, Phlebotomy CPT, ASWB, CNA, BCBA, EMT/NREMT, FAA 107) — Prepia US/GB · `exam-prep-certificaciones-en` · 2026-12-23 mañana · sesión EN
 - **Qué es:** material de práctica por examen de certificación (enfermería, flebotomía, trabajo social, conducta, emergencias, dron). Un SKU por examen, 3 variantes de título por SKU. **Formato no determinado: puede ser app/banco de preguntas por suscripción, no PDF.**
 - **Por qué es ganador:** cohorte 7+ **24 / 50** activos de un solo page_id (50 = piso; est. 234) · 4 fechas de creación, 50 ads <30 d (operador vivo) · ad más viejo ~14 d · marca sin persona.
