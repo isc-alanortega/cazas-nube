@@ -585,6 +585,20 @@ EN 2026-11-24 (tarde): nada que pase la vara; se barrió printable planner, inst
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Psicopatología DSM-5-TR en «200 schede visive» + 5 bonus (+347 flashcard Anki) — Visiva · Psicologia e Medicina IT (+ Lukas Schneider DE «210 Psychische Störungen + 5 Boni, nur 9,99 €») · `lernkarten-examen-de` (hijo de `fichas-psicopatologia-pdf`) · 2026-12-24 · sesión EU
+- **Qué es:** PDF de fichas visuales de psicopatología/DSM-5-TR para estudiantes de psicología (examen/tirocinio), una ficha por trastorno; IT «Valore 110 €, oggi 14,90 €» + bonos + 347 flashcard Anki; DE «210 Psychische Störungen + 5 Boni – Nur 9,99 €» y «200 visuelle Lernkarten zur Neuropsychologie» (la página DE factura en BRL: operador brasileño). Mismo molde que Psyacademy GB / Zentra (ya en bandeja EN).
+- **Por qué es ganador:** Visiva IT 1442146142313710 cohorte 7+ **28/48 activos**, ≥12 fechas de creación desde 09-14 (~70 d), último ad creado 12-22 (renombrada desde «Psicopatologia Visiva»); Lukas Schneider DE 1332864423241259 cohorte ≥20/≥50 piso (est. 177 ads; lote «210 Psychische Störungen» de ~40 d + lote nuevo «200 Lernkarten Neuropsychologie»), último ad 12-24. Dos operadores, un molde, dos países. Sin cara en los títulos (Lukas Schneider es nombre de persona: ¿marca personal? verificar). Longevidad por API, snapshot no verificado desde la nube.
+- **Qué hacer:** modelar «psicopatología/DSM-5-TR en fichas visuales por trastorno» · precio 9,99-14,90 € · destino IT y DE (ya corren), luego FR/PT (Visiva FR/DE/PT = 0, Lukas FR/IT/PT = 0) y US/GB · ángulo examen/sesión de enero + bonos + Anki.
+- **Ads Library:** IT https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&view_all_page_id=1442146142313710 · DE https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=DE&view_all_page_id=1332864423241259
+- **Landing:** embudo no verificado desde la nube (sin URL en el copy): verificar en la PC antes de decidir.
+- Score 3/4 · Evidencia: API; snapshot y embudo no verificados desde la nube · Decisión: —
+
+**Señales del día EU (2026-12-24 mañana, B lernkarten-examen-de):**
+- Mesa Ligera DE 1219245414615500 (tarjeta 12-16): cohorte cayó a 1/21 (regeneró ads 12-22/12-23); no repite tarjeta, re-medir ~12-31.
+- Markus Wendt DE 1611430852043257 «120 Visuelle Lernkarten zur Jägerprüfung» (PDF; Jagd, ¿marca personal?): 8/18, 8 ads de 12-14 y lote nuevo 12-22; entra a 10 si sube; re-medir ~12-28.
+- Nova Learning Studio DE 1494818040371213 «TFA in Lernkarten · 250 Karten»: 2/14 (lote 12-19), re-medir ~12-28.
+- Fenix Library FR 1455853117614278 «Examen théorique ULM 58 pages»: ≥50 ads, todos creados 12-21 (0 cohorte); re-medir ~12-28. Heilpraktiker, Pflegeexamen, Steuerfach, Fahrschule: sin operador con cohorte.
+
 ### 🎯 Sesiones de fútbol «Solo oggi a €10!» — Allenamento di Calcio IT · `entrenamientos-futbol-it` · 2026-12-23 tarde · sesión EU
 - **Qué es:** biblioteca de entrenamientos de fútbol listos (mismo molde que MyMhodo «720 allenamenti già pronti» y Allenamenti Calcio Pronti), oferta de un día a 10 €; formato (PDF) sin confirmar. La página factura en BRL: operador brasileño que corre la misma plantilla en IT, FR («Entraînements de Football») y DE («Fußball Trainingswelt») con títulos «Solo oggi / Seulement aujourd'hui / Nur heute» a 9,90-14,90.
 - **Por qué es ganador:** IT cohorte 7+ **11/11 activos** (ad más viejo 08-15, ~130 d; 15 más ya apagados, 26 en ALL), ≥8 fechas de creación, último ad creado 12-16 (operador vivo). Sin cara ni nombre de persona. Longevidad por API, snapshot no verificado desde la nube.
