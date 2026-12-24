@@ -1663,6 +1663,9 @@ BR 2026-11-25: nada que pase la vara; se barrió guia prático pdf, planilha pro
 - Mapinhas de Inglês (1482528891605436): «+500 Mapinhas» 15 ads, todos <1 d; Edital Organizado (481942552171664): kits de concurso R$ 27-49, 9 ads, cohorte 2.
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
+ES 2026-12-23 tarde: nada que pase la vara; se barrió fichas paso a paso (Aprendia Paso a Paso 0/50), resina, corte láser, consulta visual oficio, reparación, jardinería, costura.
+- Señal ES: Reparación de patinetas eléctricas (121934173047175) COP 9/14, ~13 d, embudo no verificado; re-medir ~12-27.
+
 
 ES 2026-12-23 mañana: nada que pase la vara; se re-midieron 19 page_ids de señales/tarjetas ES (modo C).
 
