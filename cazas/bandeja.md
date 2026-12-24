@@ -1692,6 +1692,29 @@ BR 2026-11-25: nada que pase la vara; se barrió guia prático pdf, planilha pro
 - Mapinhas de Inglês (1482528891605436): «+500 Mapinhas» 15 ads, todos <1 d; Edital Organizado (481942552171664): kits de concurso R$ 27-49, 9 ads, cohorte 2.
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
+
+### 🎯 Moldes de costura PDF por nicho (novia, bebé, perros, baño) — Arte en Tus Manos (país no devuelto por la API) · `moldes-costura-pdf-es` (nodo nuevo; hallado por huella) · 2026-12-24 · sesión ES
+- **Qué es:** biblioteca de moldes de costura en PDF por pack temático («30 Graduation Dress Sewing Patterns», «40 Communion Clothing Patterns», «50 Moldes Ropa Bebés», «50 Moldes Perros», «Patrones de Novia», «30 Moldes Trajes de Baño»); copy en ES y EN; precio no legible (BRL/USD por moneda de cuenta).
+- **Por qué es ganador:** cohorte 7+ de **48 / 50 activos** (piso) en un solo page_id 1350045274849539 · 13 fechas de creación, más viejo ~58,6 d, 23 ads creados en los últimos 30 d (operador vivo) · página de marca sin persona.
+- **Qué hacer:** modelar «packs de N moldes PDF por ocasión/mascota» · fuente ES → destino US/GB/DE/FR/IT/PT (`sewing patterns pdf`, `Schnittmuster PDF`, `patrons de couture PDF`) sin medir; ya existe nodo hermano `patrones-mascotas-fr`.
+- **Ads Library:** https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1350045274849539 (país no devuelto por la API)
+- **Landing:** no verificada desde la nube; verificar en la PC formato (PDF vs impreso), precio y si cierra por WhatsApp.
+- Score ≥2/4 (cohorte y longevidad holgadas; oferta sin verificar) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API).
+
+### 🎯 Kit de anfitrión Airbnb (carteles Canva + guías de bienvenida) — Matriz Digital (país no devuelto por la API) · `kits-anfitrion-airbnb-es` (nodo nuevo; hallado por huella) · 2026-12-24 · sesión ES
+- **Qué es:** kit digital para anfitriones de alquiler temporal («Todo listo para recibir mejor a tus huéspedes», «Kit Anfitrión 5 Estrellas», «61 carteles Canva»); formato plantillas editables presumible; precio no legible (USD).
+- **Por qué es ganador:** cohorte 7+ de **22 / 50 activos** (piso; est. 151 activos) en un solo page_id 1268089893046373 · 9 fechas de creación, más viejo ~14,1 d, 50 ads en los últimos 30 d · página de marca sin persona · ⚠ 47 de los 50 comparten un mismo título (poca variedad creativa).
+- **Qué hacer:** observar y verificar en la PC antes de modelar · si es plantilla editable: «kit de carteles/guía de bienvenida para anfitriones» · fuente ES → destino US/GB (`airbnb host welcome book template`) y DE/FR/IT/PT sin medir; re-medir ~2026-12-31 (¿cruza 21 d?).
+- **Ads Library:** https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1268089893046373 (país no devuelto por la API)
+- **Landing:** no verificada desde la nube; verificar producto, precio y entrega.
+- Score ≥2/4 (cohorte holgada, ola de ~14 d; oferta sin verificar) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API).
+
+**Señales del día ES (2026-12-24 mañana, A huella):**
+- PlantillasPremium 706886615847222 9/46 (8 fechas, ~34,9 d; «+500.000 diseños para imprimir», «+750 moldes navideños», «Planos + moldes + videos»): a 1 de la vara, re-medir ~12-28.
+- CASO CERO 1496983690153856 7/50 piso (est. 89, ~7,3 d; «5 expedientes por $9.990 CLP/$199 MXN/$35.990 COP», 4 monedas): juego de misterio imprimible, ola joven, re-medir ~12-28.
+- Escuela del Oficio 1199353899937042 3/45 («83 herramientas listas para usar», ~8 d) e Isabela Costurera 1185986147936352 2/46 (moldes por $99-120, ~9,6 d): olas jóvenes, re-medir en 7 d.
 ES 2026-12-23 tarde: nada que pase la vara; se barrió fichas paso a paso (Aprendia Paso a Paso 0/50), resina, corte láser, consulta visual oficio, reparación, jardinería, costura.
 - Señal ES: Reparación de patinetas eléctricas (121934173047175) COP 9/14, ~13 d, embudo no verificado; re-medir ~12-27.
 
