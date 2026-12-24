@@ -25,6 +25,17 @@ histórico.
 ## Pendientes de revisión
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
+### 🎯 «Four-Season Smart Telescope Field Guide» + «180 Colored Pencil Blend Recipes» — Atlas Media Group GB · `huella-en` (astronomía amateur / lápices de colores) · 2026-12-24 mañana · sesión EN
+- **Qué es:** catálogo de guías PDF de un solo tema (guía de telescopio inteligente por estación, 180 recetas de mezcla de lápices de colores; la misma página corre además genealogía/ADN, ukelele, joyería, bombas), un ad-ángulo por nicho; precio no visible por API (anuncios en EUR; el hallazgo salió con la huella «$37 guide pdf»).
+- **Por qué es ganador:** GB cohorte 7+ **29 / 33** activos (telescopio ~19 ads creados 12-10→12-14 + lápices 10 ads del 12-15; ≥6 fechas distintas; ad más viejo 12-10, más nuevo 12-24 → operador vivo) · US ≥15 / 50 (piso; estimado 219, ad más viejo 12-10) · marca sin persona · fábrica multi-nicho (señal de que testean y escalan por producto).
+- **Qué hacer:** modelar la guía visual de «un solo dispositivo/técnica, por temporada o por receta» (telescopio smart, lápices) como PDF a ~$27-37; destino US/GB directo, DE/FR/IT/PT por traducción (Smart-Teleskop Leitfaden, guide télescope connecté). Confirmar en la PC que es PDF y no físico, y el precio.
+- **Ads Library:** [GB](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=GB&view_all_page_id=1254679187727827&search_type=page&media_type=all) · [US](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=1254679187727827&search_type=page&media_type=all)
+- **Landing:** no disponible por API (sin URL en el copy); verificar en la PC (formato, precio, checkout).
+- Score 3/4 (volumen, longevidad ~14 d, multi-SKU; embudo sin verificar) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API (más viejo 14 d en GB).
+
+**Señales del día EN (2026-12-24 mañana, A huella):** Lauren Scholl 1630274987028325 US 49/49 (guía PDF Hashimoto $17, 7 fechas) pero el ad más nuevo es del 11-22 (>30 d) → posible zombi, no pasa; nombre de persona, verificar en la PC · Labdigital 1332998043219880 US/GB 0/50 piso (red «Atlas/Blueprint/Study System™», lote <5 d), re-medir ~12-29 · Fenix Library 1455853117614278 lote del 12-24 (7.475 US / 4.482 GB estimados), re-medir ~12-31 · For Sewers 109894768846346 0/50 (patrones costura, lote 12-23, est. 304 US) re-medir ~12-30 · Fresh Start Bundle 1556256940893501 0/11 ($27, lote 12-24) · Lensbook 1209770512210190 GB 6/6, US 3/20 (75 setups de iluminación) · Terror Prints (STL, físico por mecanismo) · Linnet & Line 0/17 (diario 2027, lote 12-23)
+
 ### 🎯 Biblioteca de planos ejecutables «1,200+ Ready-to-Build Metal Plans · $27» (soldadura, remolques, carport, portones, ahumadores) — The Weekend Fabricator US · `planos-carpinteria-en` · 2026-12-23 tarde · sesión EN
 - **Qué es:** biblioteca PDF de planos para construir en metal/taller (remolques, carport 12x20, portón de finca, corrales, ahumadores, parrillas) con medidas y lista de corte; «What $27 gets you», «A gift he'll actually build». Hermana de molde: The Weekend Carpenter (1,000+ planos de madera, $27; ver señales).
 - **Por qué es ganador:** estimado **921** ads activos; cohorte 7+ **≥17 / 50** visibles en cortes por keyword (piso; en la búsqueda por page_id el tope de 50 son lotes <5 d) · ≥12 fechas de creación, ad más viejo ~85 d (start ~oct), lotes nuevos cada pocos días (operador vivo) · marca sin persona · US (GB sin medir).
