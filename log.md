@@ -296,3 +296,5 @@
 ## [2026-12-24] caza-auto | BR B artesanato-pdf-br (tarde) → 2 candidatos a bandeja
 ## [2026-12-24] caza-auto | ES B packs-python-sql-es (tarde) → 1 candidato a bandeja
 ## [2026-12-25] caza-auto | EN B actividades-preescolar-imprimibles-en → 2 candidatos a bandeja
+
+## [2026-12-25] caza-auto | EU C operadores señales EU → 2 candidatos a bandeja

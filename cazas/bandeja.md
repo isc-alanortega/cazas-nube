@@ -607,6 +607,29 @@ EN 2026-11-24 (tarde): nada que pase la vara; se barrió printable planner, inst
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «Klarbedacht» (carpeta/guía de documentos y previsión para familiares: testamento, poderes, seguros, qué buscar tras un fallecimiento) — Klarbedacht DE · `dossier-familia-fr` · 2026-12-25 · sesión EU
+- **Qué es:** guía/carpeta de documentos familiares de emergencia y sucesión («Wo liegt das Testament?», «Vollmacht? Wo liegt sie?», «In 15 Minuten angefangen»); formato probable PDF/plantilla; precio no visible.
+- **Por qué es ganador:** DE cohorte 7+ **16/18 activos** (cruzó la vara tras 9/25 del 12-23), 6 fechas de creación (11-30 a 12-22), ad más nuevo 12-22 (operador vivo); nombre de marca, sin persona. Molde clonado en DE (Plainleaf, ya tarjeta), IT (La Cartella di Famiglia 2/19, <7 d) y PT (Grafetta 5/18). Longevidad por API, snapshot no verificado desde la nube.
+- **Qué hacer:** modelar «carpeta de documentos de familia» (testamento, poderes, seguros, cuentas, «si me pasa algo») · destino DE (ya corre) y FR/IT/PT (clones <7 d, ventana abierta) · luego US/GB · ángulo «que quien quede sepa dónde está todo».
+- **Ads Library:** DE https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=DE&view_all_page_id=1441807579016268
+- **Landing:** embudo no verificado desde la nube (sin URL en el copy): verificar en la PC antes de decidir.
+- Score 3/4 · Evidencia: API; snapshot y embudo no verificados desde la nube · Decisión: —
+
+### 🎯 «La CEI 64-8, smontata e a colori» (guía ilustrada de la norma eléctrica para elettricisti) — Guide Digitali IT · `guias-electricistas-rtiebt-pt` · 2026-12-25 · sesión EU
+- **Qué es:** libro/guía digital ilustrada de la norma CEI 64-8 (impianti elettrici) para instaladores («Il libro della norma che mancava», «Sfoglia la guida tu stesso»); clon IT del molde «Digital Guides» PT; precio no visible.
+- **Por qué es ganador:** IT cohorte 7+ **12/40 activos** (cruzó la vara; antes 0/31), 5 fechas de creación (12-18 a 12-24), ad más nuevo 12-24; marca, sin persona. Los 12 de cohorte son un solo lote del 12-18 (borde 7,0 d): vigilar que no se apague. Longevidad por API, snapshot no verificado desde la nube.
+- **Qué hacer:** modelar «norma técnica explicada a colores» para oficios regulados · destino IT (ya corre), DE/FR (norma equivalente: VDE 0100 / NF C 15-100) · luego US/GB (NEC) · ángulo «la norma, desarmada».
+- **Ads Library:** IT https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&view_all_page_id=1426641303864879
+- **Landing:** embudo no verificado desde la nube (sin URL en el copy): verificar en la PC antes de decidir.
+- Score 2/4 · Evidencia: API; snapshot y embudo no verificados desde la nube · Decisión: —
+
+**Señales del día EU (2026-12-25, C operadores re-medición):**
+- Centre Clés Auto France FR 1399069106612936: 48/50 piso, 9 fechas, ad más nuevo 12-22 (pasa por page_id, pero es el mismo producto de la tarjeta Centro Chiavi Auto IT 12-21: molde en IT+FR+PT, no tarjeta nueva); Mente Acadêmica PT 1349726851548959: 50/50 piso, 7 fechas (11-30→12-18) ya pasa zombi, mismo «210 fichas llaves auto» en PT.
+- Pflege Ausbildung DE (tarjeta 12-22): 23/23 estable, más nuevo 12-06 (sin ads nuevos 19 d: vigilar zombi); Visiva IT 31/50 y Lukas Schneider DE 18/50 (tarjeta 12-24): siguen vivas, ads nuevos hoy.
+- Klarbedacht-hermanas: La Cartella di Famiglia IT 2/19 (entra ~12-27) · Grafetta PT 5/18 (lote 12-19 ×5 entra hoy, 12-24 ×8 → ~12-31) · MyMhodo IT 4/9 (re-medir ~12-30) · Markus Wendt DE 6/15 (persona; re-medir ~12-28).
+- Nova Learning Studio DE 2/14 (lote 12-21/23, re-medir ~12-30) · Elevify IT/FR 0/50 piso de ~134/139, todos <6 d (re-medir 12-30) · Fenix Library FR 1375 activos todos de hoy (churn) · The Kit Library FR 0/13 · Meccanica Pratica IT y Atlavo Education IT: ACTIVE 0 (apagadas).
+
+
 ### 🎯 Farmacología en «200 schede a colori · 12 famiglie, 12 colori» — Giulia Ferri IT · `mappe-infermieristica-it` (hijo `concursos-docentes-mapas-it`) · 2026-12-24 tarde · sesión EU
 - **Qué es:** PDF de fichas de farmacología por colores para estudiantes de enfermería/medicina («Non sono 200 farmaci: sono 12 famiglie», «200 schede a colori», «Schede già pronte da regalare»); la misma página hermana (Giulia Ferri 1424687570730566) vende «+100 schede da consultare in 3 secondi» (ECG).
 - **Por qué es ganador:** Giulia Ferri IT 1452990204564379 cohorte 7+ **11/21 activos**, ≥5 fechas de creación (12-04, 12-13, 12-17, 12-20, 12-22), ad más nuevo hace ~1 d (operador vivo); moneda USD (¿operador extranjero?). Nombre de persona pero sin cara visible en los títulos (¿marca personal? verificar). Longevidad por API, snapshot no verificado desde la nube. Ad ejemplo: https://www.facebook.com/ads/library/?id=1153923054084018
