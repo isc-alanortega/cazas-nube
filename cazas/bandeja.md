@@ -1292,6 +1292,26 @@ EU 2026-11-27 tarde (B haccp-restauracion): nada que pase la vara; se barrió HA
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 100 recetas de crochê/amigurumi en PDF «R$ 10» — Mundo do Fio BR · `artesanato-pdf-br` · 2026-12-24 tarde · sesión BR
+- **Qué es:** PDFs de recetas de crochê (100 recetas, 100 chaveiros amigurumi, jogos americanos, tapetes) a ~R$ 10; multi-SKU.
+- **Por qué es ganador:** cohorte 20/50 piso (est. 157 activos) de un solo page_id, 4 fechas de creación (14→18-dic), un solo molde de precio; marca de página, no persona. Longevidad por API, snapshot no verificado desde la nube.
+- **Qué hacer:** modelar el molde «N recetas PDF · precio ancla» · destino DE/FR/IT/PT (cruzar con `patrones-crochet-pdf` EU) · ángulo chaveiros/amigurumi.
+- **Ads Library:** https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1191411640733240
+- **Landing:** embudo no verificado desde la nube: verificar en la PC antes de decidir.
+- Score 3/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube.
+
+### 🎯 Amigurumi em tricô (técnica nueva «Tricorumi») — Amigurumi em Tricô BR · `artesanato-pdf-br` · 2026-12-24 tarde · sesión BR
+- **Qué es:** receitas/curso de amigurumi tejido con dos agujas («Febre na Europa, novidade no Brasil»); formato y precio no legibles.
+- **Por qué es ganador:** cohorte 14/21 de un solo page_id, 4 fechas (12→19-dic), copy repetido «Termine o seu Tricorumi».
+- **Qué hacer:** verificar en la PC si es PDF o curso grabado y si hay cara de persona (marca personal = no traer) · destino US/GB/DE si pasa.
+- **Ads Library:** https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=667707963082662
+- **Landing:** embudo no verificado desde la nube: verificar en la PC antes de decidir.
+- Score 2/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube.
+
+Señales del día BR (tarde 12-24): Livraria Encantos 1207033812492278 27/40 multi-producto (drone, couro, hebraico) no es una oferta · Molde Certo Couro 1506020165934506 5/14 («120 moldes», re-medir ~12-31) · Cartão Bordado 1451818288025073 «120 cartões bordados R$ 9,90» 13 ads todos <7 d, re-medir ~12-31 · Crochês Digital 26 ads <1 d embudo WA «Eu quero» · Verão no Ponto «R$ 5,90» 28 ads y Gabriela Camargo 20 ads, ambos <3 d · Ateliê da Dona Rosa «R$ 9,99» retalhos 15 ads <2 d.
+
 BR 2026-12-24 (mañana, C operadores): nada que pase la vara; se re-midieron 16 page_ids BR (Missão Inspirar, Clubinho da Família, Aulas para Professores, Coordenação em Dia, Resumoverso, Lição Kids, Murilo Tavares y otras).
 
 Señales del día BR (mañana 12-24): Aulas para Professores 105485752297791 11/16, 3 fechas, «aulas prontas / vitalício acaba 31/12», plataforma, embudo no verificado; re-medir ~12-31 · Clubinho da Família 27/30, copy solo «Saiba mais», último ad 12-04, oferta ilegible · Missão Inspirar 32/32 pero 2 fechas y oferta ilegible · Coordenação em Dia 15/22 (ya tarjeta, sigue vivo) · Guia Digital Prático 14/14 con ad más nuevo 11-05: posible zombi (ya tarjeta) · Resumoverso 3/19 · Pedagogia Brincante ACTIVE 0 · Libras Fácil com Renata Domingues 213564588777666 («36 aulas, acesso vitalício R$47») sin medir.
