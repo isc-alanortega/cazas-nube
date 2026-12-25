@@ -25,6 +25,8 @@ histórico.
 ## Pendientes de revisión
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
+**EN 2026-12-24 tarde (B planes-sesion-practicantes-en): nada nuevo pasa la vara; se barrió session plans / practice plans / lesson plans coaches (US+GB) y 12 page_ids. Señales: The Ascent Club 102421131594782 US 50/50 piso (ya tiene tarjeta del 12-17; creció de ≥12) · MegaPack Ready 1284608181405576 (planes de clase/sesión por oficio, «Your next class is planned») ≥12/37 combinado, US 9/25 y GB 6/25, ~20 d, a 1 de la vara, re-medir ~12-29 · red de fábricas «Lesson Plans | Full Year | N Lessons» (Laura Brophy PhD, Charles Whitmore, Rebecca Collins, Elizabeth Bilbao, Matthew Robinson, Francis Rutherford) 0 cohorte, lotes <5 d, re-medir ~12-29→01-02.** Evidencia: API; snapshot y embudo no verificados desde la nube.
+
 ### 🎯 «Four-Season Smart Telescope Field Guide» + «180 Colored Pencil Blend Recipes» — Atlas Media Group GB · `huella-en` (astronomía amateur / lápices de colores) · 2026-12-24 mañana · sesión EN
 - **Qué es:** catálogo de guías PDF de un solo tema (guía de telescopio inteligente por estación, 180 recetas de mezcla de lápices de colores; la misma página corre además genealogía/ADN, ukelele, joyería, bombas), un ad-ángulo por nicho; precio no visible por API (anuncios en EUR; el hallazgo salió con la huella «$37 guide pdf»).
 - **Por qué es ganador:** GB cohorte 7+ **29 / 33** activos (telescopio ~19 ads creados 12-10→12-14 + lápices 10 ads del 12-15; ≥6 fechas distintas; ad más viejo 12-10, más nuevo 12-24 → operador vivo) · US ≥15 / 50 (piso; estimado 219, ad más viejo 12-10) · marca sin persona · fábrica multi-nicho (señal de que testean y escalan por producto).
