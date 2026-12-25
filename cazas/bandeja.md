@@ -1782,6 +1782,12 @@ BR 2026-11-25: nada que pase la vara; se barrió guia prático pdf, planilha pro
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+ES 2026-12-25: nada que pase la vara; se barrió guías PDF S/ 8-10 (PE), habilidades blandas, manual PDF, finanzas/oratoria/liderazgo/hábitos PDF y 10 page_ids de fichas.
+**Señales del día ES**
+- Apex Latino 764341140091396 (ya con tarjeta): 50/50 piso (est. 120), ≥12 fechas, sin ads nuevos desde 12-17; estable.
+- Disparo Claro 0/35 («134 fichas de fotografía + 3 bonos»), Estudio Fotografico 0/31 («120 fichas de fotografía»), Blip Digital 0/29 (21 fichas gobierno/contabilidad, 1 día): lotes <7 d, re-medir ~01-02.
+- Mapas de la Carrera 1472738682589061 3/4 y Origen Digital 934140496458736 2/6 (kit crianza PEN): sin cohorte.
+
 ### 🎯 Pack «Python y SQL» (6 libros PDF) — Tienda del Estudiante + Biblioteca Tech (país no devuelto por la API) · `packs-python-sql-es` · 2026-12-24 · sesión ES
 - **Qué es:** pack de libros/cuadernos PDF de Python y SQL para principiantes («Pack Python y SQL: 6 libros en PDF», «Python y SQL en 623 páginas», «Python + SQL por menos que un combo»); precio no legible (USD; ángulo «¿10 o 55?»).
 - **Por qué es ganador:** Tienda del Estudiante 1263858686820875 cohorte 7+ **18/23** (≥8 fechas, más viejo ~43 d, 5 ads nuevos de hoy) · Biblioteca Tech 1319949494544843 **10/10** (~18-29 d) · 2 operadores con la misma oferta · ambos páginas de marca sin persona.
