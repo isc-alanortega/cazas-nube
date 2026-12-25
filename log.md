@@ -290,3 +290,5 @@
 ## [2026-12-24] caza-auto | BR C operadores señales-br → 0 candidatos a bandeja
 ## [2026-12-24] caza-auto | ES A huella → 2 candidatos a bandeja
 ## [2026-12-24] caza-auto | EN B planes-sesion-practicantes-en (tarde) → 0 candidatos a bandeja
+
+## [2026-12-24] caza-auto | EU B mappe-infermieristica-it (tarde) → 1 candidato a bandeja

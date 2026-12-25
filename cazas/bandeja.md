@@ -587,6 +587,21 @@ EN 2026-11-24 (tarde): nada que pase la vara; se barrió printable planner, inst
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Farmacología en «200 schede a colori · 12 famiglie, 12 colori» — Giulia Ferri IT · `mappe-infermieristica-it` (hijo `concursos-docentes-mapas-it`) · 2026-12-24 tarde · sesión EU
+- **Qué es:** PDF de fichas de farmacología por colores para estudiantes de enfermería/medicina («Non sono 200 farmaci: sono 12 famiglie», «200 schede a colori», «Schede già pronte da regalare»); la misma página hermana (Giulia Ferri 1424687570730566) vende «+100 schede da consultare in 3 secondi» (ECG).
+- **Por qué es ganador:** Giulia Ferri IT 1452990204564379 cohorte 7+ **11/21 activos**, ≥5 fechas de creación (12-04, 12-13, 12-17, 12-20, 12-22), ad más nuevo hace ~1 d (operador vivo); moneda USD (¿operador extranjero?). Nombre de persona pero sin cara visible en los títulos (¿marca personal? verificar). Longevidad por API, snapshot no verificado desde la nube. Ad ejemplo: https://www.facebook.com/ads/library/?id=1153923054084018
+- **Qué hacer:** modelar «farmacología por familias y colores» (fichas visuales) · destino IT (ya corre), medir DE/FR/PT (Pharmakologie Klartext DE 2/3, Pharmacologie Simplifiée FR ~75 ads <3 d, Atlante di Farmacologia IT 1/6: la ola está empezando) · luego US/GB · ángulo «familias, no nombres» + regalo de 200 fichas.
+- **Ads Library:** IT https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&view_all_page_id=1452990204564379
+- **Landing:** embudo no verificado desde la nube (sin URL en el copy): verificar en la PC antes de decidir.
+- Score 3/4 · Evidencia: API; snapshot y embudo no verificados desde la nube · Decisión: —
+
+**Señales del día EU (2026-12-24 tarde, B mappe-infermieristica-it):**
+- Martina Rossi IT 782531528270117 (tarjeta 12-16): re-medición 61 activos, todos creados 11-27/12-01 → cohorte ≥50/61; no repite tarjeta.
+- Mente Acadêmica PT 1349726851548959 «160+ Mapas Visuais de Neuroanatomia»: 49/49 pero solo 2 fechas (más nuevo 29,5 d) = posible zombi; IT hermana 874820029047521 3/3; re-medir ~12-31.
+- The Kit Library FR 1440434845817613 «165 fiches · 24,90 €» IFSI: 10/10 pero 1 sola fecha de creación (8,9 d); no pasa filtro de zombi; re-medir ~12-31.
+- Révisions IFSI FR 1429237553609730 3/7 (PathoFiches); Enfermagem numa Página PT 1478045015394049 2/2 (19,90 €); Atlavo Education IT 1365569233312055 «Infermieristica in Schede · 250 Schede» (BRL) lote <2 d: re-medir ~12-31. Giulia Ferri hermana IT 1424687570730566 7/16 (ECG), Elevify IT 5/5.
+- OSS/ostetricia/fisioterapia IT, Pflege DE: sin operador con cohorte (DE ≤6 ads).
+
 ### 🎯 Psicopatología DSM-5-TR en «200 schede visive» + 5 bonus (+347 flashcard Anki) — Visiva · Psicologia e Medicina IT (+ Lukas Schneider DE «210 Psychische Störungen + 5 Boni, nur 9,99 €») · `lernkarten-examen-de` (hijo de `fichas-psicopatologia-pdf`) · 2026-12-24 · sesión EU
 - **Qué es:** PDF de fichas visuales de psicopatología/DSM-5-TR para estudiantes de psicología (examen/tirocinio), una ficha por trastorno; IT «Valore 110 €, oggi 14,90 €» + bonos + 347 flashcard Anki; DE «210 Psychische Störungen + 5 Boni – Nur 9,99 €» y «200 visuelle Lernkarten zur Neuropsychologie» (la página DE factura en BRL: operador brasileño). Mismo molde que Psyacademy GB / Zentra (ya en bandeja EN).
 - **Por qué es ganador:** Visiva IT 1442146142313710 cohorte 7+ **28/48 activos**, ≥12 fechas de creación desde 09-14 (~70 d), último ad creado 12-22 (renombrada desde «Psicopatologia Visiva»); Lukas Schneider DE 1332864423241259 cohorte ≥20/≥50 piso (est. 177 ads; lote «210 Psychische Störungen» de ~40 d + lote nuevo «200 Lernkarten Neuropsychologie»), último ad 12-24. Dos operadores, un molde, dos países. Sin cara en los títulos (Lukas Schneider es nombre de persona: ¿marca personal? verificar). Longevidad por API, snapshot no verificado desde la nube.
