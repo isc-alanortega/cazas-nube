@@ -25,6 +25,26 @@ histórico.
 ## Pendientes de revisión
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
+### 🎯 «500+ Preschool Activities, one file, $9.90» — Rachel Morgan US · `actividades-preescolar-imprimibles-en` · 2026-12-25 mañana · sesión EN
+- **Qué es:** un PDF único de +500 actividades imprimibles de preescolar («One file, 500+ activities», «Preschool at home, already planned», sin tijera, planes semanales) a USD 9,90 (€5 / 21,99 zł en versiones EU); producto digital sin cara visible por API.
+- **Por qué es ganador:** US cohorte 7+ **18 / 26** activos (un page_id) · ≥5 fechas de creación (11-12, 11-19, 11-30, 12-04, 12-20), ad más viejo ~43 d, 8 ads nuevos del 12-20 → operador vivo y escalando · GB 57 activos con el mismo producto traducido a HU/PL/SK/BG/UK · clon directo: Taty Guevara 1470377179482071 (6 ads, «500+ Ready-to-Use Preschool Activities») → el molde se copia.
+- **Qué hacer:** modelar tal cual (PDF de 500+ actividades a $9,90, ángulos «cero tijera / semana ya planeada / menos que una pizza») para US/GB; ya corre en Europa del este, falta DE/FR/IT/PT (Kita/maternelle/scuola dell'infanzia); ¿marca personal?: nombre de persona en la página, verificar cara en la PC.
+- **Ads Library:** [US](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=1049152568286561&media_type=all) · [GB](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=GB&view_all_page_id=1049152568286561&media_type=all)
+- **Landing:** no disponible por API (sin URL en el copy); verificar en la PC (checkout/VSL, upsells, entrega PDF).
+- Score n/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API, snapshot no verificado desde la nube).
+
+### 🎯 Materiales imprimibles pre-K «real photos» por centro y temporada — Early Childhood Plus US · `actividades-preescolar-imprimibles-en` · 2026-12-25 mañana · sesión EN
+- **Qué es:** catálogo multi-SKU de recursos imprimibles para docentes de educación infantil (centros de letras y números con fotos reales, posters de emociones, tarjetas de invierno/Navidad, «Autumn Classroom, All in One Bundle», brain breaks); un ad por SKU; precio y formato no visibles por API (parece estilo tienda de recursos docentes).
+- **Por qué es ganador:** US cohorte 7+ **≥50 / 107** activos (piso: tope de la API; un page_id) · 3 fechas de creación (11-06, 11-12, 12-04), ad más viejo ~50 d, ad nuevo entrando en entrega hoy 12-25 → operador vivo · marca sin persona · GB 0.
+- **Qué hacer:** modelar la lógica «un recurso por centro/estación + bundle por temporada» con fotos reales; destino US directo y luego DE/FR/IT/PT (Kita/maternelle); cuidado: parte del catálogo (magnetic tiles) apunta a un objeto físico, tomar solo el material imprimible.
+- **Ads Library:** [US](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=415112352379581&media_type=all)
+- **Landing:** no disponible por API; verificar en la PC (tienda propia vs. marketplace, precios, bundles).
+- Score n/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API, snapshot no verificado desde la nube).
+
+**Señales del día EN (2026-12-25 mañana):** Taty Guevara 1470377179482071 6/6 ≥7 d, clon del molde «500+ preschool activities» (a 4 de la vara, re-medir ~01-02) · Braintivity Kids 1219663337906083 6 ads <12 d, cohorte 0 (re-medir ~01-02) · Create Your Digital Dream 426165117245407 reventa PLR (ignorar) · Practical Grandma físico (copybooks) fuera por gate.
+
 **EN 2026-12-24 tarde (B planes-sesion-practicantes-en): nada nuevo pasa la vara; se barrió session plans / practice plans / lesson plans coaches (US+GB) y 12 page_ids. Señales: The Ascent Club 102421131594782 US 50/50 piso (ya tiene tarjeta del 12-17; creció de ≥12) · MegaPack Ready 1284608181405576 (planes de clase/sesión por oficio, «Your next class is planned») ≥12/37 combinado, US 9/25 y GB 6/25, ~20 d, a 1 de la vara, re-medir ~12-29 · red de fábricas «Lesson Plans | Full Year | N Lessons» (Laura Brophy PhD, Charles Whitmore, Rebecca Collins, Elizabeth Bilbao, Matthew Robinson, Francis Rutherford) 0 cohorte, lotes <5 d, re-medir ~12-29→01-02.** Evidencia: API; snapshot y embudo no verificados desde la nube.
 
 ### 🎯 «Four-Season Smart Telescope Field Guide» + «180 Colored Pencil Blend Recipes» — Atlas Media Group GB · `huella-en` (astronomía amateur / lápices de colores) · 2026-12-24 mañana · sesión EN
