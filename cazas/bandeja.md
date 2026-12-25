@@ -1730,6 +1730,19 @@ BR 2026-11-25: nada que pase la vara; se barrió guia prático pdf, planilha pro
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Pack «Python y SQL» (6 libros PDF) — Tienda del Estudiante + Biblioteca Tech (país no devuelto por la API) · `packs-python-sql-es` · 2026-12-24 · sesión ES
+- **Qué es:** pack de libros/cuadernos PDF de Python y SQL para principiantes («Pack Python y SQL: 6 libros en PDF», «Python y SQL en 623 páginas», «Python + SQL por menos que un combo»); precio no legible (USD; ángulo «¿10 o 55?»).
+- **Por qué es ganador:** Tienda del Estudiante 1263858686820875 cohorte 7+ **18/23** (≥8 fechas, más viejo ~43 d, 5 ads nuevos de hoy) · Biblioteca Tech 1319949494544843 **10/10** (~18-29 d) · 2 operadores con la misma oferta · ambos páginas de marca sin persona.
+- **Qué hacer:** modelar «pack de N libros PDF por lenguaje» (Python+SQL) con ángulos de oficina/Excel/examen · fuente ES → destino US/GB/DE/FR/IT/PT sin medir (`python sql ebook bundle`, `Python SQL PDF Buch`).
+- **Ads Library:** https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1263858686820875 · https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1319949494544843
+- **Landing:** no verificada desde la nube; verificar en la PC entregable (¿PDF propio o libros de terceros?), precio y checkout.
+- Score ≥2/4 (cohorte y longevidad holgadas; oferta/embudo sin verificar) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API).
+
+Señales del día ES (tarde):
+- Ment. Productos Digitales 103943479118369 (ARS, 133 activos <4 d, multi-SKU cuadernillos IA/CNC/Python/Informática): cohorte 7+ visible 4, re-medir ~2026-12-31.
+- Mundo Digital 1424979447358573 «PACK PROGRAMACIÓN» 2/5 (USD), re-medir ~12-31.
+
 ### 🎯 Moldes de costura PDF por nicho (novia, bebé, perros, baño) — Arte en Tus Manos (país no devuelto por la API) · `moldes-costura-pdf-es` (nodo nuevo; hallado por huella) · 2026-12-24 · sesión ES
 - **Qué es:** biblioteca de moldes de costura en PDF por pack temático («30 Graduation Dress Sewing Patterns», «40 Communion Clothing Patterns», «50 Moldes Ropa Bebés», «50 Moldes Perros», «Patrones de Novia», «30 Moldes Trajes de Baño»); copy en ES y EN; precio no legible (BRL/USD por moneda de cuenta).
 - **Por qué es ganador:** cohorte 7+ de **48 / 50 activos** (piso) en un solo page_id 1350045274849539 · 13 fechas de creación, más viejo ~58,6 d, 23 ads creados en los últimos 30 d (operador vivo) · página de marca sin persona.
