@@ -1335,6 +1335,15 @@ EU 2026-11-27 tarde (B haccp-restauracion): nada que pase la vara; se barrió HA
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+BR 2026-12-25 (mañana, A huella): nada que pase la vara; se barrió guia prático pdf, ebook completo, planilha pronta, material digital, apostila pdf, modelos editáveis, checklist pdf, kit imprimível pdf (~41 page_ids).
+Señales del día BR:
+- Pequenasmissoes 1190800530793941 24/24 (21 fechas): mezcla recetario excluido + actividades/etiquetas escolares; cohorte limpia no separable por API, verificar en la PC.
+- Débora Zago Hair 696270147171662 19/50 piso: kit colorimetria R$ 67-87 con nombre propio en los títulos = marca personal, no pasa gate.
+- Receituário de Sublimação 1448364401698731 9/38 (a 1 de la vara) y Obra Descomplicada 1028442997012826 0/49 (5 ads a 6 h del corte): re-medir ~12-27/28.
+- Kit Pronto 1538875015971011 0/50 piso (kits imprimibles R$ 9,90-19,90, ads 12-22→24): re-medir ~12-29.
+- Murilo Tavares 13/29 y MZ Materiais 12/41: estables, ya tienen tarjeta del 12-22.
+
+
 ### 🎯 100 recetas de crochê/amigurumi en PDF «R$ 10» — Mundo do Fio BR · `artesanato-pdf-br` · 2026-12-24 tarde · sesión BR
 - **Qué es:** PDFs de recetas de crochê (100 recetas, 100 chaveiros amigurumi, jogos americanos, tapetes) a ~R$ 10; multi-SKU.
 - **Por qué es ganador:** cohorte 20/50 piso (est. 157 activos) de un solo page_id, 4 fechas de creación (14→18-dic), un solo molde de precio; marca de página, no persona. Longevidad por API, snapshot no verificado desde la nube.

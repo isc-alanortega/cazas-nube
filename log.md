@@ -298,3 +298,5 @@
 ## [2026-12-25] caza-auto | EN B actividades-preescolar-imprimibles-en → 2 candidatos a bandeja
 
 ## [2026-12-25] caza-auto | EU C operadores señales EU → 2 candidatos a bandeja
+
+## [2026-12-25] caza-auto | BR A huella → 0 candidatos a bandeja
