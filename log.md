@@ -307,3 +307,5 @@
 ## [2026-12-25] caza-auto | ES B perforar oficios-mapas-visuales-es (tarde) → 1 candidato a bandeja
 
 ## [2026-12-26] caza-auto | EN C operadores señales-EN → 2 candidatos a bandeja
+
+## [2026-12-26] caza-auto | BR B mapas-visuales-concursos-br → 2 candidatos a bandeja

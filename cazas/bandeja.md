@@ -1378,6 +1378,31 @@ EU 2026-11-27 tarde (B haccp-restauracion): nada que pase la vara; se barrió HA
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «200 mapas mentais + Código Penal explicado» R$ 10 — Marina Alves BR · `mapas-visuales-concursos-br` · 2026-12-26 mañana · sesión BR
+- **Qué es:** PDFs de mapas mentais por concurso y «Código Penal explicado», ancla R$ 10 (la API reporta USD).
+- **Por qué es ganador:** cohorte 12/16 de un solo page_id, 4 fechas de creación (06-nov → 21-dic), ad más viejo ~50 d, ads nuevos de hace 5 d. Longevidad por API, snapshot no verificado desde la nube; ¿nombre de página = persona sin cara? no verificable.
+- **Qué hacer:** modelar «N mapas por examen + código explicado» a precio ancla bajo · destino DE/FR/IT (Strafrecht/droit pénal/diritto penale para concursos públicos locales; molde del mapa jurídico).
+- **Ads Library:** https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1275680388966289
+- **Landing:** embudo no verificado desde la nube: verificar en la PC antes de decidir.
+- **Score:** 3/4 (escalera n/e) · **Decisión:** —
+- **Evidencia:** API; snapshot y embudo no verificados desde la nube. Snapshots: facebook.com/ads/library/?id=1220557390631753, ?id=4349355388530631
+
+### 🎯 «N Mapas de Revisão» por examen (ANPD, CPA ANBIMA, CCNA, SP Águas) — Gustavo Almeida BR · `mapas-visuales-concursos-br` · 2026-12-26 mañana · sesión BR
+- **Qué es:** packs PDF de «120-275 mapas de revisão» por concurso/certificación (ANPD 2027, CPA ANBIMA, CCNA 2.0, SP Águas); precio no legible en la API (moneda USD).
+- **Por qué es ganador:** cohorte 15/45 de un solo page_id (ads del 14 y 15-dic corriendo, ~12 d; ola nueva de 9 ads el 12-25/26), molde repetido en 4 exámenes. Longevidad por API, snapshot no verificado desde la nube; fábrica multi-tema, ¿persona? no verificado.
+- **Qué hacer:** modelar «N mapas de revisão por examen» · destino US/GB/DE (CCNA, certificaciones financieras locales) · ver si el pack vende por examen o por suscripción.
+- **Ads Library:** https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1294268943758972
+- **Landing:** embudo no verificado desde la nube: verificar en la PC antes de decidir.
+- **Score:** 2/4 (escalera n/e) · **Decisión:** —
+- **Evidencia:** API; snapshot y embudo no verificados desde la nube. Snapshots: facebook.com/ads/library/?id=1524114509597463, ?id=1159537590125179
+
+BR 2026-12-26 (mañana, B perforar mapas-visuales-concursos-br): 2 tarjetas (Marina Alves, Gustavo Almeida).
+Señales del día BR:
+- Sandra Betina 105989792477225 20/30: discursiva Receita Federal «em mapas / 50 casos»; copy de los ads viejos ilegible y nombre de persona, verificar en la PC.
+- A Concurseira 1188944594305868 30/30 (≥6 fechas, último 12-15): copy solo «4,9/5», oferta ilegible, USD; verificar en la PC.
+- Professor Mineirinho 114211241621355 13/41: «N resumos visuais em PDF» por PM/PC/GCM; apodo de persona (¿cara?) + plataforma de preguntas; verificar.
+- Take Estudos 6/6 (sin ads nuevos desde ~12-10), Vida em Ordem 0/9 (apostila INSS R$ 10, <4 d; re-medir ~01-02), Edital Organizado 3/7, Resumos Pedagógicos 15/15 una sola fecha (lote único).
+
 ### 🎯 «40 prompts + 5 agentes Claude para contador» R$ 9,90 — Contador com IA BR · `guias-prompts-ia-br` · 2026-12-25 tarde · sesión BR
 - **Qué es:** pack PDF de prompts y agentes de IA (Claude) para contadores, ancla R$ 9,90 con upsell a R$ 27,90 («Claude Contábil»).
 - **Por qué es ganador:** cohorte 15/21 de un solo page_id, 4 fechas de creación (14→22-dic, último ad 23-dic), nombre de nicho, no persona. Longevidad por API, snapshot no verificado desde la nube.
