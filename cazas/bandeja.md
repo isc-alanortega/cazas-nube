@@ -25,6 +25,17 @@ histórico.
 ## Pendientes de revisión
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
+### 🎯 «Family Folder»: organizador de emergencia «si me pasa algo, ¿sabrían dónde está todo?» — The Family Folder US · `organizador-familiar-emergencia-en` · 2026-12-25 tarde · sesión EN
+- **Qué es:** organizador/carpeta familiar para que los hijos o la pareja encuentren cuentas, documentos y claves si el dueño falta (copy: «If I go first, would she know where anything is?», «My will says who gets what. Not where anything is.»); precio y formato (¿binder imprimible/PDF o físico?) no visibles por API.
+- **Por qué es ganador:** US cohorte 7+ **14 / 50** activos (piso: tope de la API; estimado 80; un page_id) · 8 fechas de creación (12-14 → 12-24), ad más viejo ~12 d, ~25 ads nuevos del 12-22/23 → operador vivo y escalando · marca sin persona · GB 0.
+- **Qué hacer:** modelar el ángulo «la herencia dice quién recibe qué, no dónde está nada» como PDF/plantilla de bajo ticket; destino GB (testamentos/herencia) y DE/FR/IT/PT; si el producto resulta físico, pasarlo a PDF imprimible.
+- **Ads Library:** [US](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=487465484456721&media_type=all)
+- **Landing:** no disponible por API (sin URL en el copy); verificar en la PC: formato digital vs físico, precio, upsells.
+- Score n/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API, snapshot no verificado desde la nube).
+
+**Señales del día EN (2026-12-25 tarde, B adhd-planners):** Everywhere With Claire 112001093939005 US 0/20 (1 fecha 12-24; «2027 Glacier Trip Planner» PDF 89 pág $19; re-medir ~01-02) · Digiup 758887823974800 y Digital Nest 1538765079324692 bundles «2027 planner» <5 d, cohorte 0 · Everyday Finance Explained 1647646748422580 «Life-Stage Organizer Bundle $37» 3 ads <2 d · ADHD planner puro: sin cohorte ≥10 en US/GB.
+
 ### 🎯 «500+ Preschool Activities, one file, $9.90» — Rachel Morgan US · `actividades-preescolar-imprimibles-en` · 2026-12-25 mañana · sesión EN
 - **Qué es:** un PDF único de +500 actividades imprimibles de preescolar («One file, 500+ activities», «Preschool at home, already planned», sin tijera, planes semanales) a USD 9,90 (€5 / 21,99 zł en versiones EU); producto digital sin cara visible por API.
 - **Por qué es ganador:** US cohorte 7+ **18 / 26** activos (un page_id) · ≥5 fechas de creación (11-12, 11-19, 11-30, 12-04, 12-20), ad más viejo ~43 d, 8 ads nuevos del 12-20 → operador vivo y escalando · GB 57 activos con el mismo producto traducido a HU/PL/SK/BG/UK · clon directo: Taty Guevara 1470377179482071 (6 ads, «500+ Ready-to-Use Preschool Activities») → el molde se copia.
