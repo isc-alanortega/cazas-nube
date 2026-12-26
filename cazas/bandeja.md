@@ -25,6 +25,26 @@ histórico.
 ## Pendientes de revisión
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
+### 🎯 Patrón PDF «muñeca de trapo 18" + 11 outfits» — Doll Closet Studio GB · `patrones-muneca-pdf-en` · 2026-12-26 mañana · sesión EN
+- **Qué es:** patrón en PDF (A4, para imprimir) para coser a mano una muñeca de trapo de 18" con 11 outfits, ángulo regalo abuela→nieta/Navidad; precio no visible por API.
+- **Por qué es ganador:** GB cohorte 7+ **18 / 38** activos (un page_id; US 0) · 5 fechas de creación (12-07 → 12-24), ≥1 ad de los últimos 30 d → operador vivo · marca sin persona · el molde aparece también en Download Studio (IT, US/GB) → ángulo replicado.
+- **Qué hacer:** modelar el patrón/kit PDF de muñeca con ángulo regalo-familiar; destino US (hoy sin ads) y GB; luego DE/FR/IT/PT con versión local.
+- **Ads Library:** [GB](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=GB&view_all_page_id=1398878209983264&media_type=all) · [US](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=1398878209983264&media_type=all)
+- **Landing:** no disponible por API; verificar en la PC: precio, upsells, ¿digital 100 %?
+- Score 3/4 (cohorte y operador vivo; embudo sin verificar) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API.
+
+### 🎯 «1,000+ woodworking plans · $27» — The Weekend Carpenter US/GB · `planos-carpinteria-en` · 2026-12-26 mañana · sesión EN
+- **Qué es:** biblioteca PDF de +1.000 planos de carpintería DIY (cobertizos, garaje, patio) a USD 27, ángulo «3 garage builds, not buys».
+- **Por qué es ganador:** cohorte 7+ **35 / 50** activos (piso: tope de la API; est. ~100; un page_id) · 12 fechas de creación (11-22 → 12-23), ~34 d · 45 de 50 ads creados en los últimos 30 d → operador vivo y escalando.
+- **Qué hacer:** modelar «biblioteca de planos + construir en lugar de comprar»; destino US/GB; luego DE/FR/IT/PT con medidas métricas. Ojo: nombre de marca ambiguo («Weekend Carpenter»), verificar que no sea marca personal.
+- **Ads Library:** [US](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=1412460901954801&media_type=all) · [GB](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=GB&view_all_page_id=1412460901954801&media_type=all)
+- **Landing:** no disponible por API; verificar en la PC (checkout vs VSL, upsells).
+- Score 3/4 (cohorte alta y longeva; embudo sin verificar) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API.
+
+**Señales del día EN (2026-12-26 mañana, C re-medición por page_id):** Prepia 692616273939733 50/50 piso (ya tarjeta 12-23, sigue vivo) · The Family Folder 487465484456721 9/50 (a 1 de la vara; re-medir ~12-29) · Digital Solutions 897633353430466 8/29 (psicología clínica PDF, re-medir ~12-31) · Construction Made Simple 4/7 (cayó) · Smarter Guides HQ 0/50 y Download Studio 0/50 (olas <5 d; Download Studio replica molde muñeca) · MegaPack Ready, Everywhere With Claire, Braintivity Kids cohorte 0 (ads de 12-24→26; re-medir ~01-02) · Taty Guevara ACTIVE 0/ALL 0.
+
 ### 🎯 «Family Folder»: organizador de emergencia «si me pasa algo, ¿sabrían dónde está todo?» — The Family Folder US · `organizador-familiar-emergencia-en` · 2026-12-25 tarde · sesión EN
 - **Qué es:** organizador/carpeta familiar para que los hijos o la pareja encuentren cuentas, documentos y claves si el dueño falta (copy: «If I go first, would she know where anything is?», «My will says who gets what. Not where anything is.»); precio y formato (¿binder imprimible/PDF o físico?) no visibles por API.
 - **Por qué es ganador:** US cohorte 7+ **14 / 50** activos (piso: tope de la API; estimado 80; un page_id) · 8 fechas de creación (12-14 → 12-24), ad más viejo ~12 d, ~25 ads nuevos del 12-22/23 → operador vivo y escalando · marca sin persona · GB 0.
