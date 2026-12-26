@@ -283,6 +283,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-12-26 mañana | BR | B perforar (sáb; sin virgen BR → superficial BR libre ≥7 d más viejo: mapas-visuales-concursos-br, último toque 12-09) | mapas-visuales-concursos-br | en curso | en curso | — |
 | 2026-12-26 mañana | EU | A huella (sáb) | — | en curso | en curso | — |
 | 2026-12-26 mañana | EN | C agenda (sáb; tablas Operadores y agenda vacías → re-medición por page_id de señales EN vencidas) | señales EN | 13 page_ids US+GB ACTIVE (2 subagentes de lectura) | 2 tarjetas: Doll Closet Studio GB 18/38 (patrón PDF muñeca) · The Weekend Carpenter 35/50 piso (planos carpintería $27); señales Prepia 50/50, Family Folder 9/50, Digital Solutions 8/29; informe RAW/cazas-auto/2026-12-26-en-C-operadores.md | sin nodo |
 | 2026-12-25 tarde | ES | B perforar (tarde; virgen ES libre ≥7 d más viejo: oficios-mapas-visuales-es, último toque 12-18) | oficios-mapas-visuales-es | 6 consultas nativas ×9 países ACTIVE (cerrajería, electricidad residencial, mecánica automotriz, minisplit, audiencia inicial, refrigeradores) + 4 page_ids | 1 tarjeta: Nivel Pro Digital PE 990571154140447 40/40 (kit documentos psicólogos; multi-SKU, página reciclada); señales Coflis 27/42 (2 lotes de 1 día), Aula Visual Pro 0/52, Lucella 13/13 (2 fechas) | superficial |
