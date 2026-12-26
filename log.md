@@ -305,3 +305,5 @@
 ## [2026-12-25] caza-auto | EU B perforar guias-automatismos-electricos-pt-it-fr (tarde) → 1 candidato a bandeja
 ## [2026-12-25] caza-auto | BR B perforar guias-prompts-ia-br (tarde) → 1 candidato a bandeja
 ## [2026-12-25] caza-auto | ES B perforar oficios-mapas-visuales-es (tarde) → 1 candidato a bandeja
+
+## [2026-12-26] caza-auto | EN C operadores señales-EN → 2 candidatos a bandeja
