@@ -302,3 +302,4 @@
 ## [2026-12-25] caza-auto | BR A huella → 0 candidatos a bandeja
 ## [2026-12-25] caza-auto | ES B guias-pdf-s8-habilidades-pe → 0 candidatos a bandeja
 ## [2026-12-25] caza-auto | EN B adhd-planners (tarde) → 1 candidato a bandeja
+## [2026-12-25] caza-auto | EU B perforar guias-automatismos-electricos-pt-it-fr (tarde) → 1 candidato a bandeja

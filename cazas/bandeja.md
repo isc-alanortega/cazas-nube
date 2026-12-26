@@ -618,6 +618,18 @@ EN 2026-11-24 (tarde): nada que pase la vara; se barrió printable planner, inst
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Atlas de «mapas visuales» técnicos por oficio (inversores, automatización industrial, solar, soldadura, minería, electrotecnia) — Alessandra Rios PT · `guias-automatismos-electricos-pt-it-fr` · 2026-12-25 tarde · sesión EU
+- **Qué es:** colecciones de «+150/+250 mapas visuales» (PDF probable) por oficio técnico: «Diagnóstico Inverter», «automação industrial», «Energia Solar», «Soldadura», «Minería», «Electrotecnia», «Aprende Mecánica de Forma Visual»; precio no visible
+- **Por qué es ganador:** PT cohorte 7+ **13/14 activos** (ads de 2026-10-04 a 12-20, ≥10 fechas distintas, ~82 d el más viejo, 5 ads <30 d = operador vivo); ya corre también en IT (6-7 ads, 12-13) y FR (2); PT ALL ~449 (arsenal grande y rotando SKUs); títulos mezclan ES/PT/IT/FR
+- **Qué hacer:** modelar «atlas visual por oficio» (diagnóstico de inversores, automatización) · destino DE/FR/IT/PT (clon en IT/FR ya vivo) y luego US/GB · ojo: nombre de página = persona, verificar en la PC que no sea marca personal
+- **Ads Library:** PT https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=PT&view_all_page_id=1244447918750098
+- **Landing:** embudo no verificado desde la nube (sin URL en el copy): verificar en la PC antes de decidir.
+- Score 3/4 · Evidencia: API; snapshot y embudo no verificados desde la nube · Decisión: —
+
+**Señales del día EU (2026-12-25 tarde, B guias-automatismos-electricos-pt-it-fr):**
+- Fernando Moreira PT 1428554523669084: 47/50 piso (PT ALL ~92 activos, 3 lotes 12-01/12-15/12-19-21; ya tarjeta 12-17) · Marco Martini IT 16 ads y Laurent Moreau FR 9 ads regenerados el 12-22 (cohorte visible 0; re-medir ~12-29).
+- Studio Digital DE 1583742224812304: fábrica «… mit Zeichnungen erklärt» (Kältetechnik, Elektroinstallation, Psychologie, FI-Fehlersuche; «Blätter vorab durch»), ~28 ads de 12-24/25, cohorte 0, re-medir ~01-01 · Mateo Silva DE «Schaltschrank in 15 Minuten planen» 18 ads del 12-24, parece software, no va · Nova Mind IT 3/7 («Manuale dell'Elettricista Residenziale») · Vellora PT 1 ad («+110 Esquemas de Comandos Elétricos») · Studio Facile IT «Quadri Elettrici Illustrati 48 tavole» 1 ad nuevo.
+
 ### 🎯 «Klarbedacht» (carpeta/guía de documentos y previsión para familiares: testamento, poderes, seguros, qué buscar tras un fallecimiento) — Klarbedacht DE · `dossier-familia-fr` · 2026-12-25 · sesión EU
 - **Qué es:** guía/carpeta de documentos familiares de emergencia y sucesión («Wo liegt das Testament?», «Vollmacht? Wo liegt sie?», «In 15 Minuten angefangen»); formato probable PDF/plantilla; precio no visible.
 - **Por qué es ganador:** DE cohorte 7+ **16/18 activos** (cruzó la vara tras 9/25 del 12-23), 6 fechas de creación (11-30 a 12-22), ad más nuevo 12-22 (operador vivo); nombre de marca, sin persona. Molde clonado en DE (Plainleaf, ya tarjeta), IT (La Cartella di Famiglia 2/19, <7 d) y PT (Grafetta 5/18). Longevidad por API, snapshot no verificado desde la nube.
