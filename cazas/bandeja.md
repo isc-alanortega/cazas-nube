@@ -1358,6 +1358,22 @@ EU 2026-11-27 tarde (B haccp-restauracion): nada que pase la vara; se barrió HA
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «40 prompts + 5 agentes Claude para contador» R$ 9,90 — Contador com IA BR · `guias-prompts-ia-br` · 2026-12-25 tarde · sesión BR
+- **Qué es:** pack PDF de prompts y agentes de IA (Claude) para contadores, ancla R$ 9,90 con upsell a R$ 27,90 («Claude Contábil»).
+- **Por qué es ganador:** cohorte 15/21 de un solo page_id, 4 fechas de creación (14→22-dic, último ad 23-dic), nombre de nicho, no persona. Longevidad por API, snapshot no verificado desde la nube.
+- **Qué hacer:** modelar «prompts por profesión» con precio ancla bajo · destino DE/FR/IT/PT (contabilidad/fiscal local) y US/GB (CPA/accountants) · reciclar el molde en otros oficios.
+- **Ads Library:** https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=117032897967291
+- **Landing:** embudo no verificado desde la nube: verificar en la PC antes de decidir.
+- **Score:** 3/4 (escalera n/e) · **Decisión:** —
+- **Evidencia:** API; snapshot y embudo no verificados desde la nube. Snapshots: facebook.com/ads/library/?id=4140619292898223, ?id=1184680037868509
+
+BR 2026-12-25 (tarde, B perforar): 1 tarjeta (Contador com IA).
+Señales del día BR (tarde):
+- Guia Digital Prático 1096549736884898 14/17 (12 fechas, ya tiene tarjeta 12-08): sigue vivo, ahora Gemini/Muse.
+- phmoraesrodrigues 109610957070701: ráfaga 12-24 «IA para [9 profesiones] R$ 19,90», cohorte 0 y ¿persona?; re-medir ~01-01.
+- Falamadre 15/2 fechas y IA For Doctors 0/10, Kravo Cloud 0/8, Gestão & IA 0/6: tests <7 d, re-medir ~01-01.
+- Digital Cursos Pro 41/41 (GPT acadêmico, 2 fechas, sin ad en 30 d) y Alva Educação 12/12 (ads de oct): posibles zombis, no pasan.
+
 BR 2026-12-25 (mañana, A huella): nada que pase la vara; se barrió guia prático pdf, ebook completo, planilha pronta, material digital, apostila pdf, modelos editáveis, checklist pdf, kit imprimível pdf (~41 page_ids).
 Señales del día BR:
 - Pequenasmissoes 1190800530793941 24/24 (21 fechas): mezcla recetario excluido + actividades/etiquetas escolares; cohorte limpia no separable por API, verificar en la PC.
