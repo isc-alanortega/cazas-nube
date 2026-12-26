@@ -1886,6 +1886,9 @@ BR 2026-11-25: nada que pase la vara; se barrió guia prático pdf, planilha pro
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+ES 2026-12-26: nada que pase la vara; se re-midieron 12 page_ids de señales/tarjetas ES (modo C).
+**Señales del día ES (2026-12-26 mañana, C):** Matriz Digital 1268089893046373 30/50 piso (ya tarjeta 12-24; creció de 22; cruza 21 d ~12-31) · Coflis 1515621184963720 14/17 pero solo 2 fechas (no pasa zombi; re-medir ~01-02) · Nube Digital Latam 113171692103867 31/43 con títulos solo de estrellas (oferta ilegible; verificar en la PC) · Reparación de patinetas 121934173047175 9/14, 3 fechas (re-medir ~12-29) · PlantillasPremium y CASO CERO cohorte 0 (olas regeneradas 12-19→25) · Education Center 32/50 y Brújula Anestesia 25/45 estables (ya con tarjeta). Evidencia: API; snapshot y embudo no verificados desde la nube.
+
 ### 🎯 Kit de documentos para psicólogos («+270 Documentos para Psicólogos» / «Kit Completo para Psicólogos») — Nivel Pro Digital 990571154140447 · `oficios-mapas-visuales-es` (hijo de `kits-sesiones-profesionales-pdf`) · 2026-12-25 tarde · sesión ES
 - **Qué es:** biblioteca de plantillas/documentos listos para psicólogos (+270 documentos, «Kit Completo»), PEN; la misma página corre otros SKUs (+500.000 diseños para sublimar, 101 patrones de bolsos a crochet, controles eléctricos), página reciclada (antes «Aurum Café»); precio no legible.
 - **Por qué es ganador:** página con cohorte 7+ **40/40** (≈6 fechas: ~64 d, 12-02 y 12-18; operador vivo con ads de hace 7 d); la oferta psicólogos sola 10/10 en 2 lotes (10-25 y 12-18); sin persona en los títulos.
