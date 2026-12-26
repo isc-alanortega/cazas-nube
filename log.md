@@ -304,3 +304,4 @@
 ## [2026-12-25] caza-auto | EN B adhd-planners (tarde) → 1 candidato a bandeja
 ## [2026-12-25] caza-auto | EU B perforar guias-automatismos-electricos-pt-it-fr (tarde) → 1 candidato a bandeja
 ## [2026-12-25] caza-auto | BR B perforar guias-prompts-ia-br (tarde) → 1 candidato a bandeja
+## [2026-12-25] caza-auto | ES B perforar oficios-mapas-visuales-es (tarde) → 1 candidato a bandeja

@@ -1821,6 +1821,22 @@ BR 2026-11-25: nada que pase la vara; se barrió guia prático pdf, planilha pro
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Kit de documentos para psicólogos («+270 Documentos para Psicólogos» / «Kit Completo para Psicólogos») — Nivel Pro Digital 990571154140447 · `oficios-mapas-visuales-es` (hijo de `kits-sesiones-profesionales-pdf`) · 2026-12-25 tarde · sesión ES
+- **Qué es:** biblioteca de plantillas/documentos listos para psicólogos (+270 documentos, «Kit Completo»), PEN; la misma página corre otros SKUs (+500.000 diseños para sublimar, 101 patrones de bolsos a crochet, controles eléctricos), página reciclada (antes «Aurum Café»); precio no legible.
+- **Por qué es ganador:** página con cohorte 7+ **40/40** (≈6 fechas: ~64 d, 12-02 y 12-18; operador vivo con ads de hace 7 d); la oferta psicólogos sola 10/10 en 2 lotes (10-25 y 12-18); sin persona en los títulos.
+- **Qué hacer:** modelar «kit de N documentos para <profesión>» (psicólogos primero) · fuente ES (PE) → destino US/GB/DE/FR/IT/PT; ya hay moldes hermanos en el nodo `kits-sesiones-profesionales-pdf` (Psy.creativetherapy FR, Kit di Documenti Psicologici IT): cruzar antes de decidir.
+- **Ads Library:** https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=PE&view_all_page_id=990571154140447
+- **Landing:** no verificada desde la nube (la API no trae URL); verificar en la PC entregable (¿PDF o carpeta Drive?), precio, checkout y si hay cara.
+- Score ≥2/4 (cohorte y longevidad por API; oferta/embudo sin verificar; multi-SKU de baja coherencia, posible revendedor de packs PLR) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API).
+
+**Señales del día ES (tarde)**
+- Coflis 1515621184963720 (MXN): 27/42 con corte 7 d pero en dos lotes de un solo día (penal «audiencia inicial» 14 ads 12-17; minisplit/diagnóstico 13 ads 12-18) + lote fiscal 12-22; oferta ilegible → re-medir ~01-01 (¿sobrevive 14 d?).
+- Aula Visual Pro 1488851590978168 (BRL): 0/52, todo creado 12-19→24 («72 láminas dibujadas + 3 bonos», motos): re-medir ~01-02.
+- Lucella 1478635865333164 (BRL, «Guía Visual de Electricidad en Casa»): 13/13 pero solo 2 fechas (12-02/03) → no pasa zombi por API.
+- Serie Oficios 1334674903071850: sigue corriendo cerrajería; Biblioteca Digital Práctica 1517567318106299 «programación de llaves» 1 ad.
+
+
 ES 2026-12-25: nada que pase la vara; se barrió guías PDF S/ 8-10 (PE), habilidades blandas, manual PDF, finanzas/oratoria/liderazgo/hábitos PDF y 10 page_ids de fichas.
 **Señales del día ES**
 - Apex Latino 764341140091396 (ya con tarjeta): 50/50 piso (est. 120), ≥12 fechas, sin ads nuevos desde 12-17; estable.
