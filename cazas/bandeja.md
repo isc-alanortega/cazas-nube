@@ -638,6 +638,26 @@ EN 2026-11-24 (tarde): nada que pase la vara; se barrió printable planner, inst
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Fichas PDF de ajustes de cámara («Les bons réglages, sur une fiche») — Fiches Photo Pro FR · `fotografia-fichas-camara-fr` · 2026-12-26 · sesión EU
+- **Qué es:** fichas/cheat-sheets PDF con los ajustes de cámara por situación (árbol de Navidad, fuegos artificiales, conciertos); precio no visible.
+- **Por qué es ganador:** FR cohorte 7+ **32/50 activos** (piso; est. 75), 7 fechas de creación (14 a 25-dic), ad más nuevo 26-dic (operador vivo); creativos nuevos a diario; nombre de marca, sin persona. Longevidad por API, snapshot no verificado desde la nube.
+- **Qué hacer:** modelar «fichas de ajustes por situación» (foto/cámara) · destino FR (ya corre) y DE/IT/PT, luego US/GB · ojo: ventana de apenas 12 días, medir si sobrevive enero.
+- **Ads Library:** FR https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=FR&view_all_page_id=1400882826449002
+- **Landing:** embudo no verificado desde la nube (sin URL en el copy): verificar en la PC antes de decidir.
+- Score 3/4 · Evidencia: API; snapshot y embudo no verificados desde la nube · Decisión: —
+
+### 🎯 Planner digital 2027 interactivo (iPad/tablet) — Planner Lovers PT · `planners-digitales-2027-pt` · 2026-12-26 · sesión EU
+- **Qué es:** planner digital 2027 interactivo para tablet (PDF con hipervínculos probable); oferta «+60% OFF» en el relanzamiento; copy en portugués brasileño; precio no visible.
+- **Por qué es ganador:** PT cohorte 7+ **31/42 activos**, 4 fechas de creación (28-nov a 4-dic) + relanzamiento 22-26-dic, ad más nuevo 26-dic; estacional (enero) pero corre hace ~4 semanas. Longevidad por API, snapshot no verificado desde la nube.
+- **Qué hacer:** modelar planner digital anual con tema/estilo distinto · destino PT (ya corre) y DE/FR/IT en su idioma, luego US/GB (competencia alta) · ojo: pico de enero, ventana corta.
+- **Ads Library:** PT https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=PT&view_all_page_id=128972030308501
+- **Landing:** embudo no verificado desde la nube (sin URL en el copy): verificar en la PC antes de decidir.
+- Score 3/4 · Evidencia: API; snapshot y embudo no verificados desde la nube · Decisión: —
+
+**Señales del día EU (2026-12-26, A huella):**
+- Udemia.IA IT 1187693011097208 23/50 piso, 7 fechas (mini-curso IA «Claude in 7 giorni»; formato por confirmar; próxima candidata) · Ana Julia PT 1418903177976293 15/39 (kit evaluación psicopedagógica) · Dra. Camila Martins IT 1376028192255010 11/19 («80 Mappe Mentali di Italiano»; ¿persona?) · Giulia Ferri IT 10/21 (ya tarjeta 12-24) · Atril Estudio FR 38/50 y Martina Rossi IT 19/50 (ya con tarjeta).
+- Fábrica de guías ilustradas PDF lanzada 24-26 dic, cohorte 0, re-medir ~01-02: Fenix Library, FemBooks, Digital Corner, Plainsketch, Sketchcrest, Skills Illustrated, Studio Facile, Easy Atlas, Smarter Guides HQ, Fluent Maps · Charles Whitmore FR 15/50 multi-nicho con religión (no va) · Charlotte Miller IT 34/35 solo 2 fechas (salud) · Chitarra Facile IT 34/50 lead magnet gratis.
+
 ### 🎯 Atlas de «mapas visuales» técnicos por oficio (inversores, automatización industrial, solar, soldadura, minería, electrotecnia) — Alessandra Rios PT · `guias-automatismos-electricos-pt-it-fr` · 2026-12-25 tarde · sesión EU
 - **Qué es:** colecciones de «+150/+250 mapas visuales» (PDF probable) por oficio técnico: «Diagnóstico Inverter», «automação industrial», «Energia Solar», «Soldadura», «Minería», «Electrotecnia», «Aprende Mecánica de Forma Visual»; precio no visible
 - **Por qué es ganador:** PT cohorte 7+ **13/14 activos** (ads de 2026-10-04 a 12-20, ≥10 fechas distintas, ~82 d el más viejo, 5 ads <30 d = operador vivo); ya corre también en IT (6-7 ads, 12-13) y FR (2); PT ALL ~449 (arsenal grande y rotando SKUs); títulos mezclan ES/PT/IT/FR
