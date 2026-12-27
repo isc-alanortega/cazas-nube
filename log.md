@@ -319,3 +319,4 @@
 ## [2026-12-26] caza-auto | ES B perforar guias-manuales-tecnicos-multi-es (tarde) → 1 candidato a bandeja
 ## [2026-12-27] caza-auto | EN lint de la cola → 0 candidatos a bandeja
 ## [2026-12-27] caza-auto | EU lint-cola → 0 candidatos a bandeja
+## [2026-12-27] caza-auto | BR lint de la cola → 0 candidatos a bandeja
