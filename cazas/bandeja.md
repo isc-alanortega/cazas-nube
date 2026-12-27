@@ -25,6 +25,7 @@ histórico.
 ## Pendientes de revisión
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
+EN 2026-12-26 tarde: nada que pase la vara; se barrió guías dibujadas de examen (illustrated study guide, drawn pages, one page per concept) US/GB. Señales: Doitvisual US ≥5/59 piso · GB 8/23 (re-medir ~12-30); Esthetics Made Simple US 6/17; ola <2 d Sketchwise Books / Drawnleaf / In pictures books («Illustrated + 2 bonus books», cohorte 0).
 ### 🎯 Patrón PDF «muñeca de trapo 18" + 11 outfits» — Doll Closet Studio GB · `patrones-muneca-pdf-en` · 2026-12-26 mañana · sesión EN
 - **Qué es:** patrón en PDF (A4, para imprimir) para coser a mano una muñeca de trapo de 18" con 11 outfits, ángulo regalo abuela→nieta/Navidad; precio no visible por API.
 - **Por qué es ganador:** GB cohorte 7+ **18 / 38** activos (un page_id; US 0) · 5 fechas de creación (12-07 → 12-24), ≥1 ad de los últimos 30 d → operador vivo · marca sin persona · el molde aparece también en Download Studio (IT, US/GB) → ángulo replicado.
