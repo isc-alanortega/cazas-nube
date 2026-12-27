@@ -1410,6 +1410,17 @@ EU 2026-11-27 tarde (B haccp-restauracion): nada que pase la vara; se barrió HA
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «+60 projetos de casinhas de quintal» (planos de casinhas de pet/jardín en PDF) — Seu Valdir Marceneiro BR · `planos-carpinteria-br` · 2026-12-26 tarde · sesión BR
+- **Qué es:** pack de +60 proyectos/planos de casinhas de quintal (casa de perro/jardín en madera); formato PDF y precio no legibles por API (moneda del ad: BRL).
+- **Por qué es ganador:** BR cohorte 7+ de 12 / 16 activos · un solo page_id · 7 fechas de creación, ad más viejo ~105 d, 14 ads creados en los últimos 30 d → operador vivo. Longevidad por API, snapshot no verificado desde la nube.
+- **Qué hacer:** abrir un snapshot en la PC: ¿PDF con medidas y lista de corte?, precio, y si «Seu Valdir» es persona con cara (marca personal) o solo nombre de marca; si es modelable: «biblioteca de N planos de casinhas/DIY de jardín» → US/GB/DE (backyard/Gartenhaus plans).
+- **Ads Library por país:** BR https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1201998999674555
+- **Landing:** embudo no verificado desde la nube: verificar en la PC antes de decidir (sin URL en el copy).
+- **Score:** cohorte 12/16 · escalera n/e · marca personal: no verificable (nombre de persona) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Snapshot de ejemplo: facebook.com/ads/library/?id=2198775504071965
+
+**Señales del día BR (tarde, B planos-carpinteria-br):** Natta 416554879100289 31/50 piso, 12 fechas (ya tarjeta 12-14) · Joaquim Marceneiro 1366831526505232 ACTIVE = 0 (ALL 50): posible dormido (ya tarjeta) · Mestre da serralheria 1261778620362357 9/9 USD, a 1 de la vara · ola <1 d sin cohorte: Marcenaria do Mestre 1172727509267654 (180 casinhas de passarinho, 14 ads), André Marceneiro 1466004636603618 (+300 móveis MDF), ArqViva Projetos 1398260026704124 (multi-SKU alvenaria/fogão/gesso, 2/50), ClickDigital 1031084503421992 (100 móveis R$ 27,90): re-medir ~01-02 · Camila R 1384001198122660: 50 ads de 22 nichos en un día (volcado), sin cohorte.
+
 ### 🎯 «200 mapas mentais + Código Penal explicado» R$ 10 — Marina Alves BR · `mapas-visuales-concursos-br` · 2026-12-26 mañana · sesión BR
 - **Qué es:** PDFs de mapas mentais por concurso y «Código Penal explicado», ancla R$ 10 (la API reporta USD).
 - **Por qué es ganador:** cohorte 12/16 de un solo page_id, 4 fechas de creación (06-nov → 21-dic), ad más viejo ~50 d, ads nuevos de hace 5 d. Longevidad por API, snapshot no verificado desde la nube; ¿nombre de página = persona sin cara? no verificable.
