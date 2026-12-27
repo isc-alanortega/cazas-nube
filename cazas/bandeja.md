@@ -1909,6 +1909,17 @@ BR 2026-11-25: nada que pase la vara; se barrió guia prático pdf, planilha pro
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Mapas visuales de variadores de frecuencia y redes industriales («200 Mapas Visuales sobre Variadores de Frecuencia — Para Electricistas y Técnicos») — Frases y Textos 797452890119698 · `guias-manuales-tecnicos-multi-es` (hermana de Mapaclpladder, ver `mapas-plc-automatizacion-es`) · 2026-12-26 tarde · sesión ES
+- **Qué es:** pack de mapas visuales (PDF) para electricistas/técnicos: «200 Mapas Visuales sobre Variadores de Frecuencia» y «Visual Guide to Industrial Networks and Communication Protocols — 100+ Visual Maps»; USD, página genérica («Frases y Textos») reciclada; precio no legible.
+- **Por qué es ganador:** cohorte 7+ de **21 / 26 activos** en un solo page_id (≥9 fechas de creación, más viejo ~60,9 d, más nuevo ~3,3 d = operador vivo); corre en MX (mismos 26 con MX solo); misma oferta de redes industriales que Mapaclpladder 1253942927808210 (tarjeta 12-08) = misma fábrica, aquí con SKU variadores nuevo.
+- **Qué hacer:** modelar «+200 mapas visuales de variadores de frecuencia / motores» por oficio técnico · fuente ES (MX) → destino US/GB (ya en USD; variante EN corriendo) y DE/FR/IT/PT en lengua local; ⚠ tratar junto con la tarjeta de Mapaclpladder (una oferta, dos páginas).
+- **Ads Library:** MX https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=MX&view_all_page_id=797452890119698
+- **Landing:** no verificada desde la nube (la API no trae URL); verificar en la PC producto, formato (PDF), precio real y entrega.
+- Score n/4 (escalera n/e) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API).
+
+**Señales del día ES (2026-12-26 tarde, B):** red Aprendia (Guías Técnicas Aprendia 1329947873543136, Aprende Profesional 1446593095195719, Aprende con Guias Profesionales 1380966491766673, Aprende Rapido 1387824311079412) top-50 todos <4 d, cohorte no medible por el tope; re-medir ~01-02 · TodoAprende 1393907173802691 sigue vivo con SKUs ecografía/subestaciones (ya tarjeta 12-17) · Casa Educativa 1257584954115808 AR 8/20 (material escolar; no pasa) · Valentina Pérez 1115558948309782 (190+ mapas electricidad residencial USD) 1 ad de 3 d.
+
 ES 2026-12-26: nada que pase la vara; se re-midieron 12 page_ids de señales/tarjetas ES (modo C).
 **Señales del día ES (2026-12-26 mañana, C):** Matriz Digital 1268089893046373 30/50 piso (ya tarjeta 12-24; creció de 22; cruza 21 d ~12-31) · Coflis 1515621184963720 14/17 pero solo 2 fechas (no pasa zombi; re-medir ~01-02) · Nube Digital Latam 113171692103867 31/43 con títulos solo de estrellas (oferta ilegible; verificar en la PC) · Reparación de patinetas 121934173047175 9/14, 3 fechas (re-medir ~12-29) · PlantillasPremium y CASO CERO cohorte 0 (olas regeneradas 12-19→25) · Education Center 32/50 y Brújula Anestesia 25/45 estables (ya con tarjeta). Evidencia: API; snapshot y embudo no verificados desde la nube.
 

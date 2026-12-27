@@ -316,3 +316,4 @@
 ## [2026-12-26] caza-auto | EN B guias-dibujadas-examenes-en (tarde) → 0 candidatos a bandeja
 ## [2026-12-26] caza-auto | EU B perforar tarde mapas-mentales-terapeutas-de → 1 candidato a bandeja
 ## [2026-12-26] caza-auto | BR B planos-carpinteria-br (tarde) → 1 candidatos a bandeja
+## [2026-12-26] caza-auto | ES B perforar guias-manuales-tecnicos-multi-es (tarde) → 1 candidato a bandeja
