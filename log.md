@@ -314,3 +314,4 @@
 ## [2026-12-26] caza-auto | ES C agenda señales-ES → 0 candidatos a bandeja
 
 ## [2026-12-26] caza-auto | EN B guias-dibujadas-examenes-en (tarde) → 0 candidatos a bandeja
+## [2026-12-26] caza-auto | EU B perforar tarde mapas-mentales-terapeutas-de → 1 candidato a bandeja

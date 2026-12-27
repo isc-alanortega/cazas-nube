@@ -639,6 +639,17 @@ EN 2026-11-24 (tarde): nada que pase la vara; se barrió printable planner, inst
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Kit de herramientas para psicólogos («+200 strumenti per ogni seduta») — Martu Penarol IT · `mapas-mentales-terapeutas-de` · 2026-12-26 tarde · sesión EU
+- **Qué es:** kit digital de +200 herramientas/fichas para sesiones de terapia (copy «Scarica gli strumenti», «Arriva a ogni seduta sapendo cosa fare»); precio no visible.
+- **Por qué es ganador:** IT cohorte 7+ **11/21 activos**, ≥6 fechas de creación (12-12 a 12-24), ad más nuevo 24-dic (operador vivo); misma oferta rotada a FR 6 / PT 9 / DE 6 ads, todos <7 d (cohorte 0 ahí). Longevidad por API, snapshot no verificado desde la nube.
+- **Qué hacer:** modelar kit de herramientas para terapeutas por especialidad · destino IT (ya corre) y FR/DE/PT en su idioma, luego US/GB · ojo: nombre de página de persona, verificar en la PC que no sea marca personal (cara) antes de decidir.
+- **Ads Library:** IT https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&view_all_page_id=107014397780205 · FR https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=FR&view_all_page_id=107014397780205 · DE https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=DE&view_all_page_id=107014397780205
+- **Landing:** embudo no verificado desde la nube (sin URL en el copy): verificar en la PC antes de decidir.
+- Score 3/4 · Evidencia: API; snapshot y embudo no verificados desde la nube · Decisión: —
+
+**Señales del día EU (2026-12-26 tarde, B mapas-mentales-terapeutas-de):**
+- Visueller Therapie-Atlas DE 1489239604267149 45/50 piso, sigue vivo (ya tarjeta 12-19; 5 ads nuevos <7 d) · The Ascent Club 102421131594782 DE 50/50 piso, ≥6 lotes (Hypnose/NLP/Coaching/Gruppenstunden; ya tarjeta EN 12-17, nuevo país DE) · Online Packages IT 1555088221011077 ≥34 ads kits «pronti» multi-nicho, mayoría <7 d · Ready Systems 1057171747473190 PT/FR atlas «™» multi-nicho, mayoría <7 d · OT Toolkit DE 100531775571406 1 ad (150+ ideas musicoterapia, 10 €), sin cohorte.
+
 ### 🎯 Fichas PDF de ajustes de cámara («Les bons réglages, sur une fiche») — Fiches Photo Pro FR · `fotografia-fichas-camara-fr` · 2026-12-26 · sesión EU
 - **Qué es:** fichas/cheat-sheets PDF con los ajustes de cámara por situación (árbol de Navidad, fuegos artificiales, conciertos); precio no visible.
 - **Por qué es ganador:** FR cohorte 7+ **32/50 activos** (piso; est. 75), 7 fechas de creación (14 a 25-dic), ad más nuevo 26-dic (operador vivo); creativos nuevos a diario; nombre de marca, sin persona. Longevidad por API, snapshot no verificado desde la nube.
