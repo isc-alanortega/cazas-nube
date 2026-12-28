@@ -285,6 +285,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-12-28 mañana | EU | B perforar (lun; virgen EU libre ≥7 d más viejo: printables-fiesta-fr, último toque 12-19) | printables-fiesta-fr | en curso | en curso | en curso |
 | 2026-12-28 mañana | EN | A huella (lun) | — | en curso | en curso | — |
 | 2026-12-27 tarde | EN | lint de la cola (dom; NUBE.md §5 manda sobre el «B perforar» del prompt: domingo = lint y nada más) | — | sin API | 0 tarjetas; sin cambios desde el lint de la mañana: ningún nodo EN >30 d, sin 🟡 vencidos; re-mediciones vencidas siguen las de la mañana (Weekend Carpenter/Fabricator, Digital Solutions, Crochet Nook/Treasure Chest); informe RAW/cazas-auto/2026-12-27-en-lint-tarde.md | sin cambios |
 | 2026-12-27 tarde | ES | lint de la cola (dom; NUBE.md §5 manda sobre el «B perforar» del prompt: domingo = lint y nada más) | — | sin API | 0 tarjetas; sin cambios desde el lint de la mañana: solo contabilidad-kit-pais-es >30 d (31 d), sin 🟡 vencidos; re-mediciones vencidas = las de la mañana; informe RAW/cazas-auto/2026-12-27-es-lint-tarde.md | sin cambios |
