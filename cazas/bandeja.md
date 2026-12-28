@@ -1436,6 +1436,17 @@ EU 2026-11-27 tarde (B haccp-restauracion): nada que pase la vara; se barrió HA
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+BR 2026-12-28 mañana (C operadores): nada nuevo que pase la vara; se re-midieron 12 page_ids de señales BR (todos con tarjeta previa, en lista negra o sin vara).
+**Señales del día BR (mañana, C re-mediciones):**
+- Coordenação Pronta 1367251416473570 (ya tarjeta 12-16): 40/50 piso (est. 53), 12 fechas, ad más nuevo 12-26 → sigue vivo y escalando; molde «107 documentos por R$ 37».
+- Augusto Santos 1227305180455420 (ya tarjeta): 26/28, 6 fechas, 28 ads en 30 d (PDDE) → sube de 22/28; vivo.
+- Planner Sem Caos TDAH 841724172349872 (ya tarjeta ES): 35/35, 23 fechas, 6 ads en 30 d → ya NO es zombi, sigue vivo.
+- Packs & Moldes Pro 1227856100409706: 25/25 «Manual do Eletricista Residencial» (USD), 0 ads en 30 d, 3 fechas → posible zombi, no pasa.
+- Mestre da serralheria 1261778620362357: 9/9 USD, 4 fechas, a 1 de la vara; re-medir ~01-04.
+- Mapasdofisio 1522237197630562: 5/9 (mapas kinesio USD, ola 12-25); Felipe Pereira 160554947143013 3/3 (+150 mapas cinesiologia); re-medir ~01-04.
+- Missão Inspirar 415148285022996: 32/32 pero solo 2 fechas (lote 12-17, «Comece 2027 com a equipe engajada», oferta ilegible) → sin vara por zombi-check; olvidar salvo cambio.
+- Ola <2 d sin cohorte: VGL Treinamento Digital 101918672390936 0/19 (reforma tributária NCM), Concurso Da Cidade 1421241471077490 0/40, Marcenaria do Mestre 1172727509267654 0/34 (casinhas), ClickDigital 1031084503421992 0/6 (se cruza la cohorte 12-29): re-medir ~01-02.
+
 ### 🎯 «+60 projetos de casinhas de quintal» (planos de casinhas de pet/jardín en PDF) — Seu Valdir Marceneiro BR · `planos-carpinteria-br` · 2026-12-26 tarde · sesión BR
 - **Qué es:** pack de +60 proyectos/planos de casinhas de quintal (casa de perro/jardín en madera); formato PDF y precio no legibles por API (moneda del ad: BRL).
 - **Por qué es ganador:** BR cohorte 7+ de 12 / 16 activos · un solo page_id · 7 fechas de creación, ad más viejo ~105 d, 14 ads creados en los últimos 30 d → operador vivo. Longevidad por API, snapshot no verificado desde la nube.
