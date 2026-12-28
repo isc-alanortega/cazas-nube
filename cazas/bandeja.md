@@ -25,6 +25,26 @@ histórico.
 ## Pendientes de revisión
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
+### 🎯 120 planos de gabinetes/muebles «sin sierra de mesa» (PDF) — SmartLife US/GB · `planos-carpinteria-en` · 2026-12-28 · sesión EN
+- **Qué es:** colección de 120 planos de gabinetes en PDF para hacer sin sierra de mesa (más «ver qué construyen los planos»); precio no visible por API. La misma página corre otros kits (formularios para oficios, carpetas de seguros, grooming) → posible fábrica multi-SKU.
+- **Por qué es ganador:** US cohorte 7+ **25 / 39** activos (5 fechas de creación, 20 ads de los últimos 30 d → operador vivo) · GB 17 / 17 · cohorte desde 11-24 (34 d) · marca sin persona · ya hay molde de planos en el cerebro (Creek and Chisel, Weekend Fabricator).
+- **Qué hacer:** modelar el pack de planos PDF con ángulo «sin herramienta cara» (gabinetes/muebles); destino US y GB; luego DE/FR/IT con versión local.
+- **Ads Library:** [US](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=1396218093564456&media_type=all) · [GB](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=GB&view_all_page_id=1396218093564456&media_type=all)
+- **Landing:** no verificada desde la nube.
+- Score —/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API; la API no trae URL de landing ni precio) — verificar en la PC antes de decidir.
+
+### 🎯 Bundles de patrones de crochet PDF (amigurumi/posavasos/navidad) — Hooktasy US · `patrones-crochet-en` · 2026-12-28 · sesión EN
+- **Qué es:** packs «N-en-1» de patrones de crochet en PDF (65+ Halloween, 75+ Navidad, 15-in-1 posavasos de flores, 25+ animal popping); precio no visible por API.
+- **Por qué es ganador:** US cohorte 7+ **20 / 30** activos (3 fechas de creación, todos los ads de los últimos 30 d → operador vivo) · GB 0 → ventana abierta · marca sin persona · molde de bundles ya visto en The Crochet Nook y Handy Ebooks.
+- **Qué hacer:** modelar bundles de patrones temáticos por temporada; destino GB (hoy sin ads de esta página) y US; luego DE/FR/IT.
+- **Ads Library:** [US](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=281277768408211&media_type=all) · [GB](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=GB&view_all_page_id=281277768408211&media_type=all)
+- **Landing:** no verificada desde la nube.
+- Score —/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API; la API no trae URL de landing ni precio) — verificar en la PC antes de decidir.
+
+**Señales del día EN (2026-12-28 mañana, A huella):** Lensbook 1209770512210190 US 12/19 (4 fechas; «75 printable lighting setups», fotografía, EUR) · GB 5/19 — queda a 2 de la vara en US, re-medir ~01-02 · Soul Made Press 290857440783698 16/50 piso (witchy/tarot «90% OFF», sin precio, nicho espiritual limítrofe con religion) → no se sigue · Canva With Luna 1299532596585409 cohorte 1/47 (ola de 46 ads el 12-27) · Everywhere With Claire 112001093939005 0/24 (planner PDF Glacier $19, <5 d) · Nexo Resources 1594806890372373 0/15 (mapas de guitarra/piano, sesiones de terapia) · Math Gap Finder Kit 1521193031066201 0/25 (468 págs matemática, <5 d) · The Family Folder 487465484456721 0/50 piso (<7 d; ya en re-medición ~01-02) · Edu Digital 100629922105479 0/50 (ola 12-26/27)
+
 EN 2026-12-26 tarde: nada que pase la vara; se barrió guías dibujadas de examen (illustrated study guide, drawn pages, one page per concept) US/GB. Señales: Doitvisual US ≥5/59 piso · GB 8/23 (re-medir ~12-30); Esthetics Made Simple US 6/17; ola <2 d Sketchwise Books / Drawnleaf / In pictures books («Illustrated + 2 bonus books», cohorte 0).
 ### 🎯 Patrón PDF «muñeca de trapo 18" + 11 outfits» — Doll Closet Studio GB · `patrones-muneca-pdf-en` · 2026-12-26 mañana · sesión EN
 - **Qué es:** patrón en PDF (A4, para imprimir) para coser a mano una muñeca de trapo de 18" con 11 outfits, ángulo regalo abuela→nieta/Navidad; precio no visible por API.
