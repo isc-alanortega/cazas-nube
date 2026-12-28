@@ -659,6 +659,12 @@ EN 2026-11-24 (tarde): nada que pase la vara; se barrió printable planner, inst
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+EU 2026-12-28: nada que pase la vara con oferta nueva; se barrió printables de fiesta (FR/DE/IT/PT: kit anniversaire, Partydeko, invitaciones, baby shower, chasse au trésor, decorazioni, kit festa).
+**Señales del día EU (2026-12-28, B printables-fiesta-fr):**
+- DECO MAGIC De. DE 749342118263044: hermana DE de la tarjeta DECO MAGIC KIT FR (misma oferta «Party-Deko, fertig zum Ausdrucken», USD), cohorte **10/20**, 4 fechas, lote nuevo 12-24/26; pasa la vara sola pero es la misma oferta → sumarla a la tarjeta FR del 12-19: https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=DE&view_all_page_id=749342118263044
+- DECO MAGIC KIT FR 1007374302448850 sube a 22/31 (antes 20/26, ya tarjeta); IT/PT sin clones. Landing/mecanismo sin verificar.
+- Printfetti DE 1910853098965555 (50+ ads) y Frida & Willi DE 175999978936834: tiendas de producto físico (globos, kits, corona); no van.
+
 ### 🎯 Kit de herramientas para psicólogos («+200 strumenti per ogni seduta») — Martu Penarol IT · `mapas-mentales-terapeutas-de` · 2026-12-26 tarde · sesión EU
 - **Qué es:** kit digital de +200 herramientas/fichas para sesiones de terapia (copy «Scarica gli strumenti», «Arriva a ogni seduta sapendo cosa fare»); precio no visible.
 - **Por qué es ganador:** IT cohorte 7+ **11/21 activos**, ≥6 fechas de creación (12-12 a 12-24), ad más nuevo 24-dic (operador vivo); misma oferta rotada a FR 6 / PT 9 / DE 6 ads, todos <7 d (cohorte 0 ahí). Longevidad por API, snapshot no verificado desde la nube.

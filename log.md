@@ -326,3 +326,4 @@
 ## [2026-12-27] caza-auto | BR lint de la cola (tarde) → 0 candidatos a bandeja
 ## [2026-12-27] caza-auto | ES lint de la cola (tarde) → 0 candidatos a bandeja
 ## [2026-12-28] caza-auto | EN A huella → 2 candidatos a bandeja
+## [2026-12-28] caza-auto | EU B printables-fiesta-fr → 0 candidatos a bandeja (señal: DECO MAGIC De. DE 10/20, hermana de la tarjeta FR)
