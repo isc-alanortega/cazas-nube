@@ -285,6 +285,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-12-28 mañana | EN | A huella (lun) | — | en curso | en curso | — |
 | 2026-12-27 tarde | EN | lint de la cola (dom; NUBE.md §5 manda sobre el «B perforar» del prompt: domingo = lint y nada más) | — | sin API | 0 tarjetas; sin cambios desde el lint de la mañana: ningún nodo EN >30 d, sin 🟡 vencidos; re-mediciones vencidas siguen las de la mañana (Weekend Carpenter/Fabricator, Digital Solutions, Crochet Nook/Treasure Chest); informe RAW/cazas-auto/2026-12-27-en-lint-tarde.md | sin cambios |
 | 2026-12-27 tarde | ES | lint de la cola (dom; NUBE.md §5 manda sobre el «B perforar» del prompt: domingo = lint y nada más) | — | sin API | 0 tarjetas; sin cambios desde el lint de la mañana: solo contabilidad-kit-pais-es >30 d (31 d), sin 🟡 vencidos; re-mediciones vencidas = las de la mañana; informe RAW/cazas-auto/2026-12-27-es-lint-tarde.md | sin cambios |
 | 2026-12-27 mañana | ES | lint de la cola (dom; NUBE.md §5 manda) | — | sin API | 0 tarjetas; 1 nodo ES >30 d: contabilidad-kit-pais-es (11-26 = 31 d, superficial; al límite planner-vaciar-cabeza-es y cuaderno-carrera-app-es 11-27), sin 🟡 vencidos. Re-mediciones vencidas: guias-circuitos-calculos-es (~12-24), Ebook Studio, Apex Latino, clones Mapaclpladder (~12-28), skills-electricas-pe-es/guias-anestesia-es (~12-28); informe RAW/cazas-auto/2026-12-27-es-lint.md | sin cambios de estado |
