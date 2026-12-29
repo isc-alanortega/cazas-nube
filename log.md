@@ -332,3 +332,4 @@
 ## [2026-12-28] caza-auto | EN B canva-posts-nicho-profesional-en (tarde) → 0 candidatos a bandeja
 ## [2026-12-28] caza-auto | EU B fichas-chiavi-auto-it (tarde) → 0 candidatos a bandeja
 ## [2026-12-28] caza-auto | BR B apostilas-concurso-municipal-br (tarde) → 0 candidatos a bandeja
+## [2026-12-28] caza-auto | ES B agendas-imprimibles-es (tarde) → 0 candidatos a bandeja

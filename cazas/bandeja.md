@@ -1954,6 +1954,9 @@ BR 2026-11-25: nada que pase la vara; se barrió guia prático pdf, planilha pro
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+ES 2026-12-28 tarde: nada que pase la vara; se barrió agendas/planners imprimibles 2027 (planner imprimible, agenda 2027 PDF, calendarios, reventa; US/GB y DE como destino) y 12 page_ids.
+**Señales del día ES (2026-12-28 tarde, B agendas-imprimibles-es):** Agendas Imprimibles 637552659437337 sube a 31/31 (ya tarjeta 12-21; sin ad nuevo desde 12-19) · Mis Plantillas Premium 1452617851275757 USD (packs agendas/calendarios/finanzas 2027 + bonos) 48 ads todos ≤4 d: re-medir ~01-04 · clones del molde «25 agendas» <4 d: Sophia Smith 420848277782534 (BR), Organizando 2027 1579679508558763, Aharoonlee 303318249532637 AR · Tienda Emefé 808426942581813 AR 24/24 pero último ad ~41 d = posible zombi (catálogo, encuadernación) · francosanuni 104814419081715 11/42 = agenda física, no va · Planner Lovers 128972030308501 9 ads <1 d en ES (nodo EU). Evidencia: API; snapshot y embudo no verificados desde la nube.
+
 ### 🎯 Mini-cursos grabados de oficios a S/ 9.90 («Aprende soldadura / albañilería / sublimación… desde cero») — EduNova Pro 434426563090670 PE · `huella-es` (nodo nuevo `minicursos-oficios-pen-es`) · 2026-12-28 mañana · sesión ES
 - **Qué es:** catálogo multi-SKU de cursos grabados de oficio/habilidad a **S/ 9.90** (soldadura MIG/TIG, albañilería, almacenes y logística, sublimación, fotografía con celular, CapCut, paneles solares, Power BI, CCTV, hidroponía, quechua, Claude AI…); ads con precio escrito en el título; PEN.
 - **Por qué es ganador:** cohorte 7+ de **32 / 43 activos** en un solo page_id (PE) · **13 fechas de creación** · más viejo ~117 d, más nuevo ~0,3 d = operador vivo · precio piso idéntico en todos los SKU (plantilla de oferta replicable).
