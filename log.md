@@ -336,3 +336,4 @@
 ## [2026-12-29] caza-auto | EN B acuarela-workbook-pdf → 0 candidatos a bandeja
 ## [2026-12-29] caza-auto | EU C operadores re-mediciones → 0 candidatos a bandeja
 ## [2026-12-29] caza-auto | BR A huella → 1 candidatos a bandeja
+## [2026-12-29] caza-auto | ES B minicursos-s10-pe-es → 1 candidatos a bandeja
