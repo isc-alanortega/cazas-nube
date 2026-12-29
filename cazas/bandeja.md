@@ -1438,6 +1438,12 @@ EU 2026-11-27 tarde (B haccp-restauracion): nada que pase la vara; se barrió HA
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+BR 2026-12-28 tarde (B apostilas-concurso-municipal-br): nada que pase la vara; se barrió apostila professor/guarda municipal/agente administrativo/saúde prefeitura + 20 page_ids.
+**Señales del día BR (tarde):**
+- Lacuna Concursos 1173569735845788: 45/45, 10 fechas, 41 ads en 30 d, pero creativos «Baixe Agora» sin producto ni precio (¿lead magnet?) → no pasa el gate; verificar en la PC.
+- Professora Giselly Dias 102579178561466: 22/33, apostilas R$ 77,99-97 + aulão gratuito y preparatório → persona/back-end, no va.
+- Portal do Edital 1572473112613051 6/38 (apostila R$ 19,90, ola <2 d) y Editora Mérito 1524584890737649 6/12 (R$ 19,90-24,90): re-medir ~01-04.
+
 BR 2026-12-28 mañana (C operadores): nada nuevo que pase la vara; se re-midieron 12 page_ids de señales BR (todos con tarjeta previa, en lista negra o sin vara).
 **Señales del día BR (mañana, C re-mediciones):**
 - Coordenação Pronta 1367251416473570 (ya tarjeta 12-16): 40/50 piso (est. 53), 12 fechas, ad más nuevo 12-26 → sigue vivo y escalando; molde «107 documentos por R$ 37».
