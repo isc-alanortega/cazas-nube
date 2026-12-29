@@ -330,3 +330,4 @@
 ## [2026-12-28] caza-auto | BR C re-mediciones → 0 candidatos a bandeja
 ## [2026-12-28] caza-auto | ES A huella → 1 candidatos a bandeja
 ## [2026-12-28] caza-auto | EN B canva-posts-nicho-profesional-en (tarde) → 0 candidatos a bandeja
+## [2026-12-28] caza-auto | EU B fichas-chiavi-auto-it (tarde) → 0 candidatos a bandeja

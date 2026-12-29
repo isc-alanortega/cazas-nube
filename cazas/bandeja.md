@@ -659,6 +659,7 @@ EN 2026-11-24 (tarde): nada que pase la vara; se barrió printable planner, inst
 - Planuppro (101376582798836) 10 ads y Charles Whitmore (1367971366405651) 7 ads: bundles digitales de <2 días, sin cohorte.
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
+EU 2026-12-28 tarde (B fichas-chiavi-auto-it): nada que pase la vara; se barrió IT/FR/PT/DE por page_id y keywords nativas. Señales: Centro Chiavi Auto IT lote nuevo 12-22 «Smetti di improvvisare i prezzi…» cohorte 1/≥50 (cruza 7 d el 12-29; re-medir 12-29/30) · Centre Clés Auto FR ≥50/≥50 (≥3 fechas) y Mente Acadêmica PT 41/≥50 = mismo molde de la tarjeta IT 12-21 · DE/PT sin competidor (0) · ola <2 d de «schede visive» IT/PT (Amélie, SidelineCalm, Biblioteca Académica, Truepoint Guides PT), re-medir ~01-02.
 
 EU 2026-12-28: nada que pase la vara con oferta nueva; se barrió printables de fiesta (FR/DE/IT/PT: kit anniversaire, Partydeko, invitaciones, baby shower, chasse au trésor, decorazioni, kit festa).
 **Señales del día EU (2026-12-28, B printables-fiesta-fr):**
