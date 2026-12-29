@@ -1441,6 +1441,17 @@ EU 2026-11-27 tarde (B haccp-restauracion): nada que pase la vara; se barrió HA
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «102 modelos de laudo prontos para editar» — Arquivo do Vistoriador BR · `plantillas-laudos-vistoria-br` (nodo nuevo; hallado por huella `modelos prontos editáveis`) · 2026-12-29 mañana · sesión BR
+- **Qué es:** pack de 102 plantillas editables de laudos/informes de vistoría (inspección técnica), un solo creativo repetido; precio no legible en la API (moneda USD), ancla probable R$ 10-50.
+- **Por qué es ganador:** cohorte 12/18 de un solo page_id, 7 fechas de creación (12-11 → 12-29), ad más viejo ~18 d, 1 ad nuevo hoy (operador vivo); 6 ads de 12-26 siguen activos. Longevidad por API, snapshot no verificado desde la nube. Mismo nicho: Atlas Visual 463165160207665 (75 documentos editables, Kit PTAM R$ 47) 0/11, todo <3 d.
+- **Qué hacer:** modelar «N modelos de informe listos para editar» para un oficio técnico · destino US/GB/DE (home inspection report templates, Gebäudegutachten/Bauabnahme-Vorlagen) · mirar si vende por tipo de laudo (vistoria, PTAM, NR) o pack único.
+- **Ads Library:** https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1357096664158080
+- **Landing:** embudo no verificado desde la nube (los ads no traen URL): verificar en la PC antes de decidir.
+- **Score:** 3/4 (escalera n/e) · **Decisión:** —
+- **Evidencia:** API; snapshot y embudo no verificados desde la nube. Snapshots: facebook.com/ads/library/?id=1503315748592263, ?id=2201979854004404
+
+**Señales del día BR (mañana, A huella):** Tutoria EAD 113895654244531 14/15, 4 fechas (12-18 casi todos), «Apostila do Concurso SEDUC-SP», embudo Messenger «Converse conosco», sin oferta/precio en el copy ni formato digital confirmado → no pasa gate; verificar en la PC · Gabriela almeida 127359993797158 8/31 (audio + 500 questões R$ 5,90, persona) y Eng. Sergio Conceição 473301515857966 8/17 («Projetos Editáveis», acceso imediato): a 2 de la vara, re-medir ~01-02 · Marcos da Silva 1481098605078070 5/17 (+103 guias impressão 3D, 12 ads de hoy) · ola <3 d sin cohorte: red «mapas visuais» (Ana Julia 1296281160245173, Edufisicavisual, Micanto, Delegado Fábio), Engenharia na Web 458767394930529 / Planilhas Brasil (planillas ingeniería, 0/27), Dica Indica 843819725490323 («40 modelos R$ 37,90» manicures), Concurso Certo 0/26 (kits R$ 19,90), CapiResumo 0/50+ — re-medir ~01-02.
+
 BR 2026-12-28 tarde (B apostilas-concurso-municipal-br): nada que pase la vara; se barrió apostila professor/guarda municipal/agente administrativo/saúde prefeitura + 20 page_ids.
 **Señales del día BR (tarde):**
 - Lacuna Concursos 1173569735845788: 45/45, 10 fechas, 41 ads en 30 d, pero creativos «Baixe Agora» sin producto ni precio (¿lead magnet?) → no pasa el gate; verificar en la PC.

@@ -335,3 +335,4 @@
 ## [2026-12-28] caza-auto | ES B agendas-imprimibles-es (tarde) → 0 candidatos a bandeja
 ## [2026-12-29] caza-auto | EN B acuarela-workbook-pdf → 0 candidatos a bandeja
 ## [2026-12-29] caza-auto | EU C operadores re-mediciones → 0 candidatos a bandeja
+## [2026-12-29] caza-auto | BR A huella → 1 candidatos a bandeja
