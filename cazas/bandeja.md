@@ -1479,6 +1479,21 @@ EU 2026-11-27 tarde (B haccp-restauracion): nada que pase la vara; se barrió HA
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «400 anotações ilustradas» por carrera de salud (Enfermagem, Farmacologia colorindo, Veterinária; hoy Medicina/Odonto/Fisio/Análises Clínicas 2027) — Br Concursos BR · `enfermagem-audio-revisoes-br` · 2026-12-30 mañana · sesión BR
+- **Qué es:** fábrica de PDFs de «N anotações ilustradas» por carrera para concursos de salud (Enfermagem 400, Farmacologia «colorindo» +200 págs, Medicina Veterinária +400 págs; lote nuevo 12-26 de Medicina 355, Odontologia 341, Fisioterapia 356, Análises Clínicas 341, Biomedicina). Precio no legible en la API (moneda BRL), ancla probable R$ 10-50.
+- **Por qué es ganador:** cohorte 16/90 de un solo page_id (Enfermagem 8 en 2 fechas 12-12 y 12-18; Farmacologia 5; Veterinária 3; todos 12-12→12-18 y siguen activos, ~12-18 d) + ola de ≥50 ads nuevos 12-26/27 (operador vivo, replica el molde por carrera). Longevidad por API, snapshot no verificado desde la nube. La señal del 12-17 («<2 d») ya maduró.
+- **Qué hacer:** modelar «N anotaciones ilustradas por carrera/examen» · destino IT/PT/DE (mismo molde que Farmacologia a colori IT y mapas de enfermería; no sirve el concurso BR, sí el formato por especialidad) · ángulo: un SKU por carrera con número en el título.
+- **Ads Library:** https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1504244422762055
+- **Landing:** embudo no verificado desde la nube (los ads no traen URL): verificar en la PC antes de decidir.
+- **Score:** 3/4 (escalera n/e) · **Decisión:** —
+- **Evidencia:** API; snapshot y embudo no verificados desde la nube. Snapshots: facebook.com/ads/library/?id=29558687140461103 (Enfermagem), ?id=2278989692678893 (Farmacologia), ?id=1759090678975385 (Veterinária)
+
+**Señales del día BR (mañana, B enfermagem-audio-revisoes-br):**
+- Maria 1303528502850034 (candidata del 12-17): regeneró 13 ads 12-28/29, cohorte 0/13 hoy (antes 21/28) → no va; re-medir ~01-05.
+- Resumos Estratégicos 397658180104087: «370 mapas visuais para a EBSERH» 8/8 (12-22/23, 2 fechas), a 2 de la vara; re-medir ~01-02.
+- Helena Giacomo 100650459497438: fábrica multi-SKU concursos (PRF, INSS, EBSERH, enfermagem, professor) 64 activos, ola de ~45 ads 12-27, cohorte visible 7 (ENEM 12-18, TJSP R$ 19,90, planilha dívidas); nombre de persona sin cara visible por API; re-medir ~01-03.
+- TESTE 332924783241859 (350 mapas mentais de enfermagem R$ 17,90 + Guia ilustrado + 2 livros): cohorte 6/27; re-medir ~01-02. Ana Julia 1296281160245173 «300 Mapas Mentais COREN-SP 2027» <1 d; Resumos de Enfermagem 1 1341996678997702 (30 resumos ilustrados) 3/6; Resumos de Enfermagem 1501914669674602 8/8 (12-19, cálculo de dose; a 2 de la vara); Guiaenfermagem01 1330936730102748 5/5 (200 mapas mentais; ads de ~10-28, sin ads nuevos; 5 ads no alcanzan).
+
 BR 2026-12-29 tarde (B kits-coordinacion-escolar-br): nada que pase la vara; se barrió secretaria escolar / orientação educacional / AEE / coordenação pedagógica / diretora (7 consultas) + 8 page_ids.
 **Señales del día BR (tarde):**
 - Secretaria Escolar Pronta 2027 1565157076671617: 16/16 (3 fechas, último ad 12-23; 7 ads a ~7,0 d), USD, todos con el título «⭐ (4.9/5)» sin oferta/precio/URL por API → no pasa el gate; verificar landing en la PC y re-medir ~01-02. Hermana persona «Vanessa matos» 2 ads (no se suma).
