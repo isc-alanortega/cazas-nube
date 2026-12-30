@@ -2027,6 +2027,9 @@ BR 2026-11-25: nada que pase la vara; se barrió guia prático pdf, planilha pro
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+ES 2026-12-30 (C operadores): nada que pase la vara; se re-midieron Aprende Fácil, Inteligencia Artificial Aplicada, Mi Mundo Digital, Alkos Digital, Apex Latino, Novika.
+**Señales del día ES (2026-12-30 mañana, C operadores):** Aprende Fácil 1242519118946920 15 con 7+ d (10 clones de un lote Ingeniería Mecánica CO 12-21 + 5 Ventilación Mecánica 12-11; resto <3 d; 143 activos; oferta ilegible) → re-medir ~01-04 · Inteligencia Artificial Aplicada 103456907834776 MX 16/18 cohorte (5 fechas, WhatsApp, oferta ilegible por API → verificar en PC) · Mi Mundo Digital 1146647048532039 bajó a 9/25 · Alkos Digital 645856665282927 ≈40 con 7+ d, sin precio → no pasa gate · Novika 1394511833743138 red «Guía Visual» 14 ads <3 d, cohorte 0 (re-medir ~01-05).
+
 ES 2026-12-29 tarde: nada que pase la vara; se barrió circuitos/electrónica/cargas eléctricas/termodinámica/física (nodo guias-circuitos-calculos-es, ×9 países) y 5 page_ids.
 **Señales del día ES (2026-12-29 tarde, B guias-circuitos-calculos-es):** Inteligencia Artificial Aplicada 103456907834776 MX 30/40 (≥8 fechas, desde 10-29; cierre WhatsApp, copy con «cargas eléctricas»/«pack»; oferta ilegible por API → verificar en la PC qué vende) · Novika 1394511833743138 (red «Guía Visual: <tema>» COP, ≈80 activos, piso 6 de 7+ d, ola 12-20→12-29; re-medir ~01-02) · Aprende Fácil 1242519118946920 (10 clones «Guía de Ingeniería Mecánica 🇨🇴» de un solo lote 12-21 + Industrial MX/CO/AR + Manual del Litigante; red Aprendia; re-medir ~01-04) · Lena Braun 0 activos (apagó el lote de «192 guías») · Aprende Profesional 1446593095195719 ≥25 ads todos <2 d (re-medir ~01-05)
 
