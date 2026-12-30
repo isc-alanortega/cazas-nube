@@ -1443,6 +1443,12 @@ EU 2026-11-27 tarde (B haccp-restauracion): nada que pase la vara; se barrió HA
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+BR 2026-12-29 tarde (B kits-coordinacion-escolar-br): nada que pase la vara; se barrió secretaria escolar / orientação educacional / AEE / coordenação pedagógica / diretora (7 consultas) + 8 page_ids.
+**Señales del día BR (tarde):**
+- Secretaria Escolar Pronta 2027 1565157076671617: 16/16 (3 fechas, último ad 12-23; 7 ads a ~7,0 d), USD, todos con el título «⭐ (4.9/5)» sin oferta/precio/URL por API → no pasa el gate; verificar landing en la PC y re-medir ~01-02. Hermana persona «Vanessa matos» 2 ads (no se suma).
+- Coordenação em Dia 1400073156518188 (ya con tarjeta 12-08): ~6/15 hoy, 6 ads nuevos 12-24→12-28; re-medir ~01-02.
+- Conversa Certa 1554450487745688 (kit 2027 orientação) 0/8 e Integrou (Kit Volta às Aulas R$ 37) 0/3: ola <7 d.
+
 ### 🎯 «102 modelos de laudo prontos para editar» — Arquivo do Vistoriador BR · `plantillas-laudos-vistoria-br` (nodo nuevo; hallado por huella `modelos prontos editáveis`) · 2026-12-29 mañana · sesión BR
 - **Qué es:** pack de 102 plantillas editables de laudos/informes de vistoría (inspección técnica), un solo creativo repetido; precio no legible en la API (moneda USD), ancla probable R$ 10-50.
 - **Por qué es ganador:** cohorte 12/18 de un solo page_id, 7 fechas de creación (12-11 → 12-29), ad más viejo ~18 d, 1 ad nuevo hoy (operador vivo); 6 ads de 12-26 siguen activos. Longevidad por API, snapshot no verificado desde la nube. Mismo nicho: Atlas Visual 463165160207665 (75 documentos editables, Kit PTAM R$ 47) 0/11, todo <3 d.
