@@ -289,6 +289,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-12-29 tarde | EU | B perforar (tarde; virgen EU fotografia-fichas-camara-fr y planners-digitales-2027-pt tocados 12-26 <7 d → superficial EU libre más viejo: cartas-mentales-estudio-fr, último toque 12-02) | cartas-mentales-estudio-fr | en curso | en curso | — |
 | 2026-12-29 tarde | EN | B perforar (tarde; virgen EN todos <7 d → superficial EN libre ≥7 d más viejo: guia-ganado-vacuno-en, último toque 12-08) | guia-ganado-vacuno-en | en curso | en curso | — |
 | 2026-12-29 mañana | ES | B perforar (mar; virgen ES libre ≥7 d más viejo: minicursos-s10-pe-es, último toque 12-21) | minicursos-s10-pe-es | 4 consultas S/10 ×9 países ACTIVE + 10 page_ids | 1 tarjeta: Master Cursos Hazla Virtual PE 30/40; señales Ingenova/MegaPacks/Cantar Pro <2 d (re-medir ~01-05) | superficial |
 | 2026-12-29 mañana | BR | A huella (mar) | — | 4 huellas BR ACTIVE (guia prático pdf, planilha pronta, acesso vitalício, modelos prontos editáveis) + mapas mentais pdf + ~40 page_ids | 1 tarjeta: Arquivo do Vistoriador 12/18 (102 modelos de laudo, 7 fechas); señales Tutoria EAD 14/15 (sin oferta), Gabriela almeida 8/31, Eng. Sergio Conceição 8/17 (re-medir ~01-02) | nodo nuevo `plantillas-laudos-vistoria-br` virgen |
