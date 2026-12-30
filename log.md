@@ -340,3 +340,4 @@
 ## [2026-12-29] caza-auto | EU B cartas-mentales-estudio-fr (tarde) → 0 candidatos a bandeja
 ## [2026-12-29] caza-auto | EN B guia-ganado-vacuno-en (tarde) → 0 candidatos a bandeja
 ## [2026-12-29] caza-auto | BR B kits-coordinacion-escolar-br (tarde) → 0 candidatos a bandeja
+## [2026-12-29] caza-auto | ES B guias-circuitos-calculos-es (tarde) → 0 candidatos a bandeja
