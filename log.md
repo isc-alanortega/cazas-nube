@@ -338,3 +338,4 @@
 ## [2026-12-29] caza-auto | BR A huella → 1 candidatos a bandeja
 ## [2026-12-29] caza-auto | ES B minicursos-s10-pe-es → 1 candidatos a bandeja
 ## [2026-12-29] caza-auto | EU B cartas-mentales-estudio-fr (tarde) → 0 candidatos a bandeja
+## [2026-12-29] caza-auto | EN B guia-ganado-vacuno-en (tarde) → 0 candidatos a bandeja
