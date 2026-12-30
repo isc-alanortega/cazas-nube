@@ -270,6 +270,8 @@ enumeran con `page_ids` + `countries`, siempre con el país. Cadencia: quincenal
 
 | Operador | page_id | País | Por qué se lo sigue |
 |---|---|---|---|
+| Pilot Chapter | 1436686132867551 | US | guías dibujadas de aviación; 36/≥50 el 12-30; re-medir en 7 d |
+| Doitvisual | 1412297858634656 | US, GB | guías dibujadas por cert. de oficio; US 18/38 · GB 10/34 el 12-30 |
 | | | | |
 
 ## Rotación vigente
@@ -291,7 +293,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
-| 2026-12-30 mañana | EN | C operadores (mié; tabla vacía → re-medición de señales 12-26→12-29) | — | en curso | en curso | — |
+| 2026-12-30 mañana | EN | C operadores (mié; tabla vacía → re-medición de señales 12-26→12-29) | — | 11 page_ids US (+GB Doitvisual, Pilot Chapter) | 2 tarjetas: Pilot Chapter US 36/≥50 (guías dibujadas de aviación) y Doitvisual US 18/38 · GB 10/34; señales: Cathy Barnes 0/39 (cruza 12-31), Sketchwise/Fenix/FemBooks cohorte 0, Nutrition Bundle zombi; RAW/cazas-auto/2026-12-30-en-C-remediciones.md | guias-dibujadas-examenes-en superficial (red con 2 operadores en vara) |
 | 2026-12-29 tarde | ES | B perforar (tarde; virgen ES libre ≥7 d más viejo: guias-circuitos-calculos-es, último toque 12-18) | guias-circuitos-calculos-es | 5 consultas nativas ×9 países ACTIVE (circuitos PDF, 192 guías, electrónica, cargas eléctricas, termodinámica/física) + 5 page_ids | 0 tarjetas; Lena Braun 0 activos (apagó el lote 12-18); Inteligencia Artificial Aplicada 103456907834776 MX 30/40 WA con oferta ilegible (señal, verificar en PC); Novika 1394511833743138 «Guía Visual» COP piso 6/≈80; Aprende Fácil 10 clones 1 fecha (re-medir ~01-04); RAW/cazas-auto/2026-12-29-es-B-guias-circuitos-calculos-es-tarde.md | superficial |
 | 2026-12-29 tarde | BR | B perforar (tarde; virgen BR único tocado hoy → superficial BR libre ≥7 d más viejo: kits-coordinacion-escolar-br, último toque 12-16) | kits-coordinacion-escolar-br | 7 consultas nativas ACTIVE (secretaria escolar, orientação educacional, AEE/PEI, coordenação pedagógica, kit secretária 2027, diretora, kit AEE) + 8 page_ids | 0 tarjetas; Secretaria Escolar Pronta 2027 16/16 sin oferta legible (señal, re-medir ~01-02); Coordenação em Dia ~6/15; olas <7 d (Conversa Certa, Integrou) | superficial |
 | 2026-12-29 tarde | EU | B perforar (tarde; virgen EU fotografia-fichas-camara-fr y planners-digitales-2027-pt tocados 12-26 <7 d → superficial EU libre más viejo: cartas-mentales-estudio-fr, último toque 12-02) | cartas-mentales-estudio-fr | 11 consultas FR/IT/PT/DE (cartes mentales PDF, infirmier, droit, médecine, BTS/concours, fiches de révision PDF, mappe mentali università, mapas mentais faculdade, Mindmaps Lernen) + page_ids Camille Dubois, Amonteiro, Fenix Library, Mesa Ligera, Camille Laurent | 0 tarjetas; Camille Dubois FR 21/≥50 (ya tarjeta); ola <5 d Amonteiro/Fenix/Mesa Ligera sin cohorte | superficial (barrido superficial; re-medir Amonteiro y Fenix ~2026-01-05) |
