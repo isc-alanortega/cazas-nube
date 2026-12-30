@@ -342,3 +342,4 @@
 ## [2026-12-29] caza-auto | BR B kits-coordinacion-escolar-br (tarde) → 0 candidatos a bandeja
 ## [2026-12-29] caza-auto | ES B guias-circuitos-calculos-es (tarde) → 0 candidatos a bandeja
 ## [2026-12-30] caza-auto | EN C operadores → 2 candidatos a bandeja
+## [2026-12-30] caza-auto | EU A huella → 1 candidatos a bandeja

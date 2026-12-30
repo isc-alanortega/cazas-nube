@@ -680,6 +680,23 @@ EN 2026-11-24 (tarde): nada que pase la vara; se barrió printable planner, inst
 - Planuppro (101376582798836) 10 ads y Charles Whitmore (1367971366405651) 7 ads: bundles digitales de <2 días, sin cohorte.
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
+### 🎯 Kit Succession (kit descargable de papeles tras un fallecimiento) — Le Kit Succession FR · `dossier-familia-fr` · 2026-12-30 · sesión EU
+- **Qué es:** kit digital descargable para dejar ordenada la sucesión («Télécharger le Kit Succession», «Comptes bloqués après un décès : la lettre à avoir prête», «quoi faire, qui prévenir, dans quel ordre»); precio no visible.
+- **Por qué es ganador:** FR cohorte 7+ **23/29 activos**, ≥4 fechas de creación (1-jul, 15, 17-18 dic), lotes nuevos 12-24 y 12-28 (operador vivo); sin marca personal (marca de producto). El 12-15 tenía solo 12 ads de 1 d: pasó de 0 a 23 en cohorte en 15 días. Longevidad por API, snapshot no verificado desde la nube.
+- **Qué hacer:** modelar el kit «dossier de sucesión / papeles tras el fallecimiento» · mismo molde que Plainleaf DE y Atelio Guides FR (ya tarjetas) → destino FR (ya corre), DE/IT/PT en su idioma y legislación, luego US/GB · ángulo: «el testamento no es un manual de uso».
+- **Ads Library:** FR https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=FR&view_all_page_id=1051707658016952
+- **Landing:** embudo no verificado desde la nube (sin URL en el copy): verificar en la PC antes de decidir.
+- Score 3/4 · Evidencia: API; snapshot y embudo no verificados desde la nube · Decisión: —
+
+**Señales del día EU (2026-12-30, A huella DE/FR/IT/PT):**
+- Chinois Tips FR 1433789349827397 «Apprendre le chinois pour 9 €» 18/22 en 1 sola fecha (12-22) → no pasa ≥3 fechas; re-medir ~01-02.
+- Clear Steps Co. FR 1414845661717710 «Kit Comptable Pratique 2027» 10/14, 1 fecha (12-22): mismo molde que la tarjeta Amélie Boissieu 11-28; re-medir.
+- Juliana Ribeiro PT 1483569564846638 30/49, 3+ fechas, más nuevo 12-27; oferta ilegible (título solo «⭐ 4,9/5»): verificar snapshot en la PC (https://www.facebook.com/ads/library/?id=1786421352449382).
+- Maximus Tecidos Finos PT 271318819636880 ≥50/80 piso: curso grabado de costura BR con profesora como autoridad, no bajo ticket.
+- Atelio Guides FR 36/45 y DECO MAGIC KIT FR 24/33: siguen vivos (ya tarjetas). Studio Facile FR ≥22/148 (ya tarjeta).
+- Ola <3 d sin cohorte: Atlas Library IT 42 ads «la guida illustrata» multi-nicho; Camille Laurent FR 24 ads «40 pages illustrées»; Velmari Editions FR; Dokumente in Ordnung DE (15 ads); re-medir ~01-03.
+- Sinnsucher DE ≥41/50: minicurso gratis, no va. Kit Documentaire FR 20/20: 129–249 € HT B2B, no es ticket bajo.
+
 EU 2026-12-29 (B tarde, cartas-mentales-estudio-fr): nada que pase la vara; se barrió cartes mentales PDF/infirmier/droit/médecine/BTS, fiches de révision PDF (FR), mappe mentali (IT), mapas mentais (PT), Mindmaps (DE). Señales: Camille Dubois FR 1077014278820945 21/≥50 «520 cartes mentales d'italien» 12,90 € (ya tarjeta en `mapas-mentales-idiomas`, sigue viva); Amonteiro FR 1193965150461021 61 ads de 5 estrellas, todos <5 d (re-medir ~01-05); Fenix Library FR 1455853117614278 ULM/álgebra «58 pages», est. 1122, los 50 más nuevos <5 d (re-medir con search_terms de producto); Mesa Ligera FR ~5/36 multi-SKU (ola <5 d).
 EU 2026-12-29 (C re-medición de señales): nada que pase la vara; se re-midieron 7 page_ids IT/DE/PT. Señales: Nova Learning Studio DE 1494818040371213 «TFA in Lernkarten · 250 Karten» / «48 HACCP-Karten» cohorte 7/32, 4 fechas, lote 12-22 ×8 cruza 7 d hoy ~15:35 MX → 15/32 (re-medir tarde; formato PDF vs. físico sin verificar) · Centro Chiavi Auto IT lote 12-22 «Smetti di improvvisare i prezzi» cohorte 1/≥50, cruza 7 d hoy ~07:00 MX (re-medir tarde; ya tarjeta por «210 Schede Visive») · DECO MAGIC De. DE 10/20 (misma oferta que tarjeta FR 12-19) · MyMhodo IT 5/9 · Mesa Ligera DE 0/≥50 y Grafetta PT 0/40 (lotes de 12-24→28) · Studio Digital DE 0/8.
 
