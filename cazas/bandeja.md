@@ -2064,6 +2064,18 @@ BR 2026-11-25: nada que pase la vara; se barrió guia prático pdf, planilha pro
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Cursos/planos de oficios técnicos a Bs 15 (reparar herramientas eléctricas, instalaciones eléctricas, paneles solares, calderería, 650 planos metalmecánicos) — Ingenio Emprendedor BO · `planos-oficios-bo-es` (hijo de `skills-electricas-pe-es`) · 2026-12-30 tarde · sesión ES
+- **Qué es:** oferta multi-SKU de bajo ticket (Bs 15 ≈ US$ 2) en oficios técnicos: «reparar herramientas eléctricas desde cero», «instalaciones eléctricas», «instalar paneles solares», «trazado en calderería», «piezas metálicas», «Más de 650 Planos Metalmecánicos»; formato (PDF/video grabado) no visible por API.
+- **Por qué es ganador:** cohorte 7+ de **10 / 15 activos** (ALL = 15) en un solo page_id 1043700465494786, BO · ≥6 fechas de creación (06-25, 12-07, 12-09, 12-23, 12-27, 12-28), 2 ads de planos activos ~187 d, ads nuevos de ayer = operador vivo · marca sin persona.
+- **Qué hacer:** verificar en la PC qué se entrega (PDF de planos vs mini-cursos en video), precio y upsells; si es PDF/grabado, modelar el pack «planos + paso a paso» de oficios; destino US/GB/DE/FR/IT/PT sin medir (`sheet metal layout patterns pdf` US/GB = 0, una sola keyword).
+- **Ads Library:** [BO](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BO&view_all_page_id=1043700465494786&media_type=all)
+- **Landing:** no disponible por API; verificar en la PC: formato, precio real, cierre (WhatsApp/checkout).
+- Score 3/4 (cohorte en el mínimo y operador vivo; embudo y formato sin verificar) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API).
+
+ES 2026-12-30 tarde: 1 tarjeta (Ingenio Emprendedor BO). Se barrió ETAP/protecciones/subestaciones/calderería/herramientas eléctricas/paneles solares ×9 países y 7 page_ids.
+**Señales del día ES (2026-12-30 tarde, B skills-electricas-pe-es):** Especialidad Para Profesionales PE 425525520653204 estable ~13/16 (ya con tarjeta) · Novika 1394511833743138 «Guía Visual: Calderería» 3 ads <3 d, cohorte ≥3 visibles de 90 (ola; re-medir ~01-05) · Aprende Profesional 1446593095195719 323 activos, 50 visibles todos <4 d (fichas de trazado de chapa; cohorte 0) · Sebastián el carpintero 1143890512144508 COP «60 fichas de trazado de chapa» (nombre de persona; ola 12-28) · Electro-Campus Digital PE 774358945751806 «+150 manuales PDF + 25 cursos video $4.90» solo 2 ads · Click Store 525367297334178 electricidad $99 MXN 2 ads · Comunidad Reparando 109899830680433 baterías de litio 9 ads <6 d.
+
 ES 2026-12-30 (C operadores): nada que pase la vara; se re-midieron Aprende Fácil, Inteligencia Artificial Aplicada, Mi Mundo Digital, Alkos Digital, Apex Latino, Novika.
 **Señales del día ES (2026-12-30 mañana, C operadores):** Aprende Fácil 1242519118946920 15 con 7+ d (10 clones de un lote Ingeniería Mecánica CO 12-21 + 5 Ventilación Mecánica 12-11; resto <3 d; 143 activos; oferta ilegible) → re-medir ~01-04 · Inteligencia Artificial Aplicada 103456907834776 MX 16/18 cohorte (5 fechas, WhatsApp, oferta ilegible por API → verificar en PC) · Mi Mundo Digital 1146647048532039 bajó a 9/25 · Alkos Digital 645856665282927 ≈40 con 7+ d, sin precio → no pasa gate · Novika 1394511833743138 red «Guía Visual» 14 ads <3 d, cohorte 0 (re-medir ~01-05).
 

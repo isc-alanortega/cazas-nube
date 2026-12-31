@@ -350,3 +350,4 @@
 ## [2026-12-30] caza-auto | EN B exam-prep-certificaciones-en (tarde) → 0 candidatos a bandeja
 ## [2026-12-30] caza-auto | EU B tarde patrones-crochet-pdf → 2 candidatos a bandeja
 ## [2026-12-30] caza-auto | BR B tarde fichas-ilustradas-oficios-br → 1 candidatos a bandeja
+## [2026-12-30] caza-auto | ES B tarde skills-electricas-pe-es → 1 candidatos a bandeja
