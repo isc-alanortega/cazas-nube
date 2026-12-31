@@ -147,6 +147,8 @@ los nichos que emergen.
 
 ## Trampas de keyword (no se repiten)
 
+- `cheat sheet bundle` (EN, 2026-12-31): 344 resultados de espiritual/audio/ofertas <6 d; `$37 digital download guide`: herramientas «Sell Digital Products»; rinden `$17 digital download` y `$27 blueprint pdf` para leer nombres.
+
 - `drywall gesso passo a passo`, `apostila pintor` (BR, 2026-12-30): 447 / 5 resultados de gesso artesanal (religioso), inmobiliarias y ruido; rinde `explicados por R$ 10,00` (225) para leer nombres y los page_ids de oficio.
 
 - `real estate exam study guide`, `phlebotomy study guide`, `NREMT cheat sheet` (EN, 2026-12-30): 104 resultados de copy multilingüe sin infoproducto / lead-gen de cursos / 0; rinden `EPA 608 study guide`, `ASWB study guide`, `electrician exam prep` y los page_ids (Skillsbeyondschool, Learning Made Simple, HVAC resource).
@@ -298,7 +300,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
-| 2026-12-31 mañana | EN | A huella (jue) | — | en curso | en curso | — |
+| 2026-12-31 mañana | EN | A huella (jue) | — | 6 huellas US+GB ACTIVE (printable planner pdf, instant download pdf guide, $17 digital download, cheat sheet bundle, $27 blueprint pdf, $37 digital download guide) + ~9 page_ids | 2 tarjetas: Paulo Gro US 26/46 · GB 45 (packs de prompts IA para libros $17; 1/3 SKUs religiosos) y Amy Callahan US ≥12/233 (brain breaks docentes); señales Jacob Ratliff 16 ads <5 d, End of Life Planner <3 d, olas planners 2027; RAW/cazas-auto/2026-12-31-en-A-huella.md | nodos nuevos virgen: prompts-ia-libros-en, recursos-docentes-musica-brain-breaks-en (apareció por huella 12-31) |
 | 2026-12-30 tarde | ES | B perforar (tarde; virgen ES libre ≥7 d más viejo: skills-electricas-pe-es, último toque 12-21) | skills-electricas-pe-es | 9 consultas nativas ×9 países (ETAP, protecciones, subestaciones, planos metalmecánicos, calderería ALL, herramientas eléctricas, paneles solares, instalaciones por Bs) + US/GB sheet metal (0) + 7 page_ids | 1 tarjeta: Ingenio Emprendedor BO 10/15 (cursos/planos a Bs 15); señales Novika calderería <3 d, Aprende Profesional 323 activos <4 d, Electro-Campus 2 ads; RAW/cazas-auto/2026-12-30-es-B-skills-electricas-pe-es-tarde.md | superficial (hijo planos-oficios-bo-es) |
 | 2026-12-30 tarde | BR | B perforar (tarde; superficial BR libre ≥7 d más viejo: fichas-ilustradas-oficios-br, último toque 12-18) | fichas-ilustradas-oficios-br | 5 consultas nativas ACTIVE (guia ilustrado eletricista, apostila pintor, energia solar apostila, drywall gesso, explicados por R$ 10,00) + 7 page_ids | 1 tarjeta: seuprofissa.app ≥20/≥51 (explicadores R$ 10 de equipos; ¿PDF o app?); señales Elétrica na Prática 8/27, Obra Descomplicada 6/38, Francisco Eletricista carnada curso, Henrique lopes ola <2 d; RAW/cazas-auto/2026-12-30-br-B-fichas-ilustradas-oficios-br-tarde.md | superficial (seuprofissa.app en vara) |
 | 2026-12-30 tarde | EN | B perforar (tarde; virgen EN libre ≥7 d más viejo: exam-prep-certificaciones-en, último toque 12-23) | exam-prep-certificaciones-en | 14 consultas US+GB ACTIVE (NCLEX, CNA, ATI TEAS, real estate, CDL, electrician, Praxis, NREMT, flashcards, EPA 608, ASWB, phlebotomy, CompTIA) + 6 page_ids | 0 tarjetas; olas <5 d sin cohorte (Skillsbeyondschool 87, Learning Made Simple 47, HVAC resource ~154; re-medir ~01-03/04); Prepia vivo; Patrícia Mendes posible zombi; RAW/cazas-auto/2026-12-30-en-B-exam-prep-certificaciones-en-tarde.md | superficial |

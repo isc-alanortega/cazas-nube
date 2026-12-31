@@ -25,6 +25,32 @@ histórico.
 ## Pendientes de revisión
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
+### 🎯 Packs de prompts de IA para escribir libros/planners a $17 — Paulo Gro US/GB · `prompts-ia-libros-en` · 2026-12-31 · sesión EN
+- **Qué es:** packs de ~300 prompts de IA («One Prompt In. One Book Out») para producir libros: planners imprimibles, humor/gift books, misterio cozy, conspiraciones, escape rooms, gamebooks, autoayuda; «One-Time $17» por pack. Digital, bajo ticket. ⚠ cerca de 1/3 de los SKUs son bíblicos/cristianos (nicho excluido): modelar solo los SKUs no religiosos.
+- **Por qué es ganador:** US cohorte 7+ **26 / 46** activos (muestra completa) · GB 45 activos (mismas creatividades) de un solo page_id · ≥12 fechas de creación (más viejo ~40 d, ads de hace <2 d → operador vivo) · un SKU nuevo cada 3-5 días (patrón de escala) · página sin cara visible en títulos.
+- **Qué hacer:** modelar «un nicho de libro = un pack de 300 prompts a $17» · destino US/GB, luego DE/FR/IT/PT con prompts en idioma local · ángulo: «un prompt, un libro entero» sin religión (planners, humor, misterio).
+- **Ads Library:** [US](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=1288256887710504&media_type=all) · [GB](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=GB&view_all_page_id=1288256887710504&media_type=all)
+- **Landing:** no verificada desde la nube (la API no trae URL).
+- Score 3/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API, snapshot no verificado). Ads más duplicados: https://www.facebook.com/ads/library/?id=995948910053756 · https://www.facebook.com/ads/library/?id=1206742581891225 · https://www.facebook.com/ads/library/?id=2533013217507762
+
+### 🎯 «Brain breaks» de música para docentes (25/150 por pack) + mapas «120 maps» — Amy Callahan US · `recursos-docentes-musica-brain-breaks-en` · 2026-12-31 · sesión EN
+- **Qué es:** recursos «press play» para maestros de primaria (25 brain breaks, 5 semanas de movimiento con Mozart/Vivaldi/Beethoven, «zero prep», sirve para sub day/pantalla única) + ola nueva «ALL OF SCIENCE / MATHS IN 120 MAPS». Formato (video/PDF) y precio no visibles por API.
+- **Por qué es ganador:** US cohorte 7+ **≥12 / 233** activos estimados (piso: la API topa en 50; 12 distintos hallados en dos consultas) de un solo page_id · lotes de creación 12-12, 12-19, 12-23 y 12-28 (4+ fechas) → vivo y rotando ángulos · multi-SKU (música + mapas).
+- **Qué hacer:** verificar en la PC formato, precio y si hay cara (nombre de página de persona) antes de decidir · si modelable: «recursos listos de aula por materia» US/GB (Teachers Pay Teachers-like), luego DE/FR.
+- **Ads Library:** [US](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=1385692727964971&media_type=all)
+- **Landing:** no verificada desde la nube (la API no trae URL).
+- Score 2/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API, snapshot no verificado). Ads más duplicados: https://www.facebook.com/ads/library/?id=4551961278393291 · https://www.facebook.com/ads/library/?id=1030781029468692 · https://www.facebook.com/ads/library/?id=30328150710205154
+
+**Señales del día EN (2026-12-31):**
+- Jacob Ratliff (102917734823511) US: «One-Hour Book Blueprint», 16 ads todos creados 12-27 (<7 d), persona; re-medir ~01-03.
+- End of Life Planner (1469366952924045) US: planner 114 págs. $27, 11 ads <3 d; re-medir ~01-04.
+- Digital Nest / Elm and Manor / Doodle and Done / The niche cache store: olas de planners 2027 <5 d sin cohorte; re-medir ~01-04.
+- Leonhard Falkner (1092058057319214) US: «One Download. Thousands of Metal Fabrication Ideas», 2 con 7+ d de 7; re-medir ~01-03.
+- Amy Callahan «120 maps» (ciencia/mates) <5 d, mismo page_id de la tarjeta.
+- Ready Resources (1440348585824077): «Salon Color Playbook» 5 ads <3 d.
+
 ### 🎯 Guías de examen de aviación dibujadas (PPL, Part 107, IFR) — Pilot Chapter US · `guias-dibujadas-examenes-en` · 2026-12-30 · sesión EN
 - **Qué es:** serie de guías dibujadas de preparación de examen para pilotos («PPL written, finally explained», «Part 107: know the why», «Stop memorizing IFR. See it.»), más un ángulo regalo («the gift every student pilot actually wants»). Formato digital inferido (libro/PDF dibujado, mismo molde que Fenix Library/Doitvisual); precio no visible por API.
 - **Por qué es ganador:** US cohorte 7+ **36 / ≥50 activos** (piso: la API topa en 50; 68 est.) de un solo page_id · ≥9 fechas de creación entre 12-13 y 12-28 (más viejo ~17 d), ads nuevos de hace 2 d → operador vivo · marca sin persona · 5 ángulos de copy rotando sobre 3 exámenes (patrón de escala, no de zombi) · GB 4/10 (ads «9 PPL theory exams», insuficiente) · sube desde «ads <2 d» del 12-15.
