@@ -346,3 +346,5 @@
 ## [2026-12-30] caza-auto | BR B enfermagem-audio-revisoes-br → 1 candidatos a bandeja
 
 ## [2026-12-30] caza-auto | ES C operadores (re-mediciones) → 0 candidatos a bandeja
+
+## [2026-12-30] caza-auto | EN B exam-prep-certificaciones-en (tarde) → 0 candidatos a bandeja
