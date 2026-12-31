@@ -353,3 +353,4 @@
 ## [2026-12-30] caza-auto | ES B tarde skills-electricas-pe-es → 1 candidatos a bandeja
 ## [2026-12-31] caza-auto | EN A huella → 2 candidatos a bandeja
 ## [2026-12-31] caza-auto | EU B kita-actividades → 1 candidatos a bandeja
+## [2026-12-31] caza-auto | BR C remediciones → 0 candidatos a bandeja

@@ -1542,6 +1542,13 @@ EU 2026-11-27 tarde (B haccp-restauracion): nada que pase la vara; se barrió HA
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+BR 2026-12-31 mañana (C operadores): nada que pase la vara como tarjeta nueva; se re-midieron 10 page_ids BR (Coordenação em Dia, Secretaria Escolar Pronta, Elétrica na Prática, Resumos Estratégicos, Obra Descomplicada, Henrique lopes, Maria, Helena Giacomo, TESTE, Atlas Visual).
+**Señales del día BR (mañana, C):**
+- Coordenação em Dia 1400073156518188 (ya con tarjeta 12-08): 10/11 hoy, «110 documentos prontos para a coordenação», último ad 12-27; sube de ~6/15 → en vara por número; sigue pendiente de revisión la tarjeta del 12-08.
+- Secretaria Escolar Pronta 2027 1565157076671617: 16/16 sin ad nuevo desde 12-22, solo «⭐(4.9/5)» sin oferta → no pasa gate; verificar landing en la PC.
+- Elétrica na Prática 8/26 (sin cambio; 18 ads nuevos 12-25→12-30); Resumos Estratégicos 8/8 (estancado); Obra Descomplicada 4/17 (baja, ola nueva 12-27→30); re-medir ~01-05.
+- Henrique lopes 0/165 (ola 12-29/30 R$ 9,90 con videoaulas) y Maria 0/18 (regenera cada 3-4 d): re-medir ~01-06. Helena Giacomo 0/102, TESTE y Atlas Visual sin activos.
+
 ### 🎯 «33 carregadores / 42 motores explicados por R$ 10,00» (guías técnicas ilustradas por equipo) — seuprofissa.app BR · `fichas-ilustradas-oficios-br` · 2026-12-30 tarde · sesión BR
 - **Qué es:** explicadores de equipos para técnicos de oficio (33 cargadores, 42 motores de portón automático PPA/Garen/Rossi, «Vai dispensar o cliente?») a R$ 10,00 fijo en todos los ads; formato (PDF vs app, el nombre de página es «.app») no visible por API. Moneda BRL.
 - **Por qué es ganador:** cohorte 7+ ≥20 / ≥51 activos de un solo page_id (piso: tope de la API; 20 «carregadores» del 12-22 + motores 12-15→12-19), creaciones en ≥6 fechas (12-15→12-27), último ad 12-27 → operador vivo; ad más viejo ~15 d; precio único R$ 10 repetido en ~50 ads (oferta consistente); un clon ya lo copia (SST Profissa, 1 ad 12-30). Longevidad por API, snapshot no verificado desde la nube.
