@@ -707,6 +707,21 @@ EN 2026-11-24 (tarde): nada que pase la vara; se barrió printable planner, inst
 - Planuppro (101376582798836) 10 ads y Charles Whitmore (1367971366405651) 7 ads: bundles digitales de <2 días, sin cohorte.
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
+
+### 🎯 Planificación de educación infantil lista para imprimir («140 dias prontos a imprimir», «a planificação do ano, pronta») — Grace Mitchell PT · `kita-actividades` · 2026-12-31 · sesión EU
+- **Qué es:** kit digital de planificación diaria/anual para educadoras de infancia («um dia inteiro numa só página», «140 dias prontos a imprimir», «a planificação de janeiro já está pronta»); formato PDF imprimible; precio no visible (los ads de la familia PT van a ≈ 5-10 €).
+- **Por qué es ganador:** cohorte 7+ PT 30/35 activos (conteo completo, no piso) de un solo page_id · ≥12 fechas de creación entre 11-25 y 12-25 (más viejo ~36 d) = operador vivo y escalando (5 ads nuevos del 12-25) · ~15 ángulos de copy distintos (dolor «noites e fins de semana a planificar», «substituição sem pânico», «sem dinheiro para materiais») · DE/FR/IT = 0 (nadie lo corre aún allí). Pagina distinta de la red Rachel Bennett/Karolina Nowak.
+- **Qué hacer:** modelar «planificación lista (día/mes/año) para educadora de infancia» con ángulo de tiempo recuperado (noches y fines de semana) · destino PT, luego IT/FR/DE (vacíos hoy para este molde; Rachel Bennett ya cubre DE/IT con +500 actividades, otro formato) · precio bajo ~5-10 €.
+- **Ads Library por país:** PT https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=PT&view_all_page_id=1380625598466180
+- **Landing:** no está en la API (embudo no verificado desde la nube: verificar en la PC precio, PDF o app, y que no caiga en excluidos; «Grace Mitchell» es nombre propio genérico pero los títulos son de producto, sin cara en el copy; moneda de los ads USD).
+- Score 3/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API (más viejo ≈ 36 d), snapshot no verificado.
+
+**Señales del día EU (2026-12-31, B perforar kita-actividades):**
+- MegaPack Ready 1284608181405576 (planificaciones/clases «já está pronta», multi-idioma): IT ≥13, FR 5, PT/DE ≥50 piso (est. 105), todo creado 12-27→12-30, cohorte 0; re-medir ~01-05 (a vigilar: molde de «aula pronta» multi-país).
+- Rachel Bennett 280579905138659: IT 31/31 y DE 28/28 con 7+ d (ya tarjeta; sigue vivo, «+500 attività — oggi solo 5 €», desde 10-29).
+- Lucas Andrade 1030259720163941 PT «acesso vitalício a partir de 5,90 €»: 1 ad de 12-30, sin cohorte.
+- Tiny Genius 1476988872158883 PT «200 dias do ano já planeados»: 1 ad (12-23); ProKit Digital 868401433027837 PT 2 ads (12-01); Estimulación en casa 563516643501385 PT 4 ads: sin cohorte.
 ### 🎯 Libro PDF de crochet «guardarropa de la muñeca + historias» (82 págs., todos los patrones en un PDF) — Puntada Maestra FR · DE · IT · `patrones-crochet-pdf` · 2026-12-30 tarde · sesión EU
 - **Qué es:** libro de patrones crochet: «Une poupée, 50 modèles au crochet», «La maison de Vera au crochet : 53 miniatures», «Tous les patrons dans un seul PDF», «Le livre PDF de 82 pages»; misma oferta con la muñeca renombrada por idioma (Vera FR · Greta DE · Sofia IT); EUR; precio no visible.
 - **Por qué es ganador:** cohorte 7+ de un solo page_id **FR 14 · DE 13 · IT 9+** (69 activos IT/FR/DE; 50 visibles), ≥6 fechas de creación (12-19 → 12-30), ads nuevos hasta ayer; el 12-04 tenía solo 3/28 y maduró. Marca de producto sin cara. Longevidad por API, snapshot no verificado desde la nube.
