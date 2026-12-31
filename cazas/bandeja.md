@@ -681,6 +681,27 @@ EN 2026-11-24 (tarde): nada que pase la vara; se barrió printable planner, inst
 - Planuppro (101376582798836) 10 ads y Charles Whitmore (1367971366405651) 7 ads: bundles digitales de <2 días, sin cohorte.
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
+### 🎯 Libro PDF de crochet «guardarropa de la muñeca + historias» (82 págs., todos los patrones en un PDF) — Puntada Maestra FR · DE · IT · `patrones-crochet-pdf` · 2026-12-30 tarde · sesión EU
+- **Qué es:** libro de patrones crochet: «Une poupée, 50 modèles au crochet», «La maison de Vera au crochet : 53 miniatures», «Tous les patrons dans un seul PDF», «Le livre PDF de 82 pages»; misma oferta con la muñeca renombrada por idioma (Vera FR · Greta DE · Sofia IT); EUR; precio no visible.
+- **Por qué es ganador:** cohorte 7+ de un solo page_id **FR 14 · DE 13 · IT 9+** (69 activos IT/FR/DE; 50 visibles), ≥6 fechas de creación (12-19 → 12-30), ads nuevos hasta ayer; el 12-04 tenía solo 3/28 y maduró. Marca de producto sin cara. Longevidad por API, snapshot no verificado desde la nube.
+- **Qué hacer:** modelar el libro PDF «N muñecas/miniaturas + historias para contar» con ropa y casita crochet · destino DE y FR (ya corre ahí), IT; luego US/GB · ángulo: «háklela, cuéntasela» (regalo para nietos) · mismo fenómeno de «N modelos en un PDF» que Atelier Bouclette y Giulia Ferri.
+- **Ads Library:** FR https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=FR&view_all_page_id=1314855495043139 · DE https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=DE&view_all_page_id=1314855495043139 · IT https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&view_all_page_id=1314855495043139
+- **Landing:** embudo no verificado desde la nube (sin URL en el copy): verificar en la PC antes de decidir.
+- Score 3/4 · Evidencia: API; snapshot y embudo no verificados desde la nube · Decisión: —
+
+### 🎯 Llaveros amigurumi «N modelos» (patrones crochet digitales, reseñas 4,9/5) — Craft Corner FR · `patrones-crochet-pdf` · 2026-12-30 tarde · sesión EU
+- **Qué es:** pack de patrones de llaveros amigurumi («Porte-clés amigurumi – 60 modèles», «88 porte-clés amigurumi», «Un porte-clés en un après-midi»); USD; formato PDF no explícito en el título; precio no visible.
+- **Por qué es ganador:** FR cohorte 7+ **19/27 activos**, ≥10 fechas de creación (12-16 → 12-28), más viejo ~15 d de entrega; marca de producto sin cara; mismo molde en Pocket Pals FR (40 porte-clés, 3 ads) y Material Digital para Teachers IT (40 schemi portachiavi): ≥3 operadores. Longevidad por API, snapshot no verificado desde la nube.
+- **Qué hacer:** modelar «N llaveros amigurumi para hacer en una tarde» con estrellitas de reseña en el título · destino FR (ya corre), DE/IT/PT sin competidor medido; luego US/GB (patrones-crochet-en ya tiene Pocket Pals) · ángulo: proyecto rápido de una tarde.
+- **Ads Library:** FR https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=FR&view_all_page_id=1485822931261540
+- **Landing:** embudo no verificado desde la nube (sin URL en el copy): verificar en la PC antes de decidir.
+- Score 3/4 · Evidencia: API; snapshot y embudo no verificados desde la nube · Decisión: —
+
+**Señales del día EU (2026-12-30 tarde, B patrones-crochet-pdf):**
+- Giulia Ferri Uncinetto IT 1459194943948551 **38/48** (≥4 fechas 12-11→12-28), título único «SCARICA ORA – CLICCA QUI»; «schemi PDF» matchea 44/48 ads pero la oferta no es legible → verificar snapshot/landing y marca personal en la PC (https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&view_all_page_id=1459194943948551).
+- Atelier Bouclette FR 35/45 «100 bijoux au crochet · guide PDF» (ya tarjeta). Leah Marlowe (ya tarjeta DE) regeneró: 154 ads IT/DE/FR/PT, los 50 visibles <2 d; embudo por comentario «STRICK» / «TRICOT 1 006 modèles» / «RICAMO 512 schemi».
+- Elena Marchetti IT 1492715267259750 «101 schemi per borse all'uncinetto + 5 bonus» 120 ads <1 d; re-medir ~01-04. Giovanna Rinaldi IT «5.200 schemi» 5 ads <3 d. Re.inventandote PT 2/18 (no pasa).
+
 ### 🎯 Kit Succession (kit descargable de papeles tras un fallecimiento) — Le Kit Succession FR · `dossier-familia-fr` · 2026-12-30 · sesión EU
 - **Qué es:** kit digital descargable para dejar ordenada la sucesión («Télécharger le Kit Succession», «Comptes bloqués après un décès : la lettre à avoir prête», «quoi faire, qui prévenir, dans quel ordre»); precio no visible.
 - **Por qué es ganador:** FR cohorte 7+ **23/29 activos**, ≥4 fechas de creación (1-jul, 15, 17-18 dic), lotes nuevos 12-24 y 12-28 (operador vivo); sin marca personal (marca de producto). El 12-15 tenía solo 12 ads de 1 d: pasó de 0 a 23 en cohorte en 15 días. Longevidad por API, snapshot no verificado desde la nube.
