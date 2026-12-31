@@ -1501,6 +1501,21 @@ EU 2026-11-27 tarde (B haccp-restauracion): nada que pase la vara; se barrió HA
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «33 carregadores / 42 motores explicados por R$ 10,00» (guías técnicas ilustradas por equipo) — seuprofissa.app BR · `fichas-ilustradas-oficios-br` · 2026-12-30 tarde · sesión BR
+- **Qué es:** explicadores de equipos para técnicos de oficio (33 cargadores, 42 motores de portón automático PPA/Garen/Rossi, «Vai dispensar o cliente?») a R$ 10,00 fijo en todos los ads; formato (PDF vs app, el nombre de página es «.app») no visible por API. Moneda BRL.
+- **Por qué es ganador:** cohorte 7+ ≥20 / ≥51 activos de un solo page_id (piso: tope de la API; 20 «carregadores» del 12-22 + motores 12-15→12-19), creaciones en ≥6 fechas (12-15→12-27), último ad 12-27 → operador vivo; ad más viejo ~15 d; precio único R$ 10 repetido en ~50 ads (oferta consistente); un clon ya lo copia (SST Profissa, 1 ad 12-30). Longevidad por API, snapshot no verificado desde la nube.
+- **Qué hacer:** modelar «N equipos explicados» con precio ancla bajo · destino DE/FR/IT/PT (Torantrieb, motorisation de portail, borne de recharge) y luego US/GB · ángulo: número + tipo de equipo en el título, un SKU por familia de equipos; primero verificar si es PDF o app.
+- **Ads Library:** https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=104806557688967
+- **Landing:** embudo no verificado desde la nube (los ads no traen URL): verificar en la PC antes de decidir (¿PDF descargable o app/suscripción?).
+- **Score:** 3/4 (escalera n/e) · **Decisión:** —
+- **Evidencia:** API; snapshot y embudo no verificados desde la nube. Snapshots: facebook.com/ads/library/?id=1491029949877569 (carregadores), ?id=1171304478973952 (motores)
+
+**Señales del día BR (tarde, B fichas-ilustradas-oficios-br):**
+- Elétrica na Prática 1529464510243694: cohorte 8/27 (a 2 de la vara; creativo «4.9/5», oferta ilegible); re-medir ~01-02.
+- Obra Descomplicada 1028442997012826: 6/38 (sube de 0/42; multi-SKU «Mapas Visuais»); re-medir ~01-03.
+- Francisco Eletricista 1020999811104129: 51 activos pero «Receba 10 projetos prontos»/«6300+ Alunos» = carnada de curso (Filtro C), persona → no va.
+- Henrique lopes 1331880310005826: 174 ads de 12-29/30 «+200 projetos steel frame + videoaulas R$ 9,90» y Gabrielempreendedor (drywall, mismo molde) <2 d; re-medir ~01-06.
+
 ### 🎯 «400 anotações ilustradas» por carrera de salud (Enfermagem, Farmacologia colorindo, Veterinária; hoy Medicina/Odonto/Fisio/Análises Clínicas 2027) — Br Concursos BR · `enfermagem-audio-revisoes-br` · 2026-12-30 mañana · sesión BR
 - **Qué es:** fábrica de PDFs de «N anotações ilustradas» por carrera para concursos de salud (Enfermagem 400, Farmacologia «colorindo» +200 págs, Medicina Veterinária +400 págs; lote nuevo 12-26 de Medicina 355, Odontologia 341, Fisioterapia 356, Análises Clínicas 341, Biomedicina). Precio no legible en la API (moneda BRL), ancla probable R$ 10-50.
 - **Por qué es ganador:** cohorte 16/90 de un solo page_id (Enfermagem 8 en 2 fechas 12-12 y 12-18; Farmacologia 5; Veterinária 3; todos 12-12→12-18 y siguen activos, ~12-18 d) + ola de ≥50 ads nuevos 12-26/27 (operador vivo, replica el molde por carrera). Longevidad por API, snapshot no verificado desde la nube. La señal del 12-17 («<2 d») ya maduró.
