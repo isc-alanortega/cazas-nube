@@ -2112,6 +2112,10 @@ BR 2026-11-25: nada que pase la vara; se barrió guia prático pdf, planilha pro
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+ES 2026-12-31 mañana: nada que pase la vara; se barrió checklist/plantilla Excel/guía descargable/contrato Word/ebook/manual PDF/cuaderno digital/fichas ilustradas ×9 países y 8 page_ids.
+**Señales del día ES (2026-12-31 mañana, A huella):** C-Ingeniería 837918803252851 PE (manuales ilustrados + Excel S/ 35-49, «Todo el RNE 66 manuales» S/ 49; 19 activos, cohorte 2, ola de 6 SKUs 12-30/31) → re-medir ~01-07 · Serie Oficios 1334674903071850 144 ads todos <2,5 d (ola) · Elevify 627 resultados <1 d (ola) · Fer Rendon MX 23/25 pero mezcla servicio/consultoría (sin tarjeta) · contratos de renta MX (Digitalia/MerKdo $127-165 MXN) sin cohorte → nodo virgen nuevo.
+
+
 ### 🎯 Cursos/planos de oficios técnicos a Bs 15 (reparar herramientas eléctricas, instalaciones eléctricas, paneles solares, calderería, 650 planos metalmecánicos) — Ingenio Emprendedor BO · `planos-oficios-bo-es` (hijo de `skills-electricas-pe-es`) · 2026-12-30 tarde · sesión ES
 - **Qué es:** oferta multi-SKU de bajo ticket (Bs 15 ≈ US$ 2) en oficios técnicos: «reparar herramientas eléctricas desde cero», «instalaciones eléctricas», «instalar paneles solares», «trazado en calderería», «piezas metálicas», «Más de 650 Planos Metalmecánicos»; formato (PDF/video grabado) no visible por API.
 - **Por qué es ganador:** cohorte 7+ de **10 / 15 activos** (ALL = 15) en un solo page_id 1043700465494786, BO · ≥6 fechas de creación (06-25, 12-07, 12-09, 12-23, 12-27, 12-28), 2 ads de planos activos ~187 d, ads nuevos de ayer = operador vivo · marca sin persona.
