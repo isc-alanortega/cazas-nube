@@ -732,6 +732,31 @@ EN 2026-11-24 (tarde): nada que pase la vara; se barrió printable planner, inst
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Guía PDF «100 bijoux au crochet» (joyas a crochet) — Atelier Bouclette FR · `patrones-crochet-pdf` · 2027-01-01 · sesión EU
+- **Qué es:** guía PDF de 100 modelos de joyería a crochet («100 bijoux au crochet · guide PDF»); precio no visible en la API.
+- **Por qué es ganador:** cohorte 7+ FR **35 / 48 activos** (conteo completo) de un solo page_id · 6 fechas de creación entre 12-20 y 12-30 = operador vivo · un único ángulo repetido en los 48 ads (oferta muy probada) · DE/IT/PT sin medir para este molde.
+- **Qué hacer:** modelar «100 modelos de joyas a crochet» en PDF · destino FR, luego DE/IT/US/GB · ángulo de lista cerrada con número («100 bijoux») · precio bajo.
+- **Ads Library por país:** FR https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=FR&view_all_page_id=1493915280475999
+- **Landing:** no está en la API (embudo no verificado desde la nube: verificar en la PC precio, PDF y checkout).
+- Score 3/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API (más viejo ≈ 12 d), snapshot no verificado.
+
+### 🎯 Pack «40 schemi in PDF, 9,90 €» (esquemas de crochet: posavasos, etc.) — Giulia Ferri Uncinetto IT · `patrones-crochet-pdf` · 2027-01-01 · sesión EU
+- **Qué es:** pack PDF de 40 esquemas de crochet a 9,90 € («40 schemi in PDF», «Sette sere, sette sottobicchieri»); cierre «SCARICA ORA – CLICCA QUI» en 22 ads.
+- **Por qué es ganador:** cohorte 7+ IT **11 / ≥50 activos** (piso; 86 estimados) de un solo page_id · 4 fechas de creación 12-20→12-31 = operador vivo · precio dicho 9,90 € · en vara por margen corto.
+- **Qué hacer:** modelar pack de esquemas de crochet temáticos (ej. posavasos por día) a ~9,90 € · destino IT, luego FR/DE · ángulo «una semana, siete proyectos».
+- **Ads Library por país:** IT https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&view_all_page_id=1459194943948551
+- **Landing:** no está en la API (embudo no verificado desde la nube; el nombre coincide con la tarjeta de farmacología del 12-24 pero es otro page_id: verificar que no sea la misma red).
+- Score 2/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API (más viejo ≈ 12 d), snapshot no verificado.
+
+**Señales del día EU (2027-01-01, C operadores, re-mediciones):**
+- Nova Learning Studio DE 1494818040371213: 0 activos (apagó el lote que cruzaba 7 d).
+- Centro Chiavi Auto IT: 41/≥50, todo de 12-22 (1 fecha), ya tarjeta 12-21.
+- Puntada Maestra FR 21/26 y Craft Corner FR 21/27: siguen vivos (ya tarjetas 12-30).
+- Amonteiro FR ≥50 (101), Fenix Library FR ≥50 (1252, todo de hoy), MegaPack Ready PT ≥50 / IT ≥50: cohorte 0, olas <3 d; re-medir ~01-06/01-08.
+
+
 ### 🎯 Mapas mentales de idiomas «Parle-la. Ne fais pas que l'étudier.» (red «Fluidez»: Cartes de Fluidité FR · Mappe di Fluidità IT · Sprachfluss-Karten DE) — Cartes de Fluidité FR · `mapas-mentales-idiomas` · 2026-12-31 tarde · sesión EU
 - **Qué es:** pack de mapas/cartas mentales de idiomas con el mismo copy «Hablala. No solo la estudies» traducido a 4 idiomas (FR «Parle-la. Ne fais pas que l'étudier.», IT «Parlala. Non limitarti a studiarla.», DE «Sprich sie. Nicht nur büffeln.», PT «Fale. Não só estude.»); oferta y precio NO legibles por API (solo título; no hay URL), PDF presumible por el molde (ver tarjetas de Camille Dubois / Lingua Chiara).
 - **Por qué es ganador:** cohorte 7+ **FR ≥ 36 / 146 activos** (piso; 50 visibles por consulta) de un solo page_id · ≥5 fechas de creación (12-04, 12-16, 12-21, 12-24, 12-27), ads nuevos hasta hace 4 d = operador vivo; más viejo ~26 d · misma red con IT ≥ 29 (ya tarjeta 11-27, ad más viejo ~93 d) y DE ≥ 18 / 205 (no se suman) · 4 páginas en 4 idiomas corriendo a la vez. Sin cara en los títulos (página de marca).
