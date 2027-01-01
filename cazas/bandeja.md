@@ -2206,6 +2206,9 @@ BR 2026-11-25: nada que pase la vara; se barrió guia prático pdf, planilha pro
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+ES 2027-01-01 mañana: nada que pase la vara; se barrió osteopatía equina, herrador, fisioterapia canina, apuntes/láminas/manual veterinaria, adiestramiento canino, nutrición equina y page_ids FemBooks/Ruta Veterinaria/Juliana ×9 países + US/GB/DE/FR destino.
+**Señales del día ES (2027-01-01 mañana, B perforar `guias-osteopatia-equina-es`):** FemBooks 1428908536975654 equina 12/12 con 7+ d (sobrevive 14+ d, ya tarjeta 12-22) y en US/GB 8 ads ~21 d (ya corre el molde en EN); red multi-SKU de oposiciones 100 ads ACTIVE (piso) con ola nueva 12-29/30 · Ruta Veterinaria 1312875095245983 (mapas visuales clínica veterinaria, BRL) 50/50 piso pero último ad creado hace ~36 d → posible zombi, re-medir ~01-08 · Juliana Medicina Veterinária 1168923819647073 («Bioquímica Vet en 40 Esquemas», USD) 6 ads <3 d, re-medir ~01-08 · destino DE/FR equino = solo formación/servicios, hueco.
+
 ### 🎯 Guía Visual de Emergencias Prehospitalarias · 104 láminas + 6 bonus — Pilego Studio AR · `guias-anestesia-es` (hijo nuevo `emergencias-prehospitalarias-es`; hallado perforando) · 2026-12-31 tarde · sesión ES
 - **Qué es:** guía visual de emergencias prehospitalarias (paramédicos/socorristas), «104 láminas + 6 bonus»; formato probable PDF de láminas; precio y landing no legibles por API (USD).
 - **Por qué es ganador:** cohorte 7+ de **12 / 47 activos** en AR (completo, no piso), más viejo ~9,9 d, 5+ fechas de creación distintas (pasa zombi por API); mismo hook repetido en carruseles; ola fuerte de ads nuevos de ≤1 d (riesgo de lote: re-medir a 14 d); sin cara (página «Pilego Studio»); 1 operador.
