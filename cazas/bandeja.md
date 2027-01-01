@@ -2149,6 +2149,17 @@ BR 2026-11-25: nada que pase la vara; se barrió guia prático pdf, planilha pro
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Guía Visual de Emergencias Prehospitalarias · 104 láminas + 6 bonus — Pilego Studio AR · `guias-anestesia-es` (hijo nuevo `emergencias-prehospitalarias-es`; hallado perforando) · 2026-12-31 tarde · sesión ES
+- **Qué es:** guía visual de emergencias prehospitalarias (paramédicos/socorristas), «104 láminas + 6 bonus»; formato probable PDF de láminas; precio y landing no legibles por API (USD).
+- **Por qué es ganador:** cohorte 7+ de **12 / 47 activos** en AR (completo, no piso), más viejo ~9,9 d, 5+ fechas de creación distintas (pasa zombi por API); mismo hook repetido en carruseles; ola fuerte de ads nuevos de ≤1 d (riesgo de lote: re-medir a 14 d); sin cara (página «Pilego Studio»); 1 operador.
+- **Qué hacer:** modelar tal cual (láminas + bonus por oficio de salud) · destino sugerido FR (`ambulancier`), IT, DE, PT y US/GB: destino casi vacío (US/GB 2 ads flashcards, FR 1 ad, DE 1 ad, IT/PT 0) · ángulo «N láminas + bonos».
+- **Ads Library:** AR https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=AR&view_all_page_id=1545762578620511
+- **Landing:** embudo no verificado desde la nube: verificar en la PC antes de decidir.
+- Score 2/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API (~9,9 d), snapshot no verificado.
+
+**Señales del día ES (2026-12-31 tarde, B perforar `guias-anestesia-es`):** Education Center 1513019235218054 46/50 con 7+ d (piso, ~22 d, ≥10 fechas; ya tarjeta 12-22, sigue vivo) · Brújula Anestesia 1391549697385538 ≥18 con 7+ d de ~41 visibles (ya tarjeta) · Zona Digital 1609080578945871 (ventilación mecánica, «7 módulos + kit + 5 bonos», USD, 5 ads <4 d) sin cohorte, re-medir ~01-07 · Ramas de la Medicina 1386098401263926 («Hecho para que te dure toda la carrera», 12+ ads <6 d, USD) sin cohorte, re-medir ~01-07 · Anestesia Academy = curso en vivo con cupos (no va) · instrumentación/cuidados intensivos = 0.
+
 ES 2026-12-31 mañana: nada que pase la vara; se barrió checklist/plantilla Excel/guía descargable/contrato Word/ebook/manual PDF/cuaderno digital/fichas ilustradas ×9 países y 8 page_ids.
 **Señales del día ES (2026-12-31 mañana, A huella):** C-Ingeniería 837918803252851 PE (manuales ilustrados + Excel S/ 35-49, «Todo el RNE 66 manuales» S/ 49; 19 activos, cohorte 2, ola de 6 SKUs 12-30/31) → re-medir ~01-07 · Serie Oficios 1334674903071850 144 ads todos <2,5 d (ola) · Elevify 627 resultados <1 d (ola) · Fer Rendon MX 23/25 pero mezcla servicio/consultoría (sin tarjeta) · contratos de renta MX (Digitalia/MerKdo $127-165 MXN) sin cohorte → nodo virgen nuevo.
 
