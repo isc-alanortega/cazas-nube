@@ -1606,6 +1606,21 @@ EU 2026-11-27 tarde (B haccp-restauracion): nada que pase la vara; se barrió HA
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «50 Naninhas e Bichinhos de Pano para Costurar» (patrones/proyectos con retazos) — Marinalva Pereira BR · `plantillas-patrones-costura-br` (nodo nuevo, emergió por huella) · 2027-01-01 · sesión BR
+- **Qué es:** pack de 50 modelos/proyectos de costura con retazos (naninhas, bichinhos de pano, sousplats) «feita com o que você já tem»; formato (PDF de patrones vs videoaulas) y precio no visibles por API. Moneda BRL.
+- **Por qué es ganador:** cohorte 7+ = 15 / 23 activos de un solo page_id (6 del 12-04, 2 del 12-11, 1 del 12-15…, 2 del 12-21/22, 2 del 12-27), 9 fechas de creación distintas (12-04 → 01-01), ad más viejo ~28 d, ola nueva 12-30 y 01-01 → operador vivo y renovando; mismo título «50 Naninhas e Bichinhos de Pano» repetido 4 semanas. Longevidad por API, snapshot no verificado desde la nube.
+- **Qué hacer:** modelar «N proyectos/patrones con retazos» con ancla de número y precio bajo · destino DE/FR/IT/PT (Nähanleitungen Stoffreste, patrons couture chutes de tissu, cartamodelli pupazzi di stoffa) y luego US/GB · ángulo: «con lo que ya tenés en casa» + número de modelos. Ojo: el objeto es físico pero el dolor se resuelve con conocimiento (patrón), por eso no se descarta.
+- **Ads Library:** https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=601615773035667
+- **Landing:** embudo no verificado desde la nube (los ads no traen URL): verificar en la PC antes de decidir (¿PDF/ZIP o curso en video?; ¿«Marinalva» es marca personal con cara? los títulos solo llevan el nombre de página).
+- **Score:** 3/4 (escalera n/e) · **Decisión:** —
+- **Evidencia:** API; snapshot y embudo no verificados desde la nube. Snapshots: facebook.com/ads/library/?id=1033111515928099 (12-21), ?id=1777270026685323 (12-04), ?id=2454366818707851 (01-01)
+
+**Señales del día BR (mañana, A huella):**
+- Guia Prático Digital 724188704118213: 14/33, 5 fechas (12-20→12-31), «Atividades prontas para imprimir» + «Tudo em um único app»; oferta ilegible y mezcla app → señal; verificar en la PC (ya visto como clon en 12-19).
+- Manual do Jiu-Jitsu 1557603821042254: 12/16 pero en 4 lotes (jul/ago/oct/12-22), «O Maior Acervo de Jiu-Jitsu do Brasil», 8 ads sin título → parece biblioteca/membresía; sin precio; verificar en la PC.
+- Bancada Técnica 1515161255014524 39 activos, cohorte 0 (ola 12-28→01-01: «50 diagnósticos R$ 9,90», «51 Escalas 5x2», «60 Fichas Visuais máquina de costura»); re-medir ~01-05. Universo Prático 1539924972534689 (Atlas da Dor 124 dores PDF R$ 9,90) 0/10 ola 12-31; InternaPocus 0/8; Andressa 0/10 («+30 mil materiais R$ 10»); Vendas Multidigitais 0/4; Ateliê 365 0/5; re-medir ~01-06.
+- Psicologia Inteligente 1545884515272120 7/28 (USD, cards de psicología, 8 fechas); Programação do ZERO 3/5 («150 Mapas Mentais de Burp Suite»); Mundo Descomplicado 0/4 (crochê «50 biquínis R$ 10», ola 01-01). Fiz Bem ≥50 (est. 602) lote masivo de 13 s, cohorte 0. Professor Kenny (≥50, est. 362, cursos con bonus) cohorte 0 (lote 12-26).
+
 ### 🎯 «Mais de 100 projetos de comandos elétricos por R$ 4,90» (proyectos editables en CADe SIMU) — Japa Quadros BR · `mapas-visuais-mecanica-br` (hijo nuevo `comandos-electricos-proyectos-br`) · 2026-12-31 tarde · sesión BR
 - **Qué es:** pack de +100 proyectos/diagramas de comandos eléctricos (arranque estrella-triángulo, reversión, etc.) «para editar no CADe SIMU» / «no celular», a R$ 4,90 fijo en casi todos los ads; formato (PDF/archivos del simulador) no visible por API. Moneda BRL. Misma página corre un 2.º producto («Máquina de lavar: pare de ir no chute»).
 - **Por qué es ganador:** cohorte 7+ = 21 / 48 activos de un solo page_id (13 del 12-22, 5 del 12-18, 3 del ~11-20; ad más viejo ~42 d), creaciones en 5 fechas (11-20 → 12-30), ola nueva 12-27 y 12-30 → operador vivo y escalando; precio único R$ 4,90 repetido. Red vecina mismo molde: Atlas Comandos Elétricos 6/6 («62 ligações em PDF», 12-22) y Comandos Elétricos na Prática <2 d (120 diagramas R$ 27,90, USD). Longevidad por API, snapshot no verificado desde la nube.

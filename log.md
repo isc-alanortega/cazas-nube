@@ -363,3 +363,4 @@
 ## [2027-01-01] caza-auto | EN B organizador-familiar-emergencia-en → 1 candidato a bandeja
 
 ## [2027-01-01] caza-auto | EU C operadores re-mediciones → 2 candidatos a bandeja
+## [2027-01-01] caza-auto | BR A huella → 1 candidato a bandeja
