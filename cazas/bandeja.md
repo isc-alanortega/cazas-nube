@@ -25,6 +25,13 @@ histórico.
 ## Pendientes de revisión
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
+EN 2026-12-31 (tarde): nada que pase la vara; se barrió planes-anuales-docentes-en (substitute teacher plans, homeschool curriculum planner, ESL lesson plans, kindergarten phonics bundle, SEL lessons, IEP goal bank, teacher planner printable).
+**Señales del día EN (tarde):**
+- My Nerdy Teacher by Alina V US 668857513282595: ola <4 d (1.224 activos, «200 pages of 2nd grade morning math»), 26 ads viejos activos; ya evaluada 11-28 como membresía/voz personal; no pasa.
+- Mirtha Campbell US 1434185099788865: 170 activos todos <2 d (kits «24 Ready-to-Teach Sessions» multi-vertical en 6+ idiomas); re-medir ~01-07.
+- The Intentional IEP US 108146107680545: ~26/29 con 7+ d pero 1 solo lote de creación y oferta gratis (IEP Goal Bank); no pasa.
+- Children's Learning Library US 1146930345177785: 3 ads <4 d («92 lessons social skills»); re-medir ~01-07.
+
 ### 🎯 Packs de prompts de IA para escribir libros/planners a $17 — Paulo Gro US/GB · `prompts-ia-libros-en` · 2026-12-31 · sesión EN
 - **Qué es:** packs de ~300 prompts de IA («One Prompt In. One Book Out») para producir libros: planners imprimibles, humor/gift books, misterio cozy, conspiraciones, escape rooms, gamebooks, autoayuda; «One-Time $17» por pack. Digital, bajo ticket. ⚠ cerca de 1/3 de los SKUs son bíblicos/cristianos (nicho excluido): modelar solo los SKUs no religiosos.
 - **Por qué es ganador:** US cohorte 7+ **26 / 46** activos (muestra completa) · GB 45 activos (mismas creatividades) de un solo page_id · ≥12 fechas de creación (más viejo ~40 d, ads de hace <2 d → operador vivo) · un SKU nuevo cada 3-5 días (patrón de escala) · página sin cara visible en títulos.

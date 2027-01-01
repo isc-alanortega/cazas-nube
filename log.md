@@ -355,3 +355,4 @@
 ## [2026-12-31] caza-auto | EU B kita-actividades → 1 candidatos a bandeja
 ## [2026-12-31] caza-auto | BR C remediciones → 0 candidatos a bandeja
 ## [2026-12-31] caza-auto | ES A huella → 0 candidatos a bandeja
+## [2026-12-31] caza-auto | EN B tarde planes-anuales-docentes-en → 0 candidatos a bandeja
