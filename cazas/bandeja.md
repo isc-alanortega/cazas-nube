@@ -1564,6 +1564,21 @@ EU 2026-11-27 tarde (B haccp-restauracion): nada que pase la vara; se barrió HA
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «Mais de 100 projetos de comandos elétricos por R$ 4,90» (proyectos editables en CADe SIMU) — Japa Quadros BR · `mapas-visuais-mecanica-br` (hijo nuevo `comandos-electricos-proyectos-br`) · 2026-12-31 tarde · sesión BR
+- **Qué es:** pack de +100 proyectos/diagramas de comandos eléctricos (arranque estrella-triángulo, reversión, etc.) «para editar no CADe SIMU» / «no celular», a R$ 4,90 fijo en casi todos los ads; formato (PDF/archivos del simulador) no visible por API. Moneda BRL. Misma página corre un 2.º producto («Máquina de lavar: pare de ir no chute»).
+- **Por qué es ganador:** cohorte 7+ = 21 / 48 activos de un solo page_id (13 del 12-22, 5 del 12-18, 3 del ~11-20; ad más viejo ~42 d), creaciones en 5 fechas (11-20 → 12-30), ola nueva 12-27 y 12-30 → operador vivo y escalando; precio único R$ 4,90 repetido. Red vecina mismo molde: Atlas Comandos Elétricos 6/6 («62 ligações em PDF», 12-22) y Comandos Elétricos na Prática <2 d (120 diagramas R$ 27,90, USD). Longevidad por API, snapshot no verificado desde la nube.
+- **Qué hacer:** modelar «N diagramas/ligações prontas» con precio ancla bajo · destino DE/FR/IT/PT (Schaltpläne Schützsteuerung, schémas de démarrage moteur, schemi avviamento motore; cruzar con nodo EU `guias-automatismos-electricos-pt-it-fr`) y luego US/GB · ángulo: número + arranque concreto + «editable en simulador».
+- **Ads Library:** https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1242614302276568
+- **Landing:** embudo no verificado desde la nube (los ads no traen URL): verificar en la PC antes de decidir (¿PDF/ZIP descargable o membresía?; ¿«Japa» es marca personal con cara? los títulos no lo muestran).
+- **Score:** 3/4 (escalera n/e) · **Decisión:** —
+- **Evidencia:** API; snapshot y embudo no verificados desde la nube. Snapshots: facebook.com/ads/library/?id=1043636778793173 (12-22), ?id=1163428223266050 (12-27), ?id=2688344128337960 (12-18)
+
+**Señales del día BR (tarde, B mapas-visuais-mecanica-br):**
+- Jimena Navarro 1477046818829485: «Manual Prático do Eletricista R$ 19,90», ~20 ads creados 12-29→12-31, cohorte 0; re-medir ~01-07.
+- O Mecânico Automotivo 1337481892780039: 9/19 (subió de 2/27 del 12-03; creativo «4.8/5» sin oferta legible, ola nueva 12-29); re-medir ~01-05.
+- Bea Dicas e Soluções 1107871345738936: «material completo R$ 10», 8/12 (producto no legible); re-medir ~01-05. Atlas Comandos Elétricos 1518530048012445 6/6 y Aprenda Soldagem 1356897647516531 5/5 (ola 12-22, sin cohorte 10).
+- Gerador em foco 299974679867776 12/12 = cursos a R$ 997 (no bajo ticket, no va). Katatau Mecânica de Motos 36 ads pero último ad 75 d → posible zombi. Rota Do Split (apostila ar-condicionado, USD) y Edgar Projetos <2 d; re-medir ~01-05.
+
 BR 2026-12-31 mañana (C operadores): nada que pase la vara como tarjeta nueva; se re-midieron 10 page_ids BR (Coordenação em Dia, Secretaria Escolar Pronta, Elétrica na Prática, Resumos Estratégicos, Obra Descomplicada, Henrique lopes, Maria, Helena Giacomo, TESTE, Atlas Visual).
 **Señales del día BR (mañana, C):**
 - Coordenação em Dia 1400073156518188 (ya con tarjeta 12-08): 10/11 hoy, «110 documentos prontos para a coordenação», último ad 12-27; sube de ~6/15 → en vara por número; sigue pendiente de revisión la tarjeta del 12-08.
