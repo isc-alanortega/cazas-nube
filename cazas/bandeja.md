@@ -25,6 +25,23 @@ histórico.
 ## Pendientes de revisión
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
+EN 2027-01-01 (mañana, B perforar organizador-familiar-emergencia-en): 1 tarjeta.
+
+### 🎯 Organizador «If I Die» de documentos familiares (61-68 % off) — LifeTrove US/GB · `organizador-familiar-emergencia-en` · 2027-01-01 · sesión EN
+- **Qué es:** kit/organizador de documentos para que la familia sepa dónde está todo («My "If I Die" Binder», «Everything Your Executor Will Need», «So He Knows Where Everything Is»), vendido con descuentos fuertes («Get LifeTrove 61 % OFF», 65-68 % en fechas). Formato (PDF fillable o libro/binder impreso) y precio no visibles por API. Referencia de formato/precio digital del mismo molde: The Family Vault, PDF fillable 19 secciones, $19.99 (antes $42.99).
+- **Por qué es ganador:** GB cohorte 7+ **≥36 / 50** (piso; est. 93) · US **15 / 49** de un solo page_id · ≥10 fechas de creación (12-08 → 12-31; ola nueva de ~40 ads el 12-31 → operador vivo) · 10+ ángulos de copy (viudez, ejecutor, regalo para padres) · nombre de página = marca, sin cara en títulos. Mismo molde corre The Family Folder (37/50 con 7+ d, ya tarjeta 12-25), Family Ready Co. 5/5, Family Vault, Your Family Emergency Plan → nicho con varios operadores.
+- **Qué hacer:** modelar «organizador de emergencia/documentos familiares en PDF fillable» ~$19-29 · destino US/GB, luego DE/FR/IT/PT (Notfallordner, classeur d'urgence, cartella emergenza, pasta de emergência) · ángulo: «¿sabrían dónde está todo si me pasa algo?» · ⚠ si LifeTrove es libro/binder impreso, el molde es el PDF fillable de Family Vault.
+- **Ads Library:** [US](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=412976791897772&media_type=all) · [GB](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=GB&view_all_page_id=412976791897772&media_type=all)
+- **Landing:** no verificada (la API no trae URL; lifetrove.com está parkeado/en venta → verificar en la PC desde el ad).
+- Score 3/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API). Ads: https://www.facebook.com/ads/library/?id=1537514171612787 · https://www.facebook.com/ads/library/?id=4323690381255570 · https://www.facebook.com/ads/library/?id=1178448214767286
+
+**Señales del día EN (mañana):**
+- The Family Folder US 487465484456721 (ya tarjeta 12-25): 37/50 con 7+ d (piso; est. 131), creación 12-22→12-29, subió desde 9/50 del 12-26; sigue vivo.
+- The Family Vault 1433186956555128: 5 ads 12-29/30 (PDF fillable 19 secciones, $19.99 «regularly $42.99»), cohorte 0; re-medir ~01-07.
+- Family Ready Co. 1469757829559612: 5/5 con 7+ d (kit «Mom & Dad» $19, PDFs), <10; re-medir ~01-07.
+- Your Family Emergency Plan 1429865440219950 (CAD, «32 guided worksheets»): 12 ads, cohorte 0, ola 12-27/31.
+
 EN 2026-12-31 (tarde): nada que pase la vara; se barrió planes-anuales-docentes-en (substitute teacher plans, homeschool curriculum planner, ESL lesson plans, kindergarten phonics bundle, SEL lessons, IEP goal bank, teacher planner printable).
 **Señales del día EN (tarde):**
 - My Nerdy Teacher by Alina V US 668857513282595: ola <4 d (1.224 activos, «200 pages of 2nd grade morning math»), 26 ads viejos activos; ya evaluada 11-28 como membresía/voz personal; no pasa.

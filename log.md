@@ -360,3 +360,4 @@
 ## [2026-12-31] caza-auto | EU B perforar mapas-mentales-idiomas (tarde) → 1 candidato a bandeja
 ## [2026-12-31] caza-auto | BR B mapas-visuais-mecanica-br (tarde) → 1 candidato a bandeja
 ## [2026-12-31] caza-auto | ES B perforar guias-anestesia-es (tarde) → 1 candidato a bandeja
+## [2027-01-01] caza-auto | EN B organizador-familiar-emergencia-en → 1 candidato a bandeja
