@@ -715,6 +715,21 @@ EN 2026-11-24 (tarde): nada que pase la vara; se barrió printable planner, inst
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Mapas mentales de idiomas «Parle-la. Ne fais pas que l'étudier.» (red «Fluidez»: Cartes de Fluidité FR · Mappe di Fluidità IT · Sprachfluss-Karten DE) — Cartes de Fluidité FR · `mapas-mentales-idiomas` · 2026-12-31 tarde · sesión EU
+- **Qué es:** pack de mapas/cartas mentales de idiomas con el mismo copy «Hablala. No solo la estudies» traducido a 4 idiomas (FR «Parle-la. Ne fais pas que l'étudier.», IT «Parlala. Non limitarti a studiarla.», DE «Sprich sie. Nicht nur büffeln.», PT «Fale. Não só estude.»); oferta y precio NO legibles por API (solo título; no hay URL), PDF presumible por el molde (ver tarjetas de Camille Dubois / Lingua Chiara).
+- **Por qué es ganador:** cohorte 7+ **FR ≥ 36 / 146 activos** (piso; 50 visibles por consulta) de un solo page_id · ≥5 fechas de creación (12-04, 12-16, 12-21, 12-24, 12-27), ads nuevos hasta hace 4 d = operador vivo; más viejo ~26 d · misma red con IT ≥ 29 (ya tarjeta 11-27, ad más viejo ~93 d) y DE ≥ 18 / 205 (no se suman) · 4 páginas en 4 idiomas corriendo a la vez. Sin cara en los títulos (página de marca).
+- **Qué hacer:** modelar «mapas mentales de idioma para hablar (no solo estudiar)» en PDF · ángulo «habla, no traduzcas» · destino FR, DE e IT (los 3 ya corren), luego US/GB · el molde de precio bajo de Camille Dubois/Lingua Chiara (≈12,90 €) sirve de referencia.
+- **Ads Library por país:** FR https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=FR&view_all_page_id=1212359138623437 · DE https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=DE&view_all_page_id=1173721545831519 · IT https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&view_all_page_id=1159345370604714
+- **Landing:** embudo no verificado desde la nube (sin URL en el copy): verificar en la PC qué idioma vende cada página, precio y si es PDF o app; monedas de los ads USD.
+- Score 3/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API (FR ≈ 26 d, IT ≈ 93 d), snapshot no verificado.
+
+**Señales del día EU (2026-12-31 tarde, B perforar mapas-mentales-idiomas):**
+- Sprachfluss-Karten DE 1173721545831519: ≥18 de 12-16 / 205 activos (50 visibles todos 12-24): sin tarjeta propia, va dentro de la de Cartes de Fluidité. Mapas da Fluência PT 1318888334634797: 4 ads, sin cohorte.
+- Camille Dubois FR ≥21, Lingua Chiara IT ≥17, Atril Estudio FR ≥16 / DE ≥30: siguen vivos (ya tarjetas).
+- Esprit Académique FR 1229441186928180: ≥45 visibles de 141 (espagnol «+300 cartes» y fiches troubles mentaux), todo de 11-06/11-25, ninguno nuevo en la muestra → posible zombi (ya en bandeja).
+- One Page Before Bed 1382704628265544 (FR/IT «300 cartes/mappe», 6 ads reiniciados 12-30), Lo Spagnolo col Semaforo IT 7 ads <6 d, Theprogramlab IT ola <1 d, Camille Laurent Edu IT 2, English in Maps FR/Lume Skills PT olas <5 d: sin cohorte, re-medir ~01-07.
+
 ### 🎯 Planificación de educación infantil lista para imprimir («140 dias prontos a imprimir», «a planificação do ano, pronta») — Grace Mitchell PT · `kita-actividades` · 2026-12-31 · sesión EU
 - **Qué es:** kit digital de planificación diaria/anual para educadoras de infancia («um dia inteiro numa só página», «140 dias prontos a imprimir», «a planificação de janeiro já está pronta»); formato PDF imprimible; precio no visible (los ads de la familia PT van a ≈ 5-10 €).
 - **Por qué es ganador:** cohorte 7+ PT 30/35 activos (conteo completo, no piso) de un solo page_id · ≥12 fechas de creación entre 11-25 y 12-25 (más viejo ~36 d) = operador vivo y escalando (5 ads nuevos del 12-25) · ~15 ángulos de copy distintos (dolor «noites e fins de semana a planificar», «substituição sem pânico», «sem dinheiro para materiais») · DE/FR/IT = 0 (nadie lo corre aún allí). Pagina distinta de la red Rachel Bennett/Karolina Nowak.
