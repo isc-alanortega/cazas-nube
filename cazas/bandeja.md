@@ -1620,6 +1620,7 @@ EU 2026-11-27 tarde (B haccp-restauracion): nada que pase la vara; se barrió HA
 - Crearis Digital (1111358908733137): 173 ads IT / 46 FR lanzados en <3 días, serie «X Illustré»; re-medir en 7 días.
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
+BR 2027-01-01 tarde: nada que pase la vara; se barrió planilha de precificação, orçamento de obra, treino, confeiteira custos, estudos concurso, viagem, fluxo de caixa (ola <2 d en casi todo).
 
 ### 🎯 «50 Naninhas e Bichinhos de Pano para Costurar» (patrones/proyectos con retazos) — Marinalva Pereira BR · `plantillas-patrones-costura-br` (nodo nuevo, emergió por huella) · 2027-01-01 · sesión BR
 - **Qué es:** pack de 50 modelos/proyectos de costura con retazos (naninhas, bichinhos de pano, sousplats) «feita com o que você já tem»; formato (PDF de patrones vs videoaulas) y precio no visibles por API. Moneda BRL.
