@@ -369,3 +369,4 @@
 ## [2027-01-01] caza-auto | EU B perforar kit-contable-pdf-fr (tarde) → 1 candidato a bandeja
 ## [2027-01-01] caza-auto | BR B perforar planillas-listas-br (tarde) → 0 candidatos a bandeja
 ## [2027-01-01] caza-auto | ES B perforar moldes-costura-pdf-es (tarde) → 2 candidatos a bandeja
+## [2027-01-02] caza-auto | EN C agenda (re-medición de señales) → 0 candidatos a bandeja
