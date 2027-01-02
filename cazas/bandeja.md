@@ -734,6 +734,34 @@ EN 2026-11-24 (tarde): nada que pase la vara; se barrió printable planner, inst
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «150 patrones de bolsos en PDF para imprimir · 19 €» — Taschenkiste DE + La Boîte à Sacs FR · `patrones-bolsos-pdf` (nodo nuevo, por huella) · 2027-01-02 · sesión EU
+- **Qué es:** pack de 150 patrones de bolsos en PDF a tamaño real, para imprimir, cortar y coser (ángulo «coser y vender», licencia de venta incluida en FR); 19 € en el ad DE; FR sin precio en la API.
+- **Por qué es ganador:** DE Taschenkiste cohorte 7+ **26 / 40 activos** (conteo completo, 7 fechas de creación entre 12-12 y 01-01, un único producto) · FR La Boîte à Sacs cohorte 7+ **17 / 30** (5 fechas, 12-20 a 01-01) · dos operadores distintos con el mismo producto = molde probado en DE y FR · ningún rostro en los títulos.
+- **Qué hacer:** modelar tal cual (150 patrones + instructivo paso a paso + licencia de reventa) · destino DE y FR (ya corriendo) → IT/PT/US/GB (IT: MiToSa 49,90 € e Il Grande Archivio, sin este molde exacto) · ángulo «nicht kaufen, selber nähen» / «viernes imprimo, sábado corto, domingo coso» · precio 19 €.
+- **Ads Library por país:** DE https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=DE&view_all_page_id=1512496321944360 · FR https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=FR&view_all_page_id=1602097246313522
+- **Landing:** no está en la API (embudo no verificado desde la nube: verificar en la PC precio, PDF y checkout). Ojo: un ad DE menciona «Puzzle für Erwachsene» (posible físico secundario).
+- Score 3/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API (más viejo ≈ 21 d DE / ≈ 13 d FR), snapshot no verificado.
+
+### 🎯 Patrones de costura PDF por prenda (robe Juliette, veste Agathe, cabas Aldo…, packs de 5, tallas 34-52) — StudioPatron FR · `patrones-costura-pdf-fr` (nodo nuevo, por huella) · 2027-01-02 · sesión EU
+- **Qué es:** patrones de costura en PDF con nombre propio por prenda, packs de 5 patrones y una «édition de novembre offerte» (entrega mensual); precio no visible en la API.
+- **Por qué es ganador:** cohorte 7+ FR **34 / 47 activos** (conteo completo, de un solo page_id) · 5 fechas de creación (12-16, 17, 18, 29 y 31) = operador vivo · creativos de 2+ semanas · marca, no persona · el mismo nicho lo valida otro operador FR (La Boîte à Sacs).
+- **Qué hacer:** modelar packs de patrones por prenda con nombre + entrega mensual · destino FR → DE/IT/PT · ángulo «pack de 5 + edición del mes gratis» · precio bajo (verificar en la PC).
+- **Ads Library por país:** FR https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=FR&view_all_page_id=942944278908964
+- **Landing:** no está en la API (embudo no verificado desde la nube: verificar en la PC precio, PDF y checkout).
+- Score 2/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API (más viejo ≈ 16 d), snapshot no verificado.
+
+**Señales del día EU (2027-01-02, A huella):**
+- Impulso digital IT 1365473266643176: «Il Mazzo delle Radici · 250 carte», cohorte 27/34, 7 fechas, 11-24 a 12-30; el tema no sale de los títulos, verificar en la PC que no sea nicho excluido antes de tarjeta.
+- ProfiLernen DE 1222805917577279: guías PDF multi-SKU (Massage-Handbuch + 5 Boni 14,87 €, Brow Extensions 12 €, colorimetría), cohorte ~40/50 piso, 6 fechas; cuenta publicitaria BRL (origen BR probable); multi-producto, re-medir ~01-09.
+- Formula DG (PT/IT) 1365224956675289: manual visual de arquitectura bioclimática 13/29 IT, 17/31 PT; mezcla recetario excluido y app; no va.
+- DECO MAGIC KIT FR 1007374302448850 (ya tarjeta 12-19): 25/41, 9 fechas, sigue vivo.
+- Lingua Chiara IT 1034177656443347 (ya tarjeta 11-26): 50/50 piso, 620 mappe 12,90 €, activo.
+- Download Studio/Doll Closet Studio IT (cartamodelli muñecas) 34/45 y 11/11: mismo operador, ya en bandeja EN; no suma como tarjeta nueva.
+- Rachel Bennett PT 280579905138659: 14/24 (solo 4 en PT; multilingüe), persona posible; ya tarjeta previa.
+- Re-medir ~01-09: FemBooks DE (ya señal previa), The Kit Library DE 6/36+, Mesa Ligera DE, Luna Silvia PT (PT-PT, 120 págs A4, ola 01-01), Drawnfield FR (605 ads, ola de 1 día), Fenix Library/Studio Facile (formato «N páginas ilustradas», cohorte no medible por tope 50).
+
 ### 🎯 Fichas de enfermería «165 fiches visuelles IFSI · 24,90 €» — The Kit Library FR · `kit-contable-pdf-fr` (hallazgo lateral) · 2027-01-01 tarde · sesión EU
 - **Qué es:** kit PDF de fichas visuales de enfermería (165 fiches IFSI, 5 minutos por patología, cálculo de dosis, constantes vitales, kit primer stage) a 24,90 €; misma página vende cuadernos de contabilidad y otros kits multi-SKU.
 - **Por qué es ganador:** cohorte 7+ FR **10 / 38 activos** (conteo completo) de un solo page_id · los 10 son un mismo lote (~12-15, ~13 d al aire) pero la página crea ≥7 fechas distintas hasta hoy = operador vivo · re-medición del «10/10, 1 fecha» del 12-05: ahora pasa el filtro de zombi · molde ya corre en DE (19 €) y EN ($27).
