@@ -733,6 +733,20 @@ EN 2026-11-24 (tarde): nada que pase la vara; se barrió printable planner, inst
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Fichas de enfermería «165 fiches visuelles IFSI · 24,90 €» — The Kit Library FR · `kit-contable-pdf-fr` (hallazgo lateral) · 2027-01-01 tarde · sesión EU
+- **Qué es:** kit PDF de fichas visuales de enfermería (165 fiches IFSI, 5 minutos por patología, cálculo de dosis, constantes vitales, kit primer stage) a 24,90 €; misma página vende cuadernos de contabilidad y otros kits multi-SKU.
+- **Por qué es ganador:** cohorte 7+ FR **10 / 38 activos** (conteo completo) de un solo page_id · los 10 son un mismo lote (~12-15, ~13 d al aire) pero la página crea ≥7 fechas distintas hasta hoy = operador vivo · re-medición del «10/10, 1 fecha» del 12-05: ahora pasa el filtro de zombi · molde ya corre en DE (19 €) y EN ($27).
+- **Qué hacer:** modelar fichas visuales de enfermería por patología/dosis · destino FR (ya corriendo) → DE/IT/PT · ángulo «5 minutos por patología» + bonos · precio 19-25 €. Ojo: cohorte de un solo lote, repetir medición ~01-05 antes de decidir.
+- **Ads Library por país:** FR https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=FR&view_all_page_id=1440434845817613
+- **Landing:** no está en la API (embudo no verificado desde la nube: verificar en la PC precio, PDF y checkout).
+- Score 2/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API (más viejo ≈ 13 d), snapshot no verificado.
+
+**Señales del día EU (2027-01-01 tarde, B perforar kit-contable-pdf-fr):**
+- Contas à Vista PT 1382895474911587: hoja de cálculo de gastos 9,90 €, 4/9 activos con 7+ d (no llega a la vara; re-medir ~01-08).
+- Kit contable «7 cahiers»: Amélie Boissieu FR 0 activos (apagó) y Melisa López IT 0 (clon apagado); Kit Library FR sigue solo con otros SKUs.
+- Geldverdienen24 DE: 2 ads «Haushaltsbuch 2027 (Excel)» de ~49 d, página de 4 ads; sin cohorte. DE/IT/PT `contabilità forfettari`, `Buchhaltung Selbstständige` = 0 infoproducto.
+
 ### 🎯 Guía PDF «100 bijoux au crochet» (joyas a crochet) — Atelier Bouclette FR · `patrones-crochet-pdf` · 2027-01-01 · sesión EU
 - **Qué es:** guía PDF de 100 modelos de joyería a crochet («100 bijoux au crochet · guide PDF»); precio no visible en la API.
 - **Por qué es ganador:** cohorte 7+ FR **35 / 48 activos** (conteo completo) de un solo page_id · 6 fechas de creación entre 12-20 y 12-30 = operador vivo · un único ángulo repetido en los 48 ads (oferta muy probada) · DE/IT/PT sin medir para este molde.
