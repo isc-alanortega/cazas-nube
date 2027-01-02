@@ -373,3 +373,5 @@
 
 ## [2027-01-02] caza-auto | EU A huella → 2 candidatos a bandeja
 ## [2027-01-02] caza-auto | BR B perforar mapas-visuais-br → 1 candidato a bandeja
+
+## [2027-01-02] caza-auto | ES C agenda (re-medición de señales) → 0 candidatos a bandeja
