@@ -1649,6 +1649,22 @@ EU 2026-11-27 tarde (B haccp-restauracion): nada que pase la vara; se barrió HA
 - Crearis Digital (1111358908733137): 173 ads IT / 46 FR lanzados en <3 días, serie «X Illustré»; re-medir en 7 días.
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
+### 🎯 Atlas visuales ilustrados por oficio («Tempo a Tempo» / «em Mapas») — O Neto Nerd BR · `mapas-visuais-br` · 2027-01-02 · sesión BR
+- **Qué es:** fábrica de packs de atlas/mapas visuales por oficio (odontología: Anestesia Ilustrada, Endodontia Tempo a Tempo; GIS/CAD: QGIS, Georreferenciamento, AutoCAD em Mapas; fono, colorimetría capilar, pontos-gatilho); formato y precio no visibles por API. Moneda USD.
+- **Por qué es ganador:** cohorte 7+ = 21 / 50 devueltos (est. 71) de un solo page_id (5 series × ~5 ads creadas el 12-19, 12-22, 12-25/26 y 12-19), ad más viejo ~15 d, 9+ fechas de creación, lotes nuevos hoy y ayer → operador vivo y escalando. Ojo: la cohorte está repartida en 5 productos distintos (no una sola oferta); longevidad por API, snapshot no verificado desde la nube.
+- **Qué hacer:** modelar el molde «atlas ilustrado de N páginas por oficio técnico» con series de ~5 ads y un producto nuevo cada 2-4 días · destino DE/FR/IT/PT (Zahnmedizin/odontologie/odontoiatria, GIS y CAD) y luego US/GB · ángulo: «tiempo a tiempo» / paso a paso visual.
+- **Ads Library:** https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1180261625179431
+- **Landing:** embudo no verificado desde la nube (los ads no traen URL): verificar en la PC antes de decidir (¿PDF/ZIP o app?; ¿«O Neto Nerd» es marca personal con cara?).
+- **Score:** 2/4 (escalera n/e) · **Decisión:** —
+- **Evidencia:** API; snapshot y embudo no verificados desde la nube. Snapshots: facebook.com/ads/library/?id=1113961114992460 (Anestesia, 12-22), ?id=2109750606352010 (Endodontia, 12-21), ?id=2271634667099396 (Georreferenciamento)
+
+**Señales del día BR (mañana, B mapas-visuais-br):**
+- Sophia Meireles 1530896446774605: 31 ads, 0 cohorte hoy (más viejo 6,4 d), «1 transtorno = 1 página» DSM-5-TR 220 mapas R$ 37; cruza 7 d ~01-02 tarde → re-medir en la corrida de la tarde / ~01-03 (nombre de persona, ver si hay cara).
+- Camila Ferreira 1135833672955239: 13/13 (odontología R$ 7,90, ad más viejo ~104 d) pero solo 2 fechas de creación → no pasa el filtro de zombis (≥3); verificar en la PC.
+- Mariane da Silva 845386025334212: 50/50 piso, +1000 slides PPTX, USD (ya fue tarjeta en `kits-profesores-br` 12-09); sigue viva, 74 d.
+- CapiResumo 1540932125773113 (est. 117, más viejo 6 d) y Ana Julia 1296281160245173 (29, 6,8 d): cruzan 7 d hoy → re-medir en la tarde. VetMapa 1502464809617949 (250 mapas clínica cães e gatos, 21 ads, 3 con 7,5 d, USD) acelerando; Laura Mendes Ideia Fácil 1389911284204113 (vet R$ 9,70, 7 de 8 con 7+ d) sin drill.
+- Mapas Visuais 1552523107935384: 50 ads creados en 4 d (Neurociência 51 mapas), cohorte 0; Foco Resumos, Revisa Saúde, Carlos Fagundes, Mapa Visual Inglês, Desbrava, Mapeia Estudos (22/2): olas <7 d.
+
 BR 2027-01-01 tarde: nada que pase la vara; se barrió planilha de precificação, orçamento de obra, treino, confeiteira custos, estudos concurso, viagem, fluxo de caixa (ola <2 d en casi todo).
 
 ### 🎯 «50 Naninhas e Bichinhos de Pano para Costurar» (patrones/proyectos con retazos) — Marinalva Pereira BR · `plantillas-patrones-costura-br` (nodo nuevo, emergió por huella) · 2027-01-01 · sesión BR
