@@ -2222,6 +2222,26 @@ BR 2026-11-25: nada que pase la vara; se barrió guia prático pdf, planilha pro
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Moldes de ropa en PDF (packs Sastrería/Pantalones/Vestidos/Infantiles) — Moldes en la Nube AR · `moldes-costura-pdf-es` · 2027-01-01 tarde · sesión ES
+- **Qué es:** packs de moldes de costura en PDF con instructivo (sastrería, pantalones, vestidos, lencería, infantiles, «9 moldes en un solo pack»), «Descarga Inmediata»; USD, precio no legible por API.
+- **Por qué es ganador:** cohorte 7+ de **36 / 36 activos** en AR (completo, no piso), más viejo ~113 d, ≥15 fechas de creación, último ad ~8,5 d (pasa zombi por API); sin cara (página de marca); 1 operador; MX/CO/PE/CL 0.
+- **Qué hacer:** modelar tal cual (packs por prenda + instructivo) · destino sugerido DE/FR/IT/PT: ya hay operadores (DE MiToSa 49,90 €, FR La Boîte à Sacs, IT Il Grande Archivio dei Cartamodelli) pero de bolsos/genérico, no por prenda · ángulo «moldes listos para imprimir por talla».
+- **Ads Library:** AR https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=AR&view_all_page_id=358423774029888
+- **Landing:** embudo no verificado desde la nube: verificar en la PC antes de decidir.
+- Score 3/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API (~113 d), snapshot no verificado.
+
+### 🎯 Molde PDF «muñeca de trapo + 11 conjuntos» — El Ropero De Trapo AR · `moldes-costura-pdf-es` · 2027-01-01 tarde · sesión ES
+- **Qué es:** molde en PDF para coser una muñeca de trapo de 46 cm con ropero de 11 conjuntos, ángulo abuela→nieta; «Todo por $17.990» ARS (~USD 15-20).
+- **Por qué es ganador:** cohorte 7+ de **≥34 / 50 activos** (piso; 64 activos), más viejo ~16,8 d, ≥6 fechas de creación distintas; ola nueva de 6 ads <2 d; sin cara; 1 operador. Es el original ES del molde que ya corre como Doll Closet Studio / Handy Ebooks en EN, FR e IT (señal de 12-26).
+- **Qué hacer:** modelar tal cual · destino sugerido DE/PT (Stoffpuppe / boneca de pano; DE y PT sin operador de muñeca en las consultas) y US/GB ya tomado · ángulo regalo abuela→nieta, «un molde, tres peinados».
+- **Ads Library:** AR https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=AR&view_all_page_id=1485241597999628
+- **Landing:** embudo no verificado desde la nube: verificar en la PC antes de decidir.
+- Score 2/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API (~16,8 d), snapshot no verificado.
+
+**Señales del día ES (2027-01-01 tarde, B perforar `moldes-costura-pdf-es`):** Arte en Tus Manos 1350045274849539 regeneró 50 ads el 12-31 (<2 d, cohorte 0; ya tarjeta 12-24) · Nova Centro de Capacitaciones 615165715021189 («+3.000 moldes de costura por $3» + kit pedagógico), Edúcate Online 276738278849735, Moldetrama 1549134948274808, Creando con Amor 1531800220013245 (2 ads de ~16 d + ola de 10 <3 d) y Rosa Maria Jesus 1456914860829531 (~50 ads «Quiero», WA) son olas <3 d → re-medir ~01-08 · Manitos Creativas (WA amigurumi) 5/16, Mundo de Patrones Amigurumi 4 · destino moldes PDF ya ocupado en DE (MiToSa, Taschenkiste), FR (La Boîte à Sacs), IT (Il Grande Archivio), US/GB (Homespun, Handy Ebooks)
+
 ES 2027-01-01 mañana: nada que pase la vara; se barrió osteopatía equina, herrador, fisioterapia canina, apuntes/láminas/manual veterinaria, adiestramiento canino, nutrición equina y page_ids FemBooks/Ruta Veterinaria/Juliana ×9 países + US/GB/DE/FR destino.
 **Señales del día ES (2027-01-01 mañana, B perforar `guias-osteopatia-equina-es`):** FemBooks 1428908536975654 equina 12/12 con 7+ d (sobrevive 14+ d, ya tarjeta 12-22) y en US/GB 8 ads ~21 d (ya corre el molde en EN); red multi-SKU de oposiciones 100 ads ACTIVE (piso) con ola nueva 12-29/30 · Ruta Veterinaria 1312875095245983 (mapas visuales clínica veterinaria, BRL) 50/50 piso pero último ad creado hace ~36 d → posible zombi, re-medir ~01-08 · Juliana Medicina Veterinária 1168923819647073 («Bioquímica Vet en 40 Esquemas», USD) 6 ads <3 d, re-medir ~01-08 · destino DE/FR equino = solo formación/servicios, hueco.
 
