@@ -365,3 +365,4 @@
 ## [2027-01-01] caza-auto | EU C operadores re-mediciones → 2 candidatos a bandeja
 ## [2027-01-01] caza-auto | BR A huella → 1 candidato a bandeja
 ## [2027-01-01] caza-auto | ES B perforar guias-osteopatia-equina-es → 0 candidatos a bandeja
+## [2027-01-01] caza-auto | EN B guias-peinados-barberos-en (tarde) → 0 candidatos a bandeja

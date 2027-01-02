@@ -25,6 +25,7 @@ histórico.
 ## Pendientes de revisión
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
+EN 2027-01-01 tarde: nada que pase la vara; se barrió guias-peinados-barberos-en (haircut guide/barber cheat sheet/hair color formulas/stylist formulas/cosmetology study guide/lash/nail/beard/wig/braids). Señales del día EN: The Haircut Map US 1499518683235527 8/30 (ya tarjeta 11-30, se achicó; GB 0) · The Blonde Chronicles US 289436234481980 13/17 pero membresía BCU (150+ tutoriales), precio/embudo ilegibles, ¿marca personal? · Beauty Masters 426878547172347 lash ebook 6/6 un solo lote <10 · Doitvisual 87 activos todos <5 d.
 EN 2027-01-01 (mañana, B perforar organizador-familiar-emergencia-en): 1 tarjeta.
 
 ### 🎯 Organizador «If I Die» de documentos familiares (61-68 % off) — LifeTrove US/GB · `organizador-familiar-emergencia-en` · 2027-01-01 · sesión EN
