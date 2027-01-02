@@ -309,6 +309,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2027-01-01 tarde | EU | B perforar (tarde; virgen EU fotografia-fichas-camara-fr y planners-digitales-2027-pt tocados 12-26 <7 d → superficial EU libre ≥7 d más viejo: kit-contable-pdf-fr, último toque 12-06) | kit-contable-pdf-fr | en curso | en curso | superficial |
 | 2027-01-01 tarde | EN | B perforar (tarde; virgen EN libre ≥7 d: ninguno → superficial EN libre ≥7 d más viejo: guias-peinados-barberos-en, último toque 12-09) | guias-peinados-barberos-en | en curso | en curso | superficial |
 | 2027-01-01 mañana | ES | B perforar (vie; virgen ES libre ≥7 d más viejo: guias-osteopatia-equina-es, último toque 12-22) | guias-osteopatia-equina-es | 12 consultas nativas ×9 países + EN/DE/FR destino + 4 page_ids | 0 tarjetas; señales FemBooks equina 12/12, Ruta Veterinaria posible zombi, Juliana 6 <3 d; RAW/cazas-auto/2027-01-01-es-B-guias-osteopatia-equina-es.md | superficial |
 | 2027-01-01 mañana | BR | A huella (vie) | — | 5 huellas (guia prático pdf, planilha pronta, material digital, ebook completo, acesso vitalício) ACTIVE + 27 page_ids contados (2 subagentes) | 1 tarjeta: Marinalva Pereira 601615773035667 15/23 (50 naninhas e bichinhos de pano, patrones de costura con retazos); señales Guia Prático Digital 14/33, Manual do Jiu-Jitsu 12/16 (4 lotes), ola Bancada Técnica 0/39; RAW/cazas-auto/2027-01-01-br-A-huella.md | nodo nuevo virgen plantillas-patrones-costura-br; re-medir Marinalva ~01-08 |
